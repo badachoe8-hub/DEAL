@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>딜 소싱 데일리 브리프</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 증권사 PE팀이 매일 여는 딜 뉴스룸. 조용하고 정돈된 업무 도구.
+   IDEA: 3단 뉴스룸 앱. 왼쪽 메뉴, 가운데 피드, 오른쪽 딜 정보 패널.
+   PICTURE: 피드 카드의 "인수자 > 대상 + 금액" 딜 라인이 화면의 중심.
+   COLOUR and TYPE: 밝은 회색 바탕, 흰 카드, 짙은 남색 글자, 파란 강조 한 가지. Noto Sans KR.
+   LAYOUT: 1100px 이상 3단, 그 아래 2단, 760px 이하 하단 탭바와 전체 화면 상세 시트. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f5f5f7,#111214);--panel:light-dark(#ffffff,#1b1c1f);--ink:light-dark(#1d1d1f,#f2f2f4);
+--sub:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#e3e3e8,#2c2d31);--acc:light-dark(#0a5bd8,#5b9dff);
+--accbg:light-dark(#e8f0fd,#1a2a44);--tag:light-dark(#f0f0f3,#26272b);--warn:light-dark(#b4231f,#ff7b72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}button{font:inherit;color:inherit}
+.app{display:grid;grid-template-columns:220px minmax(0,1fr) 400px;height:100vh}
+/* 왼쪽 메뉴 */
+.rail{border-right:1px solid var(--line);padding:18px 12px;display:flex;flex-direction:column;gap:4px;background:var(--panel)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;padding:4px 10px 18px}
+.logo i{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--ink);color:var(--bg);font-style:normal;font-size:15px}
+.nav{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:42px;padding:0 12px;border:0;border-radius:10px;background:none;cursor:pointer;text-align:left;font-weight:500}
+.nav:hover{background:var(--tag)}.nav[aria-current=page]{background:var(--accbg);color:var(--acc);font-weight:700}
+.nav b{font-size:12px;font-weight:700;color:var(--sub)}.nav[aria-current=page] b{color:var(--acc)}
+.status{margin-top:auto;font-size:12px;color:var(--sub);padding:12px 10px;border-top:1px solid var(--line);display:grid;gap:4px}
+.status .live{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--ink)}
+.status .live::before{content:"";width:7px;height:7px;border-radius:50%;background:#1f9d55}
+/* 가운데 */
+.main{overflow-y:auto;display:flex;flex-direction:column}
+.head{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);padding:18px 24px 0;border-bottom:1px solid var(--line)}
+.head h1{font-size:22px;font-weight:800;margin:0;line-height:1.2}
+.head p{margin:2px 0 12px;color:var(--sub);font-size:13px}
+.tabs{display:flex;gap:4px;overflow-x:auto}
+.tab{flex:none;border:0;background:none;padding:10px 12px;min-height:44px;cursor:pointer;color:var(--sub);font-weight:600;border-bottom:2px solid transparent}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 24px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;min-height:36px;padding:0 12px;cursor:pointer;font-size:13px;font-weight:600;display:inline-flex;gap:6px;align-items:center}
+.chip b{color:var(--sub);font-weight:600}.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip[aria-pressed=true] b{color:inherit;opacity:.7}
+select,input[type=search],textarea{font:inherit;font-size:16px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:10px;min-height:36px;padding:4px 10px}
+select{font-size:13px}input[type=search]{flex:1 1 200px;max-width:320px;font-size:14px}
+.sw{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;cursor:pointer}.sw input{width:18px;height:18px;accent-color:var(--acc)}
+.scope{font-size:12px;color:var(--sub);padding:0 24px 8px}
+.list{padding:0 24px 32px;display:grid;gap:10px}
+.day{font-size:13px;font-weight:700;color:var(--sub);margin:10px 0 0}
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;text-align:left;width:100%;transition:border-color .15s,box-shadow .15s}
+.card:hover{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
+.card[aria-current=true]{border-color:var(--acc);box-shadow:0 0 0 3px var(--accbg)}
+.card.unread::before{content:"";position:absolute;left:6px;top:20px;width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.card.read h3{color:var(--sub);font-weight:600}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:12px;color:var(--sub)}
+.meta .out{font-weight:700;color:var(--ink)}
+.tg{background:var(--tag);border-radius:6px;padding:1px 7px;font-weight:600;font-size:12px;color:var(--ink)}
+.tg.st{background:var(--accbg);color:var(--acc)}
+.card h3{margin:6px 0 8px;font-size:16px;line-height:1.45;font-weight:700}
+.dl{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;font-weight:600}
+.dl svg{width:14px;height:14px;flex:none;color:var(--sub)}
+.amt{color:var(--acc);font-weight:700}
+.foot{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:10px;font-size:12px;color:var(--sub)}
+.foot a,.lnk{color:var(--acc);text-decoration:none;font-weight:700;font-size:13px}
+.foot a:hover,.lnk:hover{text-decoration:underline}
+.badge{border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-weight:600}
+.empty{padding:40px 20px;text-align:center;color:var(--sub);border:1px dashed var(--line);border-radius:14px}
+/* 오른쪽 상세 */
+.detail{border-left:1px solid var(--line);background:var(--panel);overflow-y:auto;padding:22px}
+.ph{height:100%;display:grid;place-items:center;text-align:center;color:var(--sub);font-size:14px}
+.ph svg{width:44px;height:44px;margin:0 auto 10px;display:block;opacity:.5}
+.back{display:none;border:0;background:none;color:var(--acc);font-weight:700;min-height:44px;padding:0;cursor:pointer}
+.detail h2{font-size:19px;line-height:1.4;margin:8px 0 14px;font-weight:800}
+.deal{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:16px}
+.deal div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;padding:9px 12px;font-size:14px;border-top:1px solid var(--line)}
+.deal div:first-child{border-top:0}.deal dt{color:var(--sub);font-weight:600}.deal dd{margin:0;font-weight:600}
+.lead{font-weight:700;margin:0 0 12px;font-size:15px}
+.qa{margin:0 0 14px}.qa dt{font-size:13px;font-weight:700;color:var(--acc);margin-top:12px}.qa dd{margin:3px 0 0;font-size:14px}
+.pt{background:var(--accbg);border-radius:12px;padding:12px 14px;font-size:14px;margin:0 0 14px}
+.pt b{display:block;font-size:12px;color:var(--acc);margin-bottom:2px}
+.orig{font-size:12px;color:var(--sub);margin:0 0 14px}
+.btns{display:grid;gap:8px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none;border:1px solid var(--line);background:var(--panel);cursor:pointer}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+/* 트래커, 브리핑, 소스, 설정 */
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--sub);font-weight:700;background:var(--tag)}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--tag)}
+tbody tr.on{background:var(--accbg)}tbody tr.on td:first-child{box-shadow:inset 3px 0 0 var(--acc)}
+.tl{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 14px 4px;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+.tl li::before{content:"";position:absolute;left:-21px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--panel);border:2px solid var(--acc)}
+.tlb{flex-basis:100%;border:0;background:none;padding:0;text-align:left;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}.tlb:hover{color:var(--acc);text-decoration:underline}
+td.num{text-align:right;white-space:nowrap;font-weight:700;color:var(--acc)}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.box h3{margin:0 0 8px;font-size:15px}.box ol{margin:0;padding-left:20px}.box li{margin:6px 0;font-size:14px}
+.src{list-style:none;margin:0;padding:0}.src li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.src li:last-child{border:0}.src input{width:22px;height:22px;accent-color:var(--acc);flex:none}.src small{display:block;color:var(--sub);font-size:12px}
+.big{font-size:34px;font-weight:800;line-height:1}
+label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{width:100%}
+.note{font-size:12px;color:var(--sub)}
+.mob{display:none}
+.chip.co{padding:0;gap:0}.chip.co button{border:0;background:none;color:inherit;min-height:36px;padding:0 12px;cursor:pointer;font-weight:700}.chip.co .x{padding:0 10px 0 0;opacity:.6}
+.addco input{flex:1 1 180px;font-size:14px}.addco .btn{min-height:36px;padding:0 16px}
+.cogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.cocol{display:grid;gap:10px}.cocol h3{margin:0;font-size:16px}.cocol>.note{margin:-6px 0 0}
+.refs{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.refs a{font-size:12px;font-weight:700;color:var(--acc);text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:1px 8px}.refs a:hover{border-color:var(--acc)}
+@media(max-width:1300px){.cogrid{grid-template-columns:minmax(0,1fr)}}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(max-width:1100px){.app{grid-template-columns:200px minmax(0,1fr)}.detail{position:fixed;inset:0 0 0 auto;width:min(440px,100%);z-index:5;box-shadow:-12px 0 32px rgba(0,0,0,.12);transform:translateX(100%);transition:transform .25s}.detail.open{transform:none}.back{display:inline-flex}}
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr);height:auto;min-height:100vh}.rail{display:none}.main{overflow:visible;padding-bottom:72px}
+.head,.bar,.scope,.list{padding-left:16px;padding-right:16px}.detail{width:100%}
+.mob{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;left:0;right:0;z-index:4;background:var(--panel);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.mob button{border:0;background:none;min-height:56px;font-size:12px;font-weight:700;color:var(--sub);cursor:pointer}.mob button[aria-current=page]{color:var(--acc)}
+.stack thead{display:none}.stack tr{display:grid;padding:8px 0}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-6.5em;color:var(--sub);font-size:12px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){.detail{transition:none}}
+</style>
+</head>
+<body>
+<div class="app">
+  <nav class="rail" aria-label="메뉴">
+    <div class="logo"><i>D</i>딜 소싱 브리프</div>
+    <button class="nav" data-v="feed">뉴스룸 <b id="nFeed"></b></button>
+    <button class="nav" data-v="companies">진행 기업 <b id="nCo"></b></button>
+    <button class="nav" data-v="tracker">트래커 <b id="nTrack"></b></button>
+    <button class="nav" data-v="brief">브리핑 <b id="nBrief"></b></button>
+    <div class="status"><span class="live">자동 수집 중</span><span id="stLast">마지막 업데이트 --:--</span><span id="stNext">다음 스캔 --</span><span id="stCnt">0건 추적 중</span></div>
+  </nav>
+
+  <main class="main">
+    <div class="head">
+      <h1 id="hTitle">뉴스룸</h1>
+      <p id="hSub">국내 M&A 딜 뉴스</p>
+      <div class="tabs" role="tablist" id="tabs"></div>
+    </div>
+    <div id="view"></div>
+  </main>
+
+  <aside class="detail" id="detail" aria-label="딜 정보">
+    <div class="ph" id="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>기사를 선택하면 딜 정보를 보여 드립니다.</div></div>
+    <div id="dBody" hidden></div>
+  </aside>
+</div>
+<nav class="mob" aria-label="하단 메뉴">
+  <button data-v="feed">뉴스룸</button><button data-v="companies">진행 기업</button><button data-v="tracker">트래커</button><button data-v="brief">브리핑</button>
+</nav>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl=u=>/^https:\/\//.test(String(u||''));
+const CAT={deal:'딜 뉴스',pe:'PE 동향',succession:'승계',filing:'DART 공시'};
+const SLOTS=[[6,50],[11,50],[17,50]];
+const ARROW='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
+let eds=[],items=[],companies=[],coSel='',canEdit=false;
+let view='feed',scope='all',unreadOnly=false,outlet='',sector='',q='',sel=null,selDeal=null;
+
+/* 로컬 저장(읽음, 소스 체크) */
+const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+const read=new Set(store('dm-read')||[]);
+const kst=()=>{const d=new Date(Date.now()+9*3600e3);return{h:d.getUTCHours(),m:d.getUTCMinutes(),date:d.toISOString().slice(0,10)}};
+
+/* 회차를 기사 단위 피드로 합치기 (url 기준 중복 제거) */
+function build(){const seen=new Map();
+ for(const e of eds)for(const it of (e.items||[])){const k=it.url||it.title;if(!seen.has(k))seen.set(k,{...it,_id:k,_ed:e.id,_at:e.createdAt})}
+ items=[...seen.values()].sort((a,b)=>String(b.published).localeCompare(String(a.published))||String(b._at).localeCompare(String(a._at)));}
+function filtered(cats){return items.filter(i=>!i.company&&(!cats||cats.includes(i.cat))&&(scope==='all'||i.cat===scope)&&(!unreadOnly||!read.has(i._id))&&(!outlet||i.outlet===outlet)&&(!sector||i.sector===sector)&&(!q||[i.title,i.headline,i.lead,i.outlet,i.sector,i.deal&&Object.values(i.deal).join(' '),...(i.qa||[]).map(x=>x.a)].join(' ').toLowerCase().includes(q)))}
+
+/* 상태 표시 */
+function status(){const t=kst(),now=t.h*60+t.m;let nx=SLOTS.find(s=>s[0]*60+s[1]>now)||[SLOTS[0][0]+24,SLOTS[0][1]];const mins=nx[0]*60+nx[1]-now;
+ $('stNext').textContent=`다음 스캔 ${mins>=60?Math.floor(mins/60)+'시간 ':''}${mins%60}분 후`;
+ const last=eds[0]?.createdAt;$('stLast').textContent='마지막 업데이트 '+(last?last.slice(5,10).replace('-','/')+' '+last.slice(11,16):'--:--');
+ const deals=trackerRows().length;$('stCnt').textContent=`${deals}건 추적 중`;
+ $('nFeed').textContent=items.filter(i=>!i.company).length||'';$('nTrack').textContent=deals||'';$('nBrief').textContent=eds.length||'';
+ $('nCo').textContent=companies.length||'';}
+
+/* 카드 */
+function dealLine(d){if(!d||!(d.target||d.buyer))return'';
+ return `<div class="dl">${d.buyer?`<span>${esc(d.buyer)}</span>${ARROW}`:''}<span>${esc(d.target)}</span>${d.amount?`<span class="amt">${esc(d.amount)}</span>`:''}</div>`}
+function card(i){const extra=(i.links||[]).length;
+ return `<article class="card ${read.has(i._id)?'read':'unread'}" tabindex="0" role="button" data-id="${esc(i._id)}" aria-current="${sel===i._id}">
+ <div class="meta"><span class="out">${esc(i.outlet)}</span><span class="tg">${esc(CAT[i.cat]||i.cat)}</span>${i.deal?.stage?`<span class="tg st">${esc(i.deal.stage)}</span>`:''}${i.sector?`<span>${esc(i.sector)}</span>`:''}<span>${esc(String(i.published).slice(5).replace('-','/'))}</span></div>
+ <h3>${esc(i.title)}</h3>${dealLine(i.deal)}
+ <div class="foot">${extra?`<span class="badge">+${extra} 관련 기사</span>`:''}${okUrl(i.url)?`<a href="${esc(i.url)}" target="_blank" rel="noopener" data-stop>원문 보기 →</a>`:''}${i.deal?.target?`<a href="#tracker" data-stop data-track="${esc(i.deal.target)}">트래커에서 보기 →</a>`:''}</div></article>`}
+function feedList(cats){const rows=filtered(cats);if(!rows.length)return '<div class="empty">조건에 맞는 기사가 없습니다.</div>';
+ let out='',day='';for(const r of rows){if(r.published!==day){day=r.published;out+=`<div class="day">${esc(String(day).replace(/-/g,'.'))}</div>`}out+=card(r)}return out}
+
+/* 피드 화면 */
+function feedView(cats,title,sub){
+ const base=items.filter(i=>!i.company&&(!cats||cats.includes(i.cat)));const cnt=k=>base.filter(i=>k==='all'||i.cat===k).length;
+ const scopes=cats?[]:[['all','전체'],['deal','딜 뉴스'],['pe','PE 동향'],['succession','승계'],['filing','공시']];
+ const outs=[...new Set(base.map(i=>i.outlet))].sort(),secs=[...new Set(base.map(i=>i.sector).filter(Boolean))].sort();
+ $('view').innerHTML=`<div class="bar">${scopes.map(([k,v])=>`<button class="chip" data-scope="${k}" aria-pressed="${scope===k}">${v} <b>${cnt(k)}</b></button>`).join('')}
+ <label class="sw"><input type="checkbox" id="unr" ${unreadOnly?'checked':''}>안 읽은 것만</label>
+ <select id="selOut" aria-label="매체"><option value="">매체 전체</option>${outs.map(o=>`<option ${o===outlet?'selected':''}>${esc(o)}</option>`).join('')}</select>
+ <select id="selSec" aria-label="섹터"><option value="">섹터 전체</option>${secs.map(o=>`<option ${o===sector?'selected':''}>${esc(o)}</option>`).join('')}</select>
+ <input type="search" id="qq" placeholder="기업명, PE명, 키워드" value="${esc(q)}" aria-label="검색"></div>
+ <div class="scope">최근 ${eds.length}개 회차, 기사 ${base.length}건. 카드를 누르면 오른쪽에 요약이 열립니다.</div>
+ <div class="list" id="list">${feedList(cats)}</div>`;
+ $('unr').onchange=e=>{unreadOnly=e.target.checked;relist(cats)};$('selOut').onchange=e=>{outlet=e.target.value;relist(cats)};
+ $('selSec').onchange=e=>{sector=e.target.value;relist(cats)};$('qq').oninput=e=>{q=e.target.value.trim().toLowerCase();relist(cats)};
+ $('view').querySelectorAll('[data-scope]').forEach(b=>b.onclick=()=>{scope=b.dataset.scope;render()});}
+function relist(cats){$('list').innerHTML=feedList(cats)}
+
+/* 트래커 */
+function trackerRows(){const m=new Map();for(const i of items){const d=i.deal;if(!d||!d.target)continue;const k=d.target;
+ const cur=m.get(k);if(!cur)m.set(k,{...d,n:1,last:i.published,id:i._id,sector:i.sector});else{cur.n++;if(i.published>cur.last){Object.assign(cur,d,{last:i.published,id:i._id})}}}
+ return [...m.values()].sort((a,b)=>String(b.last).localeCompare(String(a.last)))}
+function trackerView(){const rows=trackerRows().filter(r=>!q||Object.values(r).join(' ').toLowerCase().includes(q));
+ $('view').innerHTML=`<div class="bar"><input type="search" id="qq" placeholder="대상 회사, 인수자 검색" value="${esc(q)}" aria-label="검색"></div>
+ <div class="scope">대상 회사 기준으로 묶은 거래 ${rows.length}건입니다. 행을 누르면 해당 거래의 진행 이력이 열립니다.</div>
+ <div class="list">${rows.length?`<table class="stack"><thead><tr><th>대상</th><th>단계</th><th>인수자</th><th>매도자</th><th>금액</th><th>최근 보도</th></tr></thead><tbody>
+ ${rows.map(r=>`<tr data-deal="${esc(r.target)}" tabindex="0" class="${r.target===selDeal?'on':''}"><td data-l="대상"><b>${esc(r.target)}</b>${r.sector?`<br><span class="note">${esc(r.sector)}</span>`:''}</td><td data-l="단계"><span class="tg st">${esc(r.stage||'')}</span></td><td data-l="인수자">${esc(r.buyer||'')}</td><td data-l="매도자">${esc(r.seller||'')}</td><td data-l="금액" class="num">${esc(r.amount||'')}</td><td data-l="최근 보도">${esc(String(r.last).slice(5).replace('-','/'))}${r.n>1?` <span class="note">기사 ${r.n}건</span>`:''}</td></tr>`).join('')}</tbody></table>`:'<div class="empty">추적 중인 거래가 없습니다.</div>'}</div>`;
+ $('qq').oninput=e=>{q=e.target.value.trim().toLowerCase();trackerView();$('qq').focus();$('qq').setSelectionRange(99,99)};
+ const on=$('view').querySelector('tr.on');if(on)on.scrollIntoView({block:'center'});}
+
+/* 브리핑 */
+function briefView(){$('view').innerHTML=`<div class="scope" style="padding-top:12px">회차마다 핵심 3줄을 정리합니다.</div><div class="list">${eds.length?eds.map(e=>`<section class="box"><h3>${esc(e.date)} ${esc(e.slot)} 회차 <span class="note">기사 ${(e.items||[]).length}건</span></h3><ol>${(e.brief||[]).map(b=>{const t=typeof b==='string'?b:b.text,refs=(typeof b==='string'?[]:b.refs||[]).filter(r=>okUrl(r.url));return `<li>${esc(t)}${refs.length?`<span class="refs">${refs.map(r=>`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.label)} ↗</a>`).join('')}</span>`:''}</li>`}).join('')}</ol></section>`).join(''):'<div class="empty">아직 게시된 회차가 없습니다.</div>'}</div>`}
+
+/* 진행 기업 */
+function coList(name,scope){return items.filter(i=>i.company===name&&i.scope===scope)}
+function coSection(title,sub,rows){return `<section class="cocol"><h3>${title} <span class="note">${rows.length}건</span></h3><p class="note">${sub}</p>${rows.length?rows.map(card).join(''):'<div class="empty">아직 수집된 기사가 없습니다. 다음 스캔부터 수집합니다.</div>'}</section>`}
+function companiesView(){if(!companies.some(c=>c.name===coSel))coSel=companies[0]?.name||'';const c=companies.find(x=>x.name===coSel);
+ $('view').innerHTML=`<div class="bar">${companies.map(x=>`<span class="chip co" aria-pressed="${x.name===coSel}"><button data-co="${esc(x.name)}">${esc(x.name)}</button>${canEdit?`<button class="x" data-del="${esc(x.name)}" aria-label="${esc(x.name)} 삭제">×</button>`:''}</span>`).join('')}</div>
+ ${canEdit?`<form class="bar addco" id="addco"><input id="coName" placeholder="기업명 (예: 에이테스)" aria-label="기업명" required><input id="coInd" placeholder="산업 (예: 항공엔진 정밀가공 부품)" aria-label="산업" required><button class="btn pri" type="submit">기업 추가</button></form>`:''}
+ <div class="list">${c?`<p class="scope" style="padding:0">기업 뉴스는 ${esc(c.name)}을(를) 직접 다룬 기사입니다. 산업 뉴스는 ${esc(c.name)}을(를) 언급하지 않은 ${esc(c.industry)} 산업 기사입니다.</p>
+ <div class="cogrid">${coSection('기업 뉴스',esc(c.name),coList(c.name,'company'))}${coSection('산업 뉴스',esc(c.industry),coList(c.name,'industry'))}</div>`:'<div class="empty">등록된 진행 기업이 없습니다.</div>'}</div>`;
+ $('view').querySelectorAll('[data-co]').forEach(b=>b.onclick=()=>{coSel=b.dataset.co;companiesView()});
+ $('view').querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>saveCo(companies.filter(x=>x.name!==b.dataset.del)));
+ if(canEdit)$('addco').onsubmit=e=>{e.preventDefault();const n=$('coName').value.trim(),ind=$('coInd').value.trim();if(!n||!ind)return;coSel=n;saveCo([...companies.filter(x=>x.name!==n),{name:n,industry:ind}])};}
+function saveCo(){}
+
+/* 상세 패널 */
+function openDetail(id){const i=items.find(x=>x._id===id);if(!i)return;sel=id;read.add(id);store('dm-read',[...read].slice(-2000));
+ const d=i.deal||{},row=(k,v)=>v?`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`:'';
+ const links=[{label:`원문 보기 (${i.outlet})`,url:i.url},...(i.links||[])].filter(l=>okUrl(l.url));
+ $('ph').hidden=true;$('dBody').hidden=false;
+ $('dBody').innerHTML=`<button class="back" id="back">← 목록으로</button>
+ <div class="meta"><span class="out">${esc(i.outlet)}</span><span class="tg">${esc(CAT[i.cat]||i.cat)}</span>${d.stage?`<span class="tg st">${esc(d.stage)}</span>`:''}<span>${esc(i.published)}</span></div>
+ <h2>${esc(i.title)}</h2>
+ ${(d.target||d.buyer)?`<dl class="deal">${row('대상',d.target)}${row('인수자',d.buyer)}${row('매도자',d.seller)}${row('금액',d.amount)}${row('단계',d.stage)}${row('섹터',i.sector)}</dl>`:''}
+ ${i.lead?`<p class="lead">${esc(i.lead)}</p>`:''}
+ ${(i.qa||[]).length?`<dl class="qa">${i.qa.map(x=>`<dt>${esc(x.q)}</dt><dd>${esc(x.a)}</dd>`).join('')}</dl>`:(i.summary?`<p>${esc(i.summary)}</p>`:'')}
+ ${i.point?`<p class="pt"><b>소싱 시사점</b>${esc(i.point)}</p>`:''}
+ ${i.headline?`<p class="orig">원문 제목: ${esc(i.headline)}</p>`:''}
+ <div class="btns">${d.target?`<button class="btn" data-track="${esc(d.target)}">이 거래의 진행 이력 보기</button>`:''}${links.map((l,n)=>`<a class="btn ${n?'':'pri'}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('')}</div>`;
+ $('detail').classList.add('open');$('detail').scrollTop=0;$('back').onclick=closeDetail;
+ document.querySelectorAll('[data-id]').forEach(c=>{if(c.classList.contains('card')){c.setAttribute('aria-current',c.dataset.id===id);if(c.dataset.id===id){c.classList.remove('unread');c.classList.add('read')}}});}
+function openDeal(target){const arts=items.filter(i=>i.deal?.target===target).sort((a,b)=>String(a.published).localeCompare(String(b.published)));if(!arts.length)return;
+ selDeal=target;const last=arts[arts.length-1],d=last.deal,row=(k,v)=>v?`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`:'';
+ $('ph').hidden=true;$('dBody').hidden=false;
+ $('dBody').innerHTML=`<button class="back" id="back">← 목록으로</button>
+ <div class="meta"><span class="tg">거래 추적</span>${d.stage?`<span class="tg st">${esc(d.stage)}</span>`:''}<span>관련 기사 ${arts.length}건</span></div>
+ <h2>${esc(target)}</h2>
+ <dl class="deal">${row('현재 단계',d.stage)}${row('인수자',d.buyer)}${row('매도자',d.seller)}${row('금액',d.amount)}${row('섹터',last.sector)}${row('최근 보도',last.published)}</dl>
+ <h3 style="font-size:14px;margin:0 0 8px">진행 이력</h3>
+ <ol class="tl">${arts.map(a=>`<li><span class="note">${esc(String(a.published).replace(/-/g,'.'))}</span> ${a.deal?.stage?`<span class="tg st">${esc(a.deal.stage)}</span>`:''}<button class="tlb" data-open="${esc(a._id)}">${esc(a.title)}</button><span class="note">${esc(a.outlet)}</span>${okUrl(a.url)?` <a class="lnk" href="${esc(a.url)}" target="_blank" rel="noopener">원문 ↗</a>`:''}</li>`).join('')}</ol>`;
+ $('detail').classList.add('open');$('detail').scrollTop=0;$('back').onclick=closeDetail;
+ document.querySelectorAll('tr[data-deal]').forEach(t=>t.classList.toggle('on',t.dataset.deal===target));}
+function closeDetail(){$('detail').classList.remove('open')}
+
+/* 라우팅과 렌더 */
+const VIEWS={feed:['뉴스룸','국내 M&A 딜 뉴스',[['feed','뉴스피드'],['dart','DART 공시']]],dart:['뉴스룸','상장사 공시',[['feed','뉴스피드'],['dart','DART 공시']]],tracker:['트래커','대상 회사별 거래 현황',[]],brief:['브리핑','회차별 핵심 요약',[]],companies:['진행 기업','기업 뉴스와 산업 뉴스',[]]};
+function render(){const [t,s,tabs]=VIEWS[view]||VIEWS.feed;const k=kst();
+ $('hTitle').textContent=t;$('hSub').textContent=`${s}  ${+k.date.slice(5,7)}월 ${+k.date.slice(8)}일`;
+ $('tabs').innerHTML=tabs.map(([v,l])=>`<button class="tab" role="tab" data-v="${v}" aria-selected="${v===view}">${l}</button>`).join('');
+ const nv=view==='dart'?'feed':view;document.querySelectorAll('.nav,.mob button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===nv?'page':'false'));
+ if(view==='feed')feedView(null);else if(view==='dart')feedView(['filing']);else if(view==='tracker')trackerView();else if(view==='brief')briefView();else companiesView();
+ status();}
+function go(v){view=VIEWS[v]?v:'feed';if(location.hash!=='#'+view)history.replaceState(null,'','#'+view);if(view!=='feed')scope='all';render();$('view').scrollIntoView?.({block:'start'})}
+document.addEventListener('click',e=>{const nav=e.target.closest('.nav,.mob button,.tab');if(nav){go(nav.dataset.v);return}
+ const tr=e.target.closest('[data-track]');if(tr){e.preventDefault();q='';selDeal=tr.dataset.track;go('tracker');openDeal(selDeal);return}
+ const op=e.target.closest('[data-open]');if(op){openDetail(op.dataset.open);return}
+ const dr=e.target.closest('[data-deal]');if(dr){openDeal(dr.dataset.deal);return}
+ if(e.target.closest('[data-stop]'))return;const c=e.target.closest('[data-id]');if(c)openDetail(c.dataset.id);});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'){const c=e.target.closest?.('[data-id]');if(c)openDetail(c.dataset.id);const r=e.target.closest?.('tr[data-deal]');if(r)openDeal(r.dataset.deal)}if(e.key==='Escape')closeDetail()});
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v&&v!==view&&VIEWS[v]){view=v;render()}});
+view=VIEWS[location.hash.slice(1)]?location.hash.slice(1):'feed';render();setInterval(status,60e3);
+
+(async()=>{
+ try{const [e,c]=await Promise.all([fetch('data/editions.json',{cache:'no-store'}).then(r=>r.json()),fetch('data/companies.json',{cache:'no-store'}).then(r=>r.ok?r.json():{list:[]}).catch(()=>({list:[]}))]);
+  eds=(e.editions||[]).sort((a,b)=>String(b.createdAt).localeCompare(String(a.createdAt)));companies=c.list||[];build();render();}
+ catch(err){$('view').innerHTML='<div class="list"><div class="empty">데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주십시오.</div></div>'}
+})();
+}
+</script>
+</body>
+</html>
