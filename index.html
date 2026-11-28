@@ -145,20 +145,20 @@ label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{
 <div class="app">
   <nav class="rail" aria-label="메뉴">
     <div class="logo"><i>D</i>딜 소싱 브리프</div>
-    <button class="nav" data-v="feed">뉴스룸 <b id="nFeed"></b></button>
-    <button class="nav" data-v="companies">진행 기업 <b id="nCo"></b></button>
-    <button class="nav" data-v="tracker">트래커 <b id="nTrack"></b></button>
-    <button class="nav" data-v="brief">브리핑 <b id="nBrief"></b></button>
-    <div class="grp">분석</div>
-    <button class="nav" data-v="exits">회수 매물</button>
-    <button class="nav" data-v="precedents">선례 거래</button>
-    <button class="nav" data-v="firms">기관 포트폴리오</button>
+    <button class="nav" data-v="feed">시장 동향 <b id="nFeed"></b></button>
+    <button class="nav" data-v="companies">진행 기업 동향 <b id="nCo"></b></button>
+    <button class="nav" data-v="tracker">거래 진행 현황 <b id="nTrack"></b></button>
+    <button class="nav" data-v="brief">핵심 요약 <b id="nBrief"></b></button>
+    <div class="grp">소싱 분석</div>
+    <button class="nav" data-v="exits">매각 후보 자산</button>
+    <button class="nav" data-v="precedents">유사 거래 가치평가</button>
+    <button class="nav" data-v="firms">운용사별 투자 현황</button>
     <div class="status"><span class="live">자동 수집 중</span><span id="stLast">마지막 업데이트 --:--</span><span id="stNext">다음 스캔 --</span><span id="stCnt">0건 추적 중</span></div>
   </nav>
 
   <main class="main">
     <div class="head">
-      <h1 id="hTitle">뉴스룸</h1>
+      <h1 id="hTitle">시장 동향</h1>
       <p id="hSub">국내 M&A 거래 뉴스</p>
       <div class="tabs" role="tablist" id="tabs"></div>
     </div>
@@ -170,7 +170,7 @@ label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{
   </aside>
 </div>
 <nav class="mob" aria-label="하단 메뉴">
-  <button data-v="feed">뉴스룸</button><button data-v="companies">진행 기업</button><button data-v="tracker">트래커</button><button data-v="exits">분석</button><button data-v="brief">브리핑</button>
+  <button data-v="feed">시장 동향</button><button data-v="companies">진행 기업</button><button data-v="tracker">거래 현황</button><button data-v="exits">소싱 분석</button><button data-v="brief">핵심 요약</button>
 </nav>
 
 <script>
@@ -317,7 +317,7 @@ function closeDetail(){document.querySelector('.app').classList.remove('has-deta
 /* 분석: 회수 매물, 선례 거래, 기관 포트폴리오, 기업 재무 해석 */
 let firmOpen=false;
 let AN={exits:[],prec:[],pf:{firms:[]},fin:{companies:{}}},anF='all',anQ='',firmType='전체';
-const ANTABS=[['exits','회수 매물'],['precedents','선례 거래'],['firms','기관 포트폴리오']],ANV=['exits','precedents','firms'];
+const ANTABS=[['exits','매각 후보 자산'],['precedents','유사 거래 가치평가'],['firms','운용사별 투자 현황']],ANV=['exits','precedents','firms'];
 const srcLinks=s=>(s||[]).filter(x=>okUrl(x.url)).map(x=>`<a class="lnk" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>`).join(' ');
 const finKey=n=>{n=String(n||'');const c=AN.fin.companies||{};if(c[n])return n;return Object.keys(c).find(k=>n.includes(k))||''};
 const coLink=n=>{const k=finKey(n);return k?`<button class="colink" data-fin="${esc(k)}" title="재무 해석 보기">${esc(n)}</button>`:esc(n)};
@@ -388,7 +388,7 @@ document.addEventListener('click',e=>{const f=e.target.closest('[data-fin]');if(
  if(t.dataset.exit)openExit(+t.dataset.exit);else if(t.dataset.prec)openPrec(+t.dataset.prec);else openPfa(t.dataset.pfa)},true);
 
 /* 라우팅과 렌더 */
-const VIEWS={feed:['뉴스룸','국내 M&A 거래 뉴스',[['feed','뉴스피드'],['dart','DART 공시']]],dart:['뉴스룸','상장사 공시',[['feed','뉴스피드'],['dart','DART 공시']]],tracker:['트래커','대상 회사별 거래 현황',[]],brief:['브리핑','회차별 핵심 요약',[]],companies:['진행 기업','기업 뉴스와 산업 뉴스',[]],exits:['회수 매물','매각 신호가 있는 자산',ANTABS],precedents:['선례 거래','거래 금액과 기업가치 지표',ANTABS],firms:['기관 포트폴리오','기관별 투자 자산과 미팅 질문',ANTABS]};
+const VIEWS={feed:['시장 동향','국내 M&A 거래 뉴스',[['feed','언론 보도'],['dart','상장사 공시']]],dart:['시장 동향','DART 상장사 공시',[['feed','언론 보도'],['dart','상장사 공시']]],tracker:['거래 진행 현황','대상 회사별 거래 단계',[]],brief:['핵심 요약','회차별 시장 요약',[]],companies:['진행 기업 동향','기업 뉴스와 산업 뉴스',[]],exits:['매각 후보 자산','매각 신호가 있는 자산',ANTABS],precedents:['유사 거래 가치평가','거래 금액과 기업가치 지표',ANTABS],firms:['운용사별 투자 현황','운용사별 투자 자산과 미팅 질문',ANTABS]};
 function render(){const [t,s,tabs]=VIEWS[view]||VIEWS.feed;const k=kst();
  $('hTitle').textContent=t;$('hSub').textContent=`${s}  ${+k.date.slice(5,7)}월 ${+k.date.slice(8)}일`;
  $('tabs').classList.toggle('mobonly',ANV.includes(view));$('tabs').innerHTML=tabs.map(([v,l])=>`<button class="tab" role="tab" data-v="${v}" aria-selected="${v===view}">${l}</button>`).join('');
