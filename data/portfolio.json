@@ -1,0 +1,659 @@
+{
+ "basis": "보도와 공시에 나온 수치입니다. 배수는 회수 금액 또는 평가가치를 투자 금액으로 나눈 값입니다. 부서나 펀드가 보도되지 않은 경우 '추정' 또는 '보도 미확인'으로 표시합니다.",
+ "league": {
+  "title": "VC 리그테이블",
+  "note": "벤처투자종합포털은 투자자를 운용 규모 구간(1,000억원 이상 등)으로만 검색하게 하고 순위는 제공하지 않습니다. 순위는 딜사이트 리그테이블 기준입니다.",
+  "rows": [
+   {
+    "k": "운용자산 1위(2026년 상반기)",
+    "v": "한국투자파트너스 3조8,921억원",
+    "src": {
+     "label": "딜사이트 7/14",
+     "url": "https://dealsite.co.kr/articles/164849"
+    }
+   },
+   {
+    "k": "회수 1위(2026년 상반기)",
+    "v": "인터베스트, 에임드바이오 회수 약 1,700억원",
+    "src": {
+     "label": "딜사이트 7/15",
+     "url": "https://dealsite.co.kr/articles/164847"
+    }
+   },
+   {
+    "k": "회수 1위, 2위(2025년)",
+    "v": "에이티넘인베스트먼트 3,113억원, 한국투자파트너스 2,560억원",
+    "src": {
+     "label": "딜사이트 2/10",
+     "url": "https://dealsite.co.kr/articles/155452"
+    }
+   }
+  ],
+  "links": [
+   {
+    "label": "벤처투자종합포털 투자자 검색",
+    "url": "https://www.vcs.go.kr/web/portal/investor/list"
+   },
+   {
+    "label": "THE VC 투자자 리더보드",
+    "url": "https://thevc.kr/investor-leaderboard"
+   }
+  ]
+ },
+ "firms": [
+  {
+   "name": "인터베스트",
+   "type": "VC",
+   "memo": "2026년 상반기 VC 회수 1위입니다. 에임드바이오 한 종목이 상반기 회수의 약 60%를 차지했습니다.",
+   "assets": [
+    {
+     "name": "오름테라퓨틱",
+     "sector": "바이오",
+     "unit": "바이오헬스케어 펀드(대표펀드매니저 이태용 대표)",
+     "unitBasis": "보도",
+     "status": "일부 회수",
+     "multiple": 12,
+     "multBasis": "보도(전망)",
+     "invest": "",
+     "perf": "잔여 약 12만주를 현 주가에 정리하면 총 회수금이 원금의 12배를 넘을 것으로 보도됐습니다.",
+     "best": "펀드 원금 대비 12배 이상 회수가 예상됩니다.",
+     "sourcing": "인터베스트는 10년간 바이오헬스케어 펀드로 투자를 유지했습니다. 펀드 만기에 따른 회수 우려에도 보유를 택했습니다.",
+     "question": "펀드 만기가 다가올 때 출자자를 설득해 보유를 유지한 근거는 무엇이었나요?",
+     "src": [
+      {
+       "label": "딜사이트",
+       "url": "https://dealsite.co.kr/articles/153874"
+      }
+     ]
+    },
+    {
+     "name": "에임드바이오",
+     "sector": "바이오(ADC)",
+     "unit": "인터베스트딥테크투자조합",
+     "unitBasis": "공시",
+     "status": "일부 회수",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "pre-IPO 511억원 라운드 공동 주도",
+     "perf": "2026년 2월 100만주를 주당 5만1,803원에 매각해 518억원을 회수했습니다. 잔여 지분율은 13.3%입니다.",
+     "best": "상반기에 약 1,700억원을 회수했습니다.",
+     "sourcing": "인터베스트는 기존 주요 투자자로서 2025년 pre-IPO 511억원 라운드를 다른 기존 투자자와 함께 주도했습니다.",
+     "question": "주가가 공모가 1만1,000원의 5배 수준일 때 잔여 지분 13.3%의 회수 시점은 어떤 기준으로 정하시나요?",
+     "src": [
+      {
+       "label": "데일리팜 2/7",
+       "url": "https://dailypharm.com/user/news/335520"
+      },
+      {
+       "label": "딜사이트 7/15",
+       "url": "https://dealsite.co.kr/articles/164847"
+      },
+      {
+       "label": "바이오스펙테이터",
+       "url": "https://www.biospectator.com/news/view/25278"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "위벤처스",
+   "type": "VC",
+   "memo": "",
+   "assets": [
+    {
+     "name": "알지노믹스",
+     "sector": "바이오",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "회수",
+     "multiple": 10,
+     "multBasis": "보도(10배 초과)",
+     "invest": "",
+     "perf": "2026년 상반기 회수 시장을 이끈 바이오 종목으로 보도됐습니다.",
+     "best": "투자 원금의 10배가 넘는 회수 성과를 거뒀습니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "초기 바이오 기업의 임상 단계 위험은 투자 당시 어떻게 평가하셨나요?",
+     "src": [
+      {
+       "label": "딜사이트 7/15",
+       "url": "https://dealsite.co.kr/articles/164847"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "컴퍼니케이파트너스",
+   "type": "VC",
+   "memo": "",
+   "assets": [
+    {
+     "name": "에이비엘바이오",
+     "sector": "바이오",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "회수",
+     "multiple": 10,
+     "multBasis": "보도(약 10배)",
+     "invest": "",
+     "perf": "2026년 상반기 회수 시장을 이끈 바이오 종목으로 보도됐습니다.",
+     "best": "약 10배의 투자 배수를 달성했습니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "같은 종목에 투자한 다른 VC보다 높은 배수를 낸 진입 시점과 단가는 어땠나요?",
+     "src": [
+      {
+       "label": "딜사이트 7/15",
+       "url": "https://dealsite.co.kr/articles/164847"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "에이티넘인베스트먼트",
+   "type": "VC",
+   "memo": "2025년 VC 회수 1위(3,113억원)입니다. 에이티넘성장투자조합2023은 결성 약 2년 6개월 만에 납입 원금의 35%를 분배했습니다(DPI 0.35배).",
+   "assets": [
+    {
+     "name": "에이비엘바이오",
+     "sector": "바이오",
+     "unit": "에이티넘성장투자조합2023",
+     "unitBasis": "보도",
+     "status": "일부 회수",
+     "multiple": 6,
+     "multBasis": "보도(약 6배)",
+     "invest": "",
+     "perf": "일라이릴리와 3조7,000억원 규모 기술이전 계약을 맺은 뒤 기업가치가 올랐고, 에이티넘은 일부 지분을 회수했습니다.",
+     "best": "약 6배 수익을 확정했습니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "기술이전 발표 직후 전량이 아닌 중간 회수를 택한 판단 기준은 무엇이었나요?",
+     "src": [
+      {
+       "label": "딜사이트 2/10",
+       "url": "https://dealsite.co.kr/articles/155452"
+      }
+     ]
+    },
+    {
+     "name": "크레이버(스킨1004)",
+     "sector": "K-뷰티",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "회수",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "매출 6,500억원을 기록한 크레이버가 약 2,456억원에 매각됐습니다.",
+     "best": "부제에서 에이비엘바이오와 함께 6~10배 회수 사례로 소개됐습니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "K-뷰티 브랜드를 전략적 투자자와 재무적 투자자 중 어느 쪽에 매각할지 어떻게 정하셨나요?",
+     "src": [
+      {
+       "label": "딜사이트 2/10",
+       "url": "https://dealsite.co.kr/articles/155452"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "미래에셋벤처투자",
+   "type": "VC",
+   "memo": "",
+   "assets": [
+    {
+     "name": "씨엠티엑스",
+     "sector": "반도체 소재",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "보유(상장)",
+     "multiple": 5.44,
+     "multBasis": "계산(3/9 종가)",
+     "invest": "약 80억원(주당 2만5,000원)",
+     "perf": "2025년 11월 코스닥에 상장했습니다. 2026년 3월 9일 종가는 13만6,000원입니다.",
+     "best": "종가가 취득 단가의 5.4배입니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "보호예수가 풀린 뒤 지분을 나눠 파는 순서와 가격 기준은 어떻게 정하셨나요?",
+     "src": [
+      {
+       "label": "IB토마토 3/12",
+       "url": "https://newstomato.com/ReadNews.aspx?no=1293797"
+      }
+     ]
+    },
+    {
+     "name": "세미파이브",
+     "sector": "반도체 설계",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "보유(상장)",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "후속 투자 포함 약 360억원",
+     "perf": "2025년 12월 코스닥에 상장했습니다.",
+     "best": "2019년 첫 투자 뒤 후속 투자로 투자 규모를 약 360억원까지 늘렸습니다.",
+     "sourcing": "미래에셋벤처투자는 2019년 첫 투자 뒤 후속 투자를 이어갔습니다.",
+     "question": "첫 투자 이후 후속 투자 규모를 늘린 판단 근거는 무엇이었나요?",
+     "src": [
+      {
+       "label": "IB토마토 3/12",
+       "url": "https://newstomato.com/ReadNews.aspx?no=1293797"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "한국투자파트너스",
+   "type": "VC",
+   "memo": "2026년 상반기 VC 운용자산 1위(3조8,921억원)입니다. 2025년 회수는 2위(2,560억원)입니다.",
+   "assets": [
+    {
+     "name": "리업(Re-Up) 시리즈 펀드",
+     "sector": "포트폴리오 후속 투자",
+     "unit": "한국투자Re-UpII펀드(4,830억원)",
+     "unitBasis": "보도",
+     "status": "일부 회수",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "2026년 1월 포트폴리오 주가 하락으로 지분법손실이 늘었다는 보도가 나왔습니다.",
+     "best": "2025년 리업 시리즈로 약 1,000억원을 회수했습니다.",
+     "sourcing": "성장성이 검증된 기존 포트폴리오에 후속 투자하는 전략입니다. 황만순 대표와 김동엽 CIO가 운용역으로 참여합니다.",
+     "question": "기존 포트폴리오 중 후속 투자 대상을 고르는 기준은 무엇인가요?",
+     "src": [
+      {
+       "label": "딜사이트 2/10",
+       "url": "https://dealsite.co.kr/articles/155395"
+      },
+      {
+       "label": "딜사이트 1/15",
+       "url": "https://dealsite.co.kr/articles/154175"
+      }
+     ]
+    },
+    {
+     "name": "스페이스X",
+     "sector": "우주항공",
+     "unit": "리업 시리즈(추정)",
+     "unitBasis": "추정",
+     "status": "보유",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "약 140억원",
+     "perf": "비상장 해외 기업 지분으로 보유 중입니다.",
+     "best": "보도 미확인",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "비상장 해외 기업 지분의 평가가치 변동을 펀드 수익률에 어떻게 반영하시나요?",
+     "src": [
+      {
+       "label": "딜사이트 2/10",
+       "url": "https://dealsite.co.kr/articles/155395"
+      }
+     ]
+    },
+    {
+     "name": "엠앤씨솔루션",
+     "sector": "방산 부품",
+     "unit": "PE본부",
+     "unitBasis": "보도",
+     "status": "인수 무산",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "3월 우선협상대상자로 선정됐으나 주가 급락으로 프로젝트 펀드 결성에 실패해 8월 협상이 종료됐습니다.",
+     "best": "해당 없음",
+     "sourcing": "웰투시인베스트먼트와 소시어스PE가 보유한 경영권 지분 73.78% 매각에 참여했습니다.",
+     "question": "프로젝트 펀드 출자자 모집이 무산된 뒤 방산 부품사 투자를 다시 검토할 계획이 있나요?",
+     "src": [
+      {
+       "label": "딜사이트 8/14",
+       "url": "https://dealsite.co.kr/articles/167132"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BNK벤처투자",
+   "type": "VC",
+   "memo": "운용자산은 2026년 7월 기준 5,000억원 중반으로 보도됐습니다. 부울경 지역 투자 비중이 50% 이상입니다.",
+   "assets": [
+    {
+     "name": "우듬지팜",
+     "sector": "농식품",
+     "unit": "유큐아이피농식품투자조합2호, 유큐아이피혁신성장팔로우온투자조합",
+     "unitBasis": "보도",
+     "status": "일부 회수",
+     "multiple": 4.3,
+     "multBasis": "보도(합병가액 기준)",
+     "invest": "전환사채 3회, 총 45억원",
+     "perf": "2021년 9월과 11월 구주 일부를 매각했습니다. 잔여 지분가치는 합병가액 기준 197억원입니다.",
+     "best": "잔여 지분가치만으로 총 투자액의 4.3배입니다.",
+     "sourcing": "BNK벤처투자는 농식품 펀드를 연속 운용해 왔고, 우듬지팜 전환사채를 3회에 걸쳐 매입했습니다.",
+     "question": "전환사채를 3회에 나눠 매입한 이유와 보통주 전환 시점의 판단 기준은 무엇이었나요?",
+     "src": [
+      {
+       "label": "딜사이트",
+       "url": "https://dealsite.co.kr/articles/99021"
+      }
+     ]
+    },
+    {
+     "name": "미래창조 BNK투자조합",
+     "sector": "펀드(14개사 투자)",
+     "unit": "미래창조 BNK투자조합(300억원)",
+     "unitBasis": "보도",
+     "status": "회수 완료",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "투자한 14개 기업 중 7개가 상장했고, 원금 이상을 출자자에게 분배했습니다.",
+     "best": "2021년 기준 펀드 IRR이 12% 이상입니다.",
+     "sourcing": "2013년 모태펀드 미래창조펀드 출자사업에서 운용사로 선정돼 결성했습니다.",
+     "question": "14개 투자 기업 중 7개가 상장한 펀드에서 상장 가능성이 높은 기업을 고른 기준은 무엇이었나요?",
+     "src": [
+      {
+       "label": "딜사이트 2021/7/30",
+       "url": "https://dealsite.co.kr/articles/76816"
+      }
+     ]
+    },
+    {
+     "name": "나라스페이스",
+     "sector": "우주항공",
+     "unit": "지역 특화 펀드(추정)",
+     "unitBasis": "추정",
+     "status": "회수",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "2025년 12월 17일 회수가 기록됐습니다.",
+     "best": "상장 후 회수 사례로 소개됐습니다.",
+     "sourcing": "투자 기업 상장으로 거둔 수익을 지역에 재투자하는 사례로 소개됐습니다.",
+     "question": "지역 기업 회수 차익을 지역 재투자로 연결하는 구조를 어떻게 운영하시나요?",
+     "src": [
+      {
+       "label": "PitchBook",
+       "url": "https://pitchbook.com/profiles/investor/459191-08"
+      },
+      {
+       "label": "자소설닷컴 기업분석",
+       "url": "https://jasoseol.com/companies/13011/insights"
+      }
+     ]
+    },
+    {
+     "name": "지투지바이오",
+     "sector": "바이오",
+     "unit": "지역 특화 펀드(추정)",
+     "unitBasis": "추정",
+     "status": "회수",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "2025년 8월 14일 회수가 기록됐습니다.",
+     "best": "상장 후 회수 사례로 소개됐습니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "바이오 기업의 상장 후 보호예수 기간에 회수 계획을 어떻게 세우셨나요?",
+     "src": [
+      {
+       "label": "PitchBook",
+       "url": "https://pitchbook.com/profiles/investor/459191-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MBK파트너스",
+   "type": "PE",
+   "memo": "",
+   "assets": [
+    {
+     "name": "넥스플렉스",
+     "sector": "FCCL 소재",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "계약 체결",
+     "multiple": 1.7,
+     "multBasis": "계산",
+     "invest": "약 5,300억원(2023년)",
+     "perf": "매각 지분가치는 100% 기준 약 9,000억원입니다.",
+     "best": "2025년 매출 2,690억원, 영업이익 750억원으로 전년 대비 각각 약 65%, 83% 늘었습니다.",
+     "sourcing": "MBK파트너스는 2023년 넥스플렉스를 약 5,300억원에 인수했습니다.",
+     "question": "1차 협상 상대가 인수금융 조달에 실패한 뒤 매각 구조를 어떻게 바꾸셨나요?",
+     "src": [
+      {
+       "label": "이데일리 11/13",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=02774886645645392"
+      },
+      {
+       "label": "한국경제 6/1",
+       "url": "https://www.hankyung.com/article/202606019824r"
+      }
+     ]
+    },
+    {
+     "name": "홈플러스",
+     "sector": "유통",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "회생절차",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "11월 27일부터 전국 67개 점포 운영을 일시 중단했습니다.",
+     "best": "해당 없음",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "회생절차 중 점포 단위 매각에서 회수 우선순위는 어떻게 정해지나요?",
+     "src": [
+      {
+       "label": "이투데이",
+       "url": "https://www.etoday.co.kr/news/view/2653997"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "웰투시인베스트먼트, 소시어스PE",
+   "type": "PE",
+   "memo": "",
+   "assets": [
+    {
+     "name": "엠앤씨솔루션",
+     "sector": "방산 부품",
+     "unit": "기업재무안정펀드",
+     "unitBasis": "보도",
+     "status": "일부 회수",
+     "multiple": 1.34,
+     "multBasis": "계산(미실현 포함)",
+     "invest": "약 4,530억원",
+     "perf": "2026년 주가가 77.29% 하락해 매각이 지연되고 있습니다.",
+     "best": "2025년 매출 4,033억원, 영업이익 653억원으로 사상 최대 실적을 냈습니다.",
+     "sourcing": "2021년 두산모트롤을 인수해 민수 사업과 방산 사업을 분리했습니다.",
+     "question": "한국투자파트너스와 협상이 결렬된 뒤 전략적 투자자 매각으로 방향을 바꾸실 계획인가요?",
+     "src": [
+      {
+       "label": "머니투데이(서플 요약) 11/09",
+       "url": "https://supple.kr/news/cmw8xlkpsv38oal9ptyts0cs3"
+      },
+      {
+       "label": "헤럴드경제 3/15",
+       "url": "https://www.heraldk.com/article/2026031517193833407"
+      },
+      {
+       "label": "서울경제 5/21",
+       "url": "https://www.sedaily.com/article/20046922"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "팩텀PE",
+   "type": "PE",
+   "memo": "",
+   "assets": [
+    {
+     "name": "더플레이어스CC",
+     "sector": "골프장",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "매각 추진",
+     "multiple": 1.17,
+     "multBasis": "계산(거론 가격)",
+     "invest": "홀당 약 63억원",
+     "perf": "골프장 이용객이 3년 연속 감소해 거론 가격이 낮아졌습니다.",
+     "best": "거론 가격 홀당 약 74억원은 인수 가격보다 18% 높습니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "이용객 감소 국면에서 골프장 매각 가격을 지킬 방안은 무엇인가요?",
+     "src": [
+      {
+       "label": "딜사이트 11/27",
+       "url": "https://dealsite.co.kr/articles/173521"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IMM PE, IMM인베스트먼트",
+   "type": "PE",
+   "memo": "",
+   "assets": [
+    {
+     "name": "현대LNG해운",
+     "sector": "해운",
+     "unit": "PE와 VC 계열 컨소시엄",
+     "unitBasis": "보도",
+     "status": "회수 완료",
+     "multiple": 1.0,
+     "multBasis": "보도(원금 수준)",
+     "invest": "약 4,000억원",
+     "perf": "안보 심사로 거래 종결까지 1년이 걸렸습니다.",
+     "best": "투자 원금 수준을 회수했습니다.",
+     "sourcing": "2023년 HMM과의 매각 협상이 가격 이견으로 무산된 뒤 다른 원매자를 찾았습니다.",
+     "question": "해외 원매자 매각에서 안보 심사 기간을 줄이려고 어떤 준비를 하셨나요?",
+     "src": [
+      {
+       "label": "서울파이낸스 11/27",
+       "url": "https://www.seoulfn.com/news/articleView.html?idxno=644138"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "프리미어파트너스",
+   "type": "PE",
+   "memo": "",
+   "assets": [
+    {
+     "name": "한국펀드파트너스",
+     "sector": "펀드 사무관리",
+     "unit": "6호 블라인드펀드",
+     "unitBasis": "보도",
+     "status": "인수 진행",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "지분가치 6,800억원대(100% 기준)",
+     "perf": "ETF 순자산이 2025년 말 297조원에서 2026년 9월 말 458조원으로 늘었습니다.",
+     "best": "수익성 기준 국내 2위 펀드 사무관리회사입니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "ETF 시장 성장 외에 사무관리 수수료를 늘릴 다른 방안은 무엇인가요?",
+     "src": [
+      {
+       "label": "파이낸셜뉴스 11/25",
+       "url": "https://www.fnnews.com/news/202611251648002248"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "미래에셋증권",
+   "type": "증권사",
+   "memo": "",
+   "assets": [
+    {
+     "name": "에임드바이오",
+     "sector": "바이오(ADC)",
+     "unit": "IB(상장 주관)와 PI 참여(추정)",
+     "unitBasis": "추정",
+     "status": "보유(상장)",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "pre-IPO 라운드 신규 참여",
+     "perf": "2025년 12월 상장했습니다. 2026년 3월 20일 종가는 공모가 대비 402.7% 높습니다.",
+     "best": "상장 주관과 pre-IPO 투자를 함께 수행했습니다.",
+     "sourcing": "미래에셋증권은 상장 주관사로서 pre-IPO 라운드에 유일한 신규 투자자로 참여했습니다.",
+     "question": "상장 주관과 pre-IPO 투자를 함께 맡을 때 내부 승인은 어떤 절차를 거치나요?",
+     "src": [
+      {
+       "label": "바이오스펙테이터",
+       "url": "https://www.biospectator.com/news/view/25278"
+      },
+      {
+       "label": "IB토마토 3/25",
+       "url": "https://www.newstomato.com/readnews.aspx?no=1295224"
+      }
+     ]
+    },
+    {
+     "name": "스페이스X",
+     "sector": "우주항공",
+     "unit": "고유계정투자(PI)",
+     "unitBasis": "보도",
+     "status": "보유",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "3분기에 약 5,140억원의 세전손실이 발생했습니다.",
+     "best": "2분기에는 평가이익이 이익의 원천이었습니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "해외 비상장 지분의 분기 평가손익 변동을 어떻게 관리하시나요?",
+     "src": [
+      {
+       "label": "DART 3분기보고서",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002051"
+      },
+      {
+       "label": "더밸류뉴스 11/12",
+       "url": "https://thevaluenews.co.kr/news/203226"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NH투자증권",
+   "type": "증권사",
+   "memo": "",
+   "assets": [
+    {
+     "name": "한국펀드파트너스 인수금융",
+     "sector": "인수금융",
+     "unit": "IB(인수금융 주선)",
+     "unitBasis": "보도",
+     "status": "계약 체결",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "프리미어파트너스의 한국펀드파트너스 인수자금을 주선합니다.",
+     "best": "해당 없음",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "펀드 사무관리회사 인수금융에서 담보와 상환 재원은 어떻게 구성하셨나요?",
+     "src": [
+      {
+       "label": "파이낸셜뉴스 11/4",
+       "url": "https://www.fnnews.com/news/202611040903304791"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

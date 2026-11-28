@@ -24,8 +24,35 @@
     {
      "label": "조선비즈 3/4",
      "url": "https://news.nate.com/view/20260304n30435"
+    },
+    {
+     "label": "딜사이트 8/14",
+     "url": "https://dealsite.co.kr/articles/167132"
+    },
+    {
+     "label": "헤럴드경제 3/15",
+     "url": "https://www.heraldk.com/article/2026031517193833407"
     }
-   ]
+   ],
+   "buyers": {
+    "status": "결렬 후 재추진",
+    "names": [
+     "한화",
+     "현대로템",
+     "LIG넥스원"
+    ],
+    "note": "한국투자파트너스 PE본부가 3월 우선협상대상자로 선정됐으나 8월 펀드 결성 실패로 협상이 종료됐습니다. 이후 대기업 전략적 투자자가 후보로 거론됩니다.",
+    "src": [
+     {
+      "label": "딜사이트 8/14",
+      "url": "https://dealsite.co.kr/articles/167132"
+     },
+     {
+      "label": "헤럴드경제 3/15",
+      "url": "https://www.heraldk.com/article/2026031517193833407"
+     }
+    ]
+   }
   },
   {
    "asset": "더플레이어스CC",
@@ -47,7 +74,18 @@
      "label": "딜사이트 11/27",
      "url": "https://dealsite.co.kr/articles/173521"
     }
-   ]
+   ],
+   "buyers": {
+    "status": "미공개",
+    "names": [],
+    "note": "팩텀PE가 인수 후보를 찾은 것으로 보도됐으나 후보 이름은 공개되지 않았습니다.",
+    "src": [
+     {
+      "label": "딜사이트 11/27",
+      "url": "https://dealsite.co.kr/articles/173521"
+     }
+    ]
+   }
   },
   {
    "asset": "홈플러스",
@@ -69,7 +107,20 @@
      "label": "이투데이 11/27",
      "url": "https://www.etoday.co.kr/news/view/2653997"
     }
-   ]
+   ],
+   "buyers": {
+    "status": "인수의향서 제출",
+    "names": [
+     "더와이즈그룹 컨소시엄"
+    ],
+    "note": "더와이즈그룹 컨소시엄이 11월 26일 잔존 사업 인수의향서를 제출했습니다.",
+    "src": [
+     {
+      "label": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2653997"
+     }
+    ]
+   }
   },
   {
    "asset": "HPSP",
@@ -90,7 +141,13 @@
      "label": "DART 전자공시",
      "url": "https://dart.fss.or.kr/"
     }
-   ]
+   ],
+   "buyers": {
+    "status": "후보 없음",
+    "names": [],
+    "note": "매각 절차가 시작되지 않아 거론되는 인수 후보가 없습니다.",
+    "src": []
+   }
   },
   {
    "asset": "에이텍솔루션",
@@ -112,7 +169,20 @@
      "label": "디일렉 11/27",
      "url": "https://www.thelec.kr/news/articleView.html?idxno=66015"
     }
-   ]
+   ],
+   "buyers": {
+    "status": "인수자 확정",
+    "names": [
+     "티이엠씨"
+    ],
+    "note": "티이엠씨가 재무적투자자 지분을 사들여 지분 51% 확보를 추진합니다.",
+    "src": [
+     {
+      "label": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66015"
+     }
+    ]
+   }
   },
   {
    "asset": "케이쓰리아이",
@@ -133,7 +203,20 @@
      "label": "스페셜타임스 11/27",
      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491096"
     }
-   ]
+   ],
+   "buyers": {
+    "status": "계약 해제",
+    "names": [
+     "제이스커머스 외 1인"
+    ],
+    "note": "제이스커머스 외 1인과 맺은 210억원 주식양수도 계약이 11월 27일 해제됐습니다.",
+    "src": [
+     {
+      "label": "스페셜타임스",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491096"
+     }
+    ]
+   }
   },
   {
    "asset": "SK팜테코",
@@ -154,7 +237,22 @@
      "label": "알파경제 11/27",
      "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=200494"
     }
-   ]
+   ],
+   "buyers": {
+    "status": "거론",
+    "names": [
+     "맥쿼리자산운용",
+     "베인캐피탈",
+     "한앤컴퍼니"
+    ],
+    "note": "세 곳이 인수 후보로 거론됩니다. 인수의향서 제출 여부는 보도되지 않았습니다.",
+    "src": [
+     {
+      "label": "알파경제",
+      "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=200494"
+     }
+    ]
+   }
   },
   {
    "asset": "다올투자증권",
@@ -175,7 +273,22 @@
      "label": "한국경제 11/25",
      "url": "https://www.hankyung.com/article/2026112585416"
     }
-   ]
+   ],
+   "buyers": {
+    "status": "거론",
+    "names": [
+     "DB손해보험",
+     "유진그룹",
+     "LF그룹"
+    ],
+    "note": "세 곳이 잠재 인수 후보로 거론됩니다. 다올투자증권은 확인된 사항이 없다고 밝혔습니다.",
+    "src": [
+     {
+      "label": "한국경제 11/25",
+      "url": "https://www.hankyung.com/article/2026112585416"
+     }
+    ]
+   }
   },
   {
    "asset": "라이쏠",
@@ -196,7 +309,18 @@
      "label": "딜사이트(헤럴드경제 인용) 11/26",
      "url": "https://dealsite.co.kr/articles/173622"
     }
-   ]
+   ],
+   "buyers": {
+    "status": "미공개",
+    "names": [],
+    "note": "매각 주관사 삼정KPMG가 원매자를 찾고 있으며 후보 이름은 공개되지 않았습니다.",
+    "src": [
+     {
+      "label": "딜사이트",
+      "url": "https://dealsite.co.kr/articles/173622"
+     }
+    ]
+   }
   },
   {
    "asset": "HLL중앙",
@@ -218,7 +342,21 @@
      "label": "블로터 11/27",
      "url": "https://www.bloter.net/news/articleView.html?idxno=679857"
     }
-   ]
+   ],
+   "buyers": {
+    "status": "2파전",
+    "names": [
+     "하이브",
+     "아이즈"
+    ],
+    "note": "인수 후보가 하이브와 아이즈 두 곳으로 좁혀졌습니다.",
+    "src": [
+     {
+      "label": "블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=679857"
+     }
+    ]
+   }
   }
  ]
 }
