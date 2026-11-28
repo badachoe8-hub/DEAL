@@ -1,66 +1,10 @@
 {
  "basis": "보도와 공시에 나온 수치입니다. 배수는 회수 금액 또는 평가가치를 투자 금액으로 나눈 값입니다. 부서나 펀드가 보도되지 않은 경우 '추정' 또는 '보도 미확인'으로 표시합니다.",
- "league": {
-  "title": "VC 리그테이블",
-  "note": "벤처투자종합포털은 투자자를 운용 규모 구간(1,000억원 이상 등)으로만 검색하게 하고 순위는 제공하지 않습니다. 순위는 딜사이트 리그테이블 기준입니다.",
-  "rows": [
-   {
-    "k": "운용자산 1위(2026년 상반기)",
-    "v": "한국투자파트너스 3조8,921억원",
-    "src": {
-     "label": "딜사이트 7/14",
-     "url": "https://dealsite.co.kr/articles/164849"
-    }
-   },
-   {
-    "k": "회수 순위(2026년 상반기)",
-    "v": "1위 인터베스트 2,932억원, 2위 KB인베스트먼트 2,220억원, 3위 우리벤처파트너스 2,189억원, 4위 한국투자파트너스 2,141억원, 5위 스톤브릿지벤처스 1,863억원",
-    "src": {
-     "label": "딜사이트 7/15",
-     "url": "https://dealsite.co.kr/articles/164847"
-    }
-   },
-   {
-    "k": "펀드레이징 1위(2026년 상반기)",
-    "v": "KB인베스트먼트 2,171억원",
-    "src": {
-     "label": "딜사이트 7/15",
-     "url": "https://dealsite.co.kr/articles/164841"
-    }
-   },
-   {
-    "k": "운용자산 순위(2025년 말)",
-    "v": "1위 한국투자파트너스 3조8,017억원, 2위 KB인베스트먼트 2조5,124억원, 3위 SBVA 2조2,916억원",
-    "src": {
-     "label": "딜사이트 2/10",
-     "url": "https://dealsite.co.kr/articles/155635"
-    }
-   },
-   {
-    "k": "회수 1위, 2위(2025년)",
-    "v": "에이티넘인베스트먼트 3,113억원, 한국투자파트너스 2,560억원",
-    "src": {
-     "label": "딜사이트 2/10",
-     "url": "https://dealsite.co.kr/articles/155452"
-    }
-   }
-  ],
-  "links": [
-   {
-    "label": "벤처투자종합포털 투자자 검색",
-    "url": "https://www.vcs.go.kr/web/portal/investor/list"
-   },
-   {
-    "label": "THE VC 투자자 리더보드",
-    "url": "https://thevc.kr/investor-leaderboard"
-   }
-  ]
- },
  "firms": [
   {
    "name": "인터베스트",
    "type": "VC",
-   "memo": "2026년 상반기 VC 회수 1위(2,932억원)입니다. 상반기 14개 포트폴리오에서 회수했습니다.",
+   "memo": "2026년 상반기 VC 회수 1위(2,932억원), 투자 3위(1,898억원)입니다. 상반기 14개 포트폴리오에서 회수했습니다.",
    "assets": [
     {
      "name": "오름테라퓨틱",
@@ -80,7 +24,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/153874"
       }
-     ]
+     ],
+     "year": "2016년경(10년 보유 보도)"
     },
     {
      "name": "에임드바이오",
@@ -108,7 +53,8 @@
        "label": "바이오스펙테이터",
        "url": "https://www.biospectator.com/news/view/25278"
       }
-     ]
+     ],
+     "year": "미확인(2025년 pre-IPO 참여)"
     },
     {
      "name": "메쥬",
@@ -128,7 +74,8 @@
        "label": "딜사이트 2026/7/15",
        "url": "https://dealsite.co.kr/articles/164847"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -155,7 +102,8 @@
        "label": "딜사이트 7/15",
        "url": "https://dealsite.co.kr/articles/164847"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -182,14 +130,15 @@
        "label": "딜사이트 7/15",
        "url": "https://dealsite.co.kr/articles/164847"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
   {
    "name": "에이티넘인베스트먼트",
    "type": "VC",
-   "memo": "2025년 VC 회수 1위(3,113억원)입니다. 에이티넘성장투자조합2023은 결성 약 2년 6개월 만에 납입 원금의 35%를 분배했습니다(DPI 0.35배).",
+   "memo": "2025년 VC 회수 1위(3,113억원), 2026년 상반기 VC 투자 5위(1,832억원)입니다. 에이티넘성장투자조합2023은 결성 약 2년 6개월 만에 납입 원금의 35%를 분배했습니다(DPI 0.35배).",
    "assets": [
     {
      "name": "에이비엘바이오",
@@ -209,7 +158,8 @@
        "label": "딜사이트 2/10",
        "url": "https://dealsite.co.kr/articles/155452"
       }
-     ]
+     ],
+     "year": "2024년 이후(2023년 말 결성 펀드)"
     },
     {
      "name": "크레이버(스킨1004)",
@@ -229,7 +179,8 @@
        "label": "딜사이트 2/10",
        "url": "https://dealsite.co.kr/articles/155452"
       }
-     ]
+     ],
+     "year": "미확인"
     },
     {
      "name": "클로버추얼패션",
@@ -249,14 +200,15 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/155452"
       }
-     ]
+     ],
+     "year": "2015년경(10년 보유 보도)"
     }
    ]
   },
   {
    "name": "미래에셋벤처투자",
    "type": "VC",
-   "memo": "",
+   "memo": "2026년 상반기 VC 투자 1위(1,952억원), 펀드레이징 3위(2,015억원)입니다.",
    "assets": [
     {
      "name": "씨엠티엑스",
@@ -276,7 +228,8 @@
        "label": "IB토마토 3/12",
        "url": "https://newstomato.com/ReadNews.aspx?no=1293797"
       }
-     ]
+     ],
+     "year": "미확인"
     },
     {
      "name": "세미파이브",
@@ -296,7 +249,8 @@
        "label": "IB토마토 3/12",
        "url": "https://newstomato.com/ReadNews.aspx?no=1293797"
       }
-     ]
+     ],
+     "year": "2019"
     },
     {
      "name": "버킷플레이스(오늘의집)",
@@ -316,14 +270,15 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/152342"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
   {
    "name": "한국투자파트너스",
    "type": "VC",
-   "memo": "2026년 상반기 VC 운용자산 1위(3조8,921억원)입니다. 2025년 회수는 2위(2,560억원)입니다.",
+   "memo": "2026년 상반기 VC 운용자산 1위(3조8,921억원), 투자 2위(1,920억원), 회수 4위(2,141억원)입니다. 2025년 회수 2위(2,560억원)입니다.",
    "assets": [
     {
      "name": "리업(Re-Up) 시리즈 펀드",
@@ -347,7 +302,8 @@
        "label": "딜사이트 1/15",
        "url": "https://dealsite.co.kr/articles/154175"
       }
-     ]
+     ],
+     "year": "2021(펀드 결성)"
     },
     {
      "name": "스페이스X",
@@ -367,7 +323,8 @@
        "label": "딜사이트 2/10",
        "url": "https://dealsite.co.kr/articles/155395"
       }
-     ]
+     ],
+     "year": "미확인"
     },
     {
      "name": "엠앤씨솔루션",
@@ -387,7 +344,8 @@
        "label": "딜사이트 8/14",
        "url": "https://dealsite.co.kr/articles/167132"
       }
-     ]
+     ],
+     "year": "2026(우협 선정)"
     }
    ]
   },
@@ -414,7 +372,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/99021"
       }
-     ]
+     ],
+     "year": "미확인"
     },
     {
      "name": "미래창조 BNK투자조합",
@@ -434,7 +393,8 @@
        "label": "딜사이트 2021/7/30",
        "url": "https://dealsite.co.kr/articles/76816"
       }
-     ]
+     ],
+     "year": "2013(펀드 결성)"
     },
     {
      "name": "나라스페이스",
@@ -458,7 +418,8 @@
        "label": "자소설닷컴 기업분석",
        "url": "https://jasoseol.com/companies/13011/insights"
       }
-     ]
+     ],
+     "year": "미확인"
     },
     {
      "name": "지투지바이오",
@@ -478,7 +439,8 @@
        "label": "PitchBook",
        "url": "https://pitchbook.com/profiles/investor/459191-08"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -509,7 +471,8 @@
        "label": "한국경제 6/1",
        "url": "https://www.hankyung.com/article/202606019824r"
       }
-     ]
+     ],
+     "year": "2023"
     },
     {
      "name": "홈플러스",
@@ -529,7 +492,8 @@
        "label": "이투데이",
        "url": "https://www.etoday.co.kr/news/view/2653997"
       }
-     ]
+     ],
+     "year": "2015"
     },
     {
      "name": "오스템임플란트",
@@ -553,7 +517,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/101802"
       }
-     ]
+     ],
+     "year": "2023"
     },
     {
      "name": "메디트",
@@ -573,7 +538,8 @@
        "label": "딜사이트 2024/1/2",
        "url": "https://dealsite.co.kr/articles/115608"
       }
-     ]
+     ],
+     "year": "2023"
     }
    ]
   },
@@ -608,7 +574,8 @@
        "label": "서울경제 5/21",
        "url": "https://www.sedaily.com/article/20046922"
       }
-     ]
+     ],
+     "year": "2021"
     }
    ]
   },
@@ -635,14 +602,15 @@
        "label": "딜사이트 11/27",
        "url": "https://dealsite.co.kr/articles/173521"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
   {
    "name": "IMM PE, IMM인베스트먼트",
    "type": "PE",
-   "memo": "",
+   "memo": "IMM인베스트먼트는 2026년 상반기 VC 투자 4위(1,845억원), 드라이파우더 1위(4,000억원)입니다.",
    "assets": [
     {
      "name": "현대LNG해운",
@@ -662,7 +630,8 @@
        "label": "서울파이낸스 11/27",
        "url": "https://www.seoulfn.com/news/articleView.html?idxno=644138"
       }
-     ]
+     ],
+     "year": "2014"
     }
    ]
   },
@@ -689,14 +658,15 @@
        "label": "파이낸셜뉴스 11/25",
        "url": "https://www.fnnews.com/news/202611251648002248"
       }
-     ]
+     ],
+     "year": "2026"
     }
    ]
   },
   {
    "name": "미래에셋증권",
    "type": "증권사",
-   "memo": "",
+   "memo": "2025년 순이익 1조5,936억원으로 증권사 2위입니다.",
    "assets": [
     {
      "name": "에임드바이오",
@@ -720,20 +690,21 @@
        "label": "IB토마토 3/25",
        "url": "https://www.newstomato.com/readnews.aspx?no=1295224"
       }
-     ]
+     ],
+     "year": "2025"
     },
     {
      "name": "스페이스X",
      "sector": "우주항공",
-     "unit": "고유계정투자(PI)",
+     "unit": "PI 부문(미래에셋캐피탈 조성 펀드 경유)",
      "unitBasis": "보도",
      "status": "보유",
      "multiple": null,
      "multBasis": "",
-     "invest": "",
+     "invest": "1,300억원(2022년 7월, 미래에셋글로벌스페이스투자조합1호)",
      "perf": "3분기에 약 5,140억원의 세전손실이 발생했습니다.",
      "best": "2026년 1분기 스페이스X 등 평가이익 약 8,040억원이 발생해 분기 순이익 1조원을 넘겼습니다.",
-     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "sourcing": "국내 금융권 최초의 스페이스X 직접 투자입니다. 박현주 회장이 투자 결정에 직접 관여한 것으로 알려졌습니다.",
      "question": "해외 비상장 지분의 분기 평가손익 변동을 어떻게 관리하시나요?",
      "src": [
       {
@@ -747,15 +718,28 @@
       {
        "label": "CEO스코어데일리 2026/5/14",
        "url": "https://ceoscoredaily.com/page/view/2026051415585999064"
+      },
+      {
+       "label": "딜사이트",
+       "url": "https://dealsite.co.kr/articles/163269"
+      },
+      {
+       "label": "비즈워치 2025/12/29",
+       "url": "https://news.bizwatch.co.kr/article/market/2025/12/29/0026"
+      },
+      {
+       "label": "다음(조선비즈) 2024/11/14",
+       "url": "https://v.daum.net/v/20241114153317692"
       }
-     ]
+     ],
+     "year": "2022"
     }
    ]
   },
   {
    "name": "NH투자증권",
    "type": "증권사",
-   "memo": "",
+   "memo": "2025년 순이익 1조315억원입니다. 2026년 IPO 공모총액 1위(8건, 6,794억원)입니다.",
    "assets": [
     {
      "name": "한국펀드파트너스 인수금융",
@@ -775,7 +759,8 @@
        "label": "파이낸셜뉴스 11/4",
        "url": "https://www.fnnews.com/news/202611040903304791"
       }
-     ]
+     ],
+     "year": "2026"
     }
    ]
   },
@@ -792,17 +777,22 @@
      "status": "회수 완료",
      "multiple": 2.3,
      "multBasis": "보도(MOIC)",
-     "invest": "",
-     "perf": "TKG태광에 5,400억원에 매각했습니다.",
+     "invest": "약 3,300억~3,600억원(2024년 2월, SK엔펄스 파인세라믹스 사업부)",
+     "perf": "인수 약 1년 반 만에 TKG태광에 5,400억원에 매각했습니다.",
      "best": "4호 블라인드펀드의 첫 회수로 MOIC 2.3배를 기록했습니다.",
-     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "sourcing": "SK그룹 울타리를 벗어나 고객사를 다변화한 것이 기업가치를 높였다는 평가입니다.",
      "question": "4호 펀드 첫 회수를 조기에 결정한 이유는 무엇이었나요?",
      "src": [
       {
        "label": "딜사이트 2025/11/12",
        "url": "https://dealsite.co.kr/articles/151187"
+      },
+      {
+       "label": "헤럴드경제 2025/8/10",
+       "url": "https://www.heraldk.com/article/2025081021541898717"
       }
-     ]
+     ],
+     "year": "2024"
     },
     {
      "name": "한온시스템",
@@ -822,7 +812,8 @@
        "label": "딜사이트 2025/1/2",
        "url": "https://dealsite.co.kr/articles/134242"
       }
-     ]
+     ],
+     "year": "2015"
     },
     {
      "name": "SK스페셜티",
@@ -846,7 +837,8 @@
        "label": "IB토마토 2025/12/23",
        "url": "https://newstomato.com/ReadNews.aspx?no=1285456"
       }
-     ]
+     ],
+     "year": "2025"
     },
     {
      "name": "루트로닉",
@@ -866,7 +858,8 @@
        "label": "매일경제(베인)",
        "url": "https://www.bain.com/ko/about-bain/media-center/bain-in-the-news/korea/2024/24.0122.24-mbn-bain-pef-1"
       }
-     ]
+     ],
+     "year": "2023"
     },
     {
      "name": "SK엔펄스 파인세라믹스, CMP 패드 사업부",
@@ -886,7 +879,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/134499"
       }
-     ]
+     ],
+     "year": "2024, 2025"
     }
    ]
   },
@@ -921,7 +915,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/146960"
       }
-     ]
+     ],
+     "year": "2021"
     },
     {
      "name": "율곡",
@@ -931,10 +926,10 @@
      "status": "매각 우협",
      "multiple": null,
      "multBasis": "",
-     "invest": "",
-     "perf": "VIG파트너스를 우선협상대상자로 선정했고 본계약을 체결했습니다. 거래가격은 4,000억원대로 예상됩니다.",
+     "invest": "지분 31.25%(WJ PE 컨소시엄, 2019년)",
+     "perf": "VIG파트너스와 지분 47.09% 등 경영권 매각 본계약을 맺었습니다. 기업가치는 4,000억원대 초중반입니다.",
      "best": "해당 없음",
-     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "sourcing": "2019년 율곡 매출 1,103억원, 영업이익 163억원으로 실적이 가장 좋을 때 투자했습니다.",
      "question": "방산 부품 업황 호조기에 매각 시점을 정한 기준은 무엇인가요?",
      "src": [
       {
@@ -944,8 +939,17 @@
       {
        "label": "아시아경제 2026/8/6",
        "url": "https://view.asiae.co.kr/article/2026080616011456372"
+      },
+      {
+       "label": "헤럴드경제 2026/8/29",
+       "url": "https://www.heraldk.com/article/2026082904401450421"
+      },
+      {
+       "label": "파이낸셜뉴스 2026/7/21",
+       "url": "https://www.fnnews.com/news/202607212250354038"
       }
-     ]
+     ],
+     "year": "2019"
     },
     {
      "name": "롯데손해보험",
@@ -955,7 +959,7 @@
      "status": "매각 지연",
      "multiple": null,
      "multBasis": "",
-     "invest": "2019년 인수",
+     "invest": "약 7,300억원(지분 77%, 2019년)",
      "perf": "2023년부터 매각을 추진했으나 1조원 안팎의 희망가에 맞는 인수자를 찾지 못했습니다. 금융위원회로부터 경영개선 요구를 받았습니다.",
      "best": "해당 없음",
      "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
@@ -964,8 +968,13 @@
       {
        "label": "더팩트",
        "url": "https://news.tf.co.kr/read/ogmeta/2311949.htm"
+      },
+      {
+       "label": "IB토마토",
+       "url": "https://newstomato.com/ReadNews.aspx?no=1280815"
       }
-     ]
+     ],
+     "year": "2019"
     },
     {
      "name": "런던베이글뮤지엄(엘비엠)",
@@ -975,8 +984,8 @@
      "status": "보유",
      "multiple": null,
      "multBasis": "",
-     "invest": "약 2,000억원대(2025년 7월)",
-     "perf": "근로자 과로사 의혹으로 고용노동부 근로감독이 진행됐습니다.",
+     "invest": "약 1,600억원(2025년 8월 SPA)",
+     "perf": "인수 후 직원 과로사 의혹과 국세청 특별 세무조사가 이어졌습니다.",
      "best": "해당 없음",
      "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
      "question": "인수 후 노무 이슈가 기업가치 제고 계획에 미친 영향은 무엇인가요?",
@@ -984,8 +993,13 @@
       {
        "label": "더팩트",
        "url": "https://news.tf.co.kr/read/ogmeta/2257999.htm"
+      },
+      {
+       "label": "딜사이트",
+       "url": "https://dealsite.co.kr/articles/157130/080058"
       }
-     ]
+     ],
+     "year": "2025"
     }
    ]
   },
@@ -1012,7 +1026,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/138651"
       }
-     ]
+     ],
+     "year": "2017"
     },
     {
      "name": "크린토피아",
@@ -1036,7 +1051,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/146960"
       }
-     ]
+     ],
+     "year": "2026"
     },
     {
      "name": "울산GPS(SK엠유 포함)",
@@ -1056,7 +1072,8 @@
        "label": "서울경제 시그널",
        "url": "https://v.daum.net/v/20260703053219409"
       }
-     ]
+     ],
+     "year": "2026"
     }
    ]
   },
@@ -1083,7 +1100,8 @@
        "label": "딜사이트 2025/5/6",
        "url": "https://dealsite.co.kr/articles/140756/075023"
       }
-     ]
+     ],
+     "year": "2016(좋은라이프 첫 투자)"
     },
     {
      "name": "더스킨팩토리",
@@ -1103,7 +1121,8 @@
        "label": "IB토마토 2026/10/22",
        "url": "https://ibtomato.com/View.aspx?no=19873&type=2"
       }
-     ]
+     ],
+     "year": "2021"
     },
     {
      "name": "피앤씨랩스",
@@ -1123,7 +1142,8 @@
        "label": "딜사이트 2026/6/23",
        "url": "https://dealsite.co.kr/articles/163896"
       }
-     ]
+     ],
+     "year": "2017"
     },
     {
      "name": "율곡",
@@ -1143,7 +1163,8 @@
        "label": "아시아경제",
        "url": "https://view.asiae.co.kr/article/2026080616011456372"
       }
-     ]
+     ],
+     "year": "2026"
     },
     {
      "name": "송도 기업형 기숙사 대출",
@@ -1163,7 +1184,8 @@
        "label": "딜사이트 2026/9/10",
        "url": "https://dealsite.co.kr/articles/168676/075033"
       }
-     ]
+     ],
+     "year": "2025"
     }
    ]
   },
@@ -1190,7 +1212,8 @@
        "label": "딜사이트 2023/1/3",
        "url": "https://dealsite.co.kr/articles/96851"
       }
-     ]
+     ],
+     "year": "2019"
     },
     {
      "name": "LG화학 워터솔루션(나노H2O)",
@@ -1214,7 +1237,8 @@
        "label": "아시아경제",
        "url": "https://core.asiae.co.kr/article/2025042916574143678"
       }
-     ]
+     ],
+     "year": "2025"
     },
     {
      "name": "피유코어(옛 SK피유코어)",
@@ -1234,7 +1258,8 @@
        "label": "더팩트",
        "url": "https://news.tf.co.kr/read/ogmeta/2262467.htm"
       }
-     ]
+     ],
+     "year": "2024"
     }
    ]
   },
@@ -1249,19 +1274,28 @@
      "unit": "보도 미확인",
      "unitBasis": "",
      "status": "회수 완료",
-     "multiple": null,
-     "multBasis": "",
-     "invest": "",
-     "perf": "인수 후 경영진과 협력해 기업가치를 올렸습니다.",
-     "best": "IRR 36%로 매각했습니다.",
-     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "multiple": 2.0,
+     "multBasis": "보도(약 2배)",
+     "invest": "약 1,400억원(지분 27.95%, 헬리오스 7호 프로젝트펀드)",
+     "perf": "2023년 SKC에 매각했습니다. 지분 매각 차익은 약 1,300억원입니다. 매각 후 신주 250억원을 재투자해 소액주주로 남았습니다.",
+     "best": "투자 2년 3개월 만에 약 2배, IRR 36%를 기록했습니다. 기업가치는 5,000억원에서 약 1조원으로 올랐습니다.",
+     "sourcing": "MG새마을금고중앙회를 앵커 출자자로 한 프로젝트펀드로 정영배 회장 지분을 인수했습니다.",
      "question": "기존 경영진과 마찰을 줄이며 PMI를 진행한 방법은 무엇인가요?",
      "src": [
       {
        "label": "딜사이트 2025/3/7",
        "url": "https://dealsite.co.kr/articles/137721"
+      },
+      {
+       "label": "딜사이트 2023/7/7",
+       "url": "https://dealsite.co.kr/articles/106587"
+      },
+      {
+       "label": "딜사이트 2023/6/2",
+       "url": "https://dealsite.co.kr/articles/104649"
       }
-     ]
+     ],
+     "year": "2021"
     },
     {
      "name": "3호 PEF(창업벤처 90개사)",
@@ -1281,7 +1315,8 @@
        "label": "딜사이트 2025/3/7",
        "url": "https://dealsite.co.kr/articles/137721"
       }
-     ]
+     ],
+     "year": "2020(펀드 결성)"
     }
    ]
   },
@@ -1308,7 +1343,8 @@
        "label": "딜사이트 2025/2/7",
        "url": "https://dealsite.co.kr/articles/136111"
       }
-     ]
+     ],
+     "year": "미확인"
     },
     {
      "name": "티맥스소프트",
@@ -1328,7 +1364,8 @@
        "label": "딜사이트 2023/1/2",
        "url": "https://dealsite.co.kr/articles/96310"
       }
-     ]
+     ],
+     "year": "2022"
     }
    ]
   },
@@ -1355,7 +1392,8 @@
        "label": "딜사이트 2025/1/2",
        "url": "https://dealsite.co.kr/articles/134242"
       }
-     ]
+     ],
+     "year": "2018"
     },
     {
      "name": "SK렌터카",
@@ -1375,7 +1413,8 @@
        "label": "IB토마토 2024/12/24",
        "url": "https://newstomato.com/ReadNews.aspx?no=1248789"
       }
-     ]
+     ],
+     "year": "2024"
     }
    ]
   },
@@ -1402,7 +1441,8 @@
        "label": "딜사이트 2023/7/5",
        "url": "https://dealsite.co.kr/articles/106319"
       }
-     ]
+     ],
+     "year": "2018"
     }
    ]
   },
@@ -1429,7 +1469,8 @@
        "label": "더팩트",
        "url": "https://news.tf.co.kr/read/economy/2311949.htm"
       }
-     ]
+     ],
+     "year": "2024"
     }
    ]
   },
@@ -1456,7 +1497,8 @@
        "label": "딜사이트 2024/1/2",
        "url": "https://dealsite.co.kr/articles/115608"
       }
-     ]
+     ],
+     "year": "2023"
     },
     {
      "name": "KJ환경",
@@ -1476,7 +1518,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/134254"
       }
-     ]
+     ],
+     "year": "2024"
     },
     {
      "name": "더존비즈온",
@@ -1496,7 +1539,8 @@
        "label": "한경비즈니스(베인)",
        "url": "https://v.daum.net/v/uZYIsDnQS7"
       }
-     ]
+     ],
+     "year": "2025"
     }
    ]
   },
@@ -1523,7 +1567,8 @@
        "label": "한경비즈니스(베인)",
        "url": "https://v.daum.net/v/uZYIsDnQS7"
       }
-     ]
+     ],
+     "year": "2025"
     }
    ]
   },
@@ -1550,7 +1595,8 @@
        "label": "한국경제 2026/8/5",
        "url": "https://www.hankyung.com/article/2026080570921"
       }
-     ]
+     ],
+     "year": "2026"
     }
    ]
   },
@@ -1577,7 +1623,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/138651"
       }
-     ]
+     ],
+     "year": "2023"
     }
    ]
   },
@@ -1604,7 +1651,8 @@
        "label": "시사저널e",
        "url": "https://www.sidae.com/article/2021082122088045783"
       }
-     ]
+     ],
+     "year": "2021"
     }
    ]
   },
@@ -1639,7 +1687,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/132033"
       }
-     ]
+     ],
+     "year": "2019"
     }
    ]
   },
@@ -1666,7 +1715,8 @@
        "label": "딜사이트 2026/2/10",
        "url": "https://dealsite.co.kr/articles/155635"
       }
-     ]
+     ],
+     "year": "미확인"
     },
     {
      "name": "메가존클라우드",
@@ -1686,7 +1736,8 @@
        "label": "딜사이트 2026/2/10",
        "url": "https://dealsite.co.kr/articles/155635"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -1698,22 +1749,27 @@
     {
      "name": "노타",
      "sector": "AI 경량화",
-     "unit": "보도 미확인",
+     "unit": "보도 미확인(투자 주도 송영돈 상무)",
      "unitBasis": "",
      "status": "일부 회수",
      "multiple": 65,
      "multBasis": "보도(최초 투자 기업가치 대비)",
-     "invest": "",
+     "invest": "누적 105억원(2019년 프리A, 2020년 A, 2022년 B, 2024년 C)",
      "perf": "상장 후 3일 연속 상한가를 기록했습니다.",
      "best": "최초 투자 기업가치 대비 65배로 일부 회수했습니다.",
-     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "sourcing": "송영돈 상무가 발굴해 2019년 프리시리즈A에 단독 투자했고 이후 세 차례 후속 투자했습니다. 기관투자자 중 최대 지분을 확보했습니다.",
      "question": "AI 기업 3,000억원 이상 투자 중 노타를 초기에 고른 기준은 무엇이었나요?",
      "src": [
       {
        "label": "유니콘팩토리 2025/11/5",
        "url": "https://www.unicornfactory.co.kr/article/2025110510253092442"
+      },
+      {
+       "label": "딜사이트 2024/6/19",
+       "url": "https://dealsite.co.kr/articles/124155"
       }
-     ]
+     ],
+     "year": "2019(프리시리즈A 단독)"
     },
     {
      "name": "리브스메드",
@@ -1737,7 +1793,8 @@
        "label": "딜사이트 2026/1/23",
        "url": "https://dealsite.co.kr/articles/155621"
       }
-     ]
+     ],
+     "year": "미확인"
     },
     {
      "name": "S2W",
@@ -1757,7 +1814,8 @@
        "label": "유니콘팩토리",
        "url": "https://www.unicornfactory.co.kr/article/2025110510253092442"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -1784,7 +1842,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/165734"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -1811,7 +1870,8 @@
        "label": "IB토마토 2026/3/12",
        "url": "https://newstomato.com/ReadNews.aspx?no=1293797"
       }
-     ]
+     ],
+     "year": "2017(시드)"
     },
     {
      "name": "달바글로벌",
@@ -1835,7 +1895,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/165734"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -1862,7 +1923,8 @@
        "label": "IB토마토 2026/3/12",
        "url": "https://newstomato.com/ReadNews.aspx?no=1293797"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -1893,7 +1955,8 @@
        "label": "아시아경제",
        "url": "https://core.asiae.co.kr/article/2025062614451256156"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -1920,14 +1983,15 @@
        "label": "MTN 2026/7/16",
        "url": "https://news.mtn.co.kr/news-detail/2026071615154393628"
       }
-     ]
+     ],
+     "year": "2023(펀드 조성)"
     }
    ]
   },
   {
    "name": "한국투자증권",
    "type": "증권사",
-   "memo": "2025년 국내 증권사 최초로 순이익 2조원을 넘겼습니다.",
+   "memo": "2025년 순이익 2조135억원으로 증권사 1위입니다. 2026년 상반기 인수금융 주선 1위(1조6,350억원)입니다.",
    "assets": [
     {
      "name": "에스팀, 카나프테라퓨틱스, 아이엠바이오로직스",
@@ -1947,7 +2011,8 @@
        "label": "딜사이트 2026/4/28",
        "url": "https://dealsite.co.kr/articles/160480"
       }
-     ]
+     ],
+     "year": "2025"
     },
     {
      "name": "SK온 지분",
@@ -1967,7 +2032,8 @@
        "label": "딜사이트 2025/1/2",
        "url": "https://dealsite.co.kr/articles/134133"
       }
-     ]
+     ],
+     "year": "2024"
     }
    ]
   },
@@ -1994,7 +2060,8 @@
        "label": "딜사이트 2026/4/27",
        "url": "https://dealsite.co.kr/articles/160327"
       }
-     ]
+     ],
+     "year": "미확인"
     },
     {
      "name": "에코프로",
@@ -2014,14 +2081,15 @@
        "label": "딜사이트 2026/4/27",
        "url": "https://dealsite.co.kr/articles/160327"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
   {
    "name": "이지스자산운용",
    "type": "자산운용사",
-   "memo": "부동산 운용자산 73조원으로 10년 연속 업계 1위입니다. 2026년 7월 힐하우스와의 회사 매각 협상이 가격 차이로 무산됐습니다.",
+   "memo": "부동산 운용자산 73조원으로 10년 연속 부동산 운용사 1위입니다. 2026년 7월 힐하우스와의 회사 매각 협상이 가격 차이로 무산됐습니다.",
    "assets": [
     {
      "name": "팩토리얼 성수",
@@ -2041,7 +2109,8 @@
        "label": "비즈워치 2026/1/14",
        "url": "https://news.bizwatch.co.kr/article/real_estate/2026/01/14/0037"
       }
-     ]
+     ],
+     "year": "2020(토지 매입)"
     },
     {
      "name": "태평로빌딩",
@@ -2061,7 +2130,8 @@
        "label": "딜사이트 2026/6/16",
        "url": "https://dealsite.co.kr/articles/163564"
       }
-     ]
+     ],
+     "year": "2017"
     },
     {
      "name": "센터필드(역삼)",
@@ -2085,14 +2155,15 @@
        "label": "인사이트",
        "url": "https://www.insight.co.kr/news/539530"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
   {
    "name": "KB자산운용",
    "type": "자산운용사",
-   "memo": "한국 IB대상 베스트 대체투자 하우스입니다. 2025년 순이익은 1,150억원으로 74% 늘었습니다.",
+   "memo": "전체 운용자산 3위(2026년 6월 말 221조원), 은행지주 계열 운용사 1위입니다. 2025년 순이익은 1,202억원으로 80.7% 늘었습니다.",
    "assets": [
     {
      "name": "시그니처타워",
@@ -2112,7 +2183,8 @@
        "label": "한국경제 2026/2/9",
        "url": "https://www.hankyung.com/article/202602092731r"
       }
-     ]
+     ],
+     "year": "2025"
     },
     {
      "name": "KB 국민성장인프라펀드",
@@ -2132,7 +2204,8 @@
        "label": "KB자산운용 대체투자 연혁",
        "url": "https://kbam.co.kr/about/alternative"
       }
-     ]
+     ],
+     "year": "2026"
     },
     {
      "name": "부동산, 인프라 펀드 편입 자산",
@@ -2152,7 +2225,8 @@
        "label": "데일리안",
        "url": "https://m.dailian.co.kr/news/view/1609176"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -2179,7 +2253,8 @@
        "label": "딜사이트 2025/8/22",
        "url": "https://dealsite.co.kr/articles/146724"
       }
-     ]
+     ],
+     "year": "2016(펀드 설정)"
     }
    ]
   },
@@ -2206,14 +2281,15 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/147341"
       }
-     ]
+     ],
+     "year": "2015(본부 설립)"
     }
    ]
   },
   {
    "name": "디에스자산운용",
    "type": "자산운용사",
-   "memo": "18년간 프리IPO부터 상장주식까지 투자해 왔고 2026년 ETF 시장에 진출했습니다.",
+   "memo": "2026년 1분기 순이익 428억원으로 운용사 순이익 상위권입니다. 18년간 프리IPO부터 상장주식까지 투자해 왔습니다.",
    "assets": [
     {
      "name": "에임드바이오",
@@ -2237,7 +2313,8 @@
        "label": "딜사이트",
        "url": "https://dealsite.co.kr/articles/165131"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -2264,7 +2341,8 @@
        "label": "IB토마토 2026/7/31",
        "url": "https://newstomato.com/ReadNews.aspx?no=1308543"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   },
@@ -2295,7 +2373,8 @@
        "label": "딜사이트 2026/10/20",
        "url": "https://dealsite.co.kr/articles/170920"
       }
-     ]
+     ],
+     "year": "2026"
     }
    ]
   },
@@ -2305,24 +2384,37 @@
    "memo": "",
    "assets": [
     {
-     "name": "현대엘리베이터 지분",
+     "name": "현대홀딩스컴퍼니(현대엘리베이터 지배회사)",
      "sector": "승강기",
-     "unit": "보도 미확인",
-     "unitBasis": "",
+     "unit": "4호 블라인드펀드",
+     "unitBasis": "보도",
      "status": "회수 완료",
-     "multiple": null,
-     "multBasis": "",
-     "invest": "",
-     "perf": "현정은 회장의 백기사로 투자한 자금을 전량 회수했습니다.",
-     "best": "해당 없음",
-     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "multiple": 2.0,
+     "multBasis": "보도(EB 투자분 MOIC)",
+     "invest": "3,100억원(RCPS, CB, EB 800억원)",
+     "perf": "리캡으로 1,500억원, EB 블록딜로 약 1,600억원을 회수했고 2026년 5월 잔여분까지 전액 회수했습니다.",
+     "best": "투자 30개월 만에 원금 3,100억원을 넘는 금액을 회수했습니다.",
+     "sourcing": "현정은 회장이 쉰들러와의 소송 패소로 배상금 마련이 어려워지자 백기사로 투자했습니다.",
      "question": "우호 지분 투자에서 회수 조건은 어떻게 설계하셨나요?",
      "src": [
       {
        "label": "더팩트 2026/6/6",
        "url": "https://news.tf.co.kr/read/ogmeta/2329923.htm"
+      },
+      {
+       "label": "딜사이트 2025/12/5",
+       "url": "https://dealsite.co.kr/articles/152154"
+      },
+      {
+       "label": "헤럴드경제 2026/5/28",
+       "url": "https://www.heraldk.com/article/2026052818440968543"
+      },
+      {
+       "label": "딜사이트 2023/11/20",
+       "url": "https://dealsite.co.kr/articles/113309"
       }
-     ]
+     ],
+     "year": "2023"
     }
    ]
   },
@@ -2349,38 +2441,212 @@
        "label": "딜사이트 2026/3/20",
        "url": "https://dealsite.co.kr/articles/158673"
       }
-     ]
+     ],
+     "year": "미확인"
     }
    ]
   }
  ],
- "pe": {
-  "title": "PE 시장 지표(금융감독원, 2025년 말)",
-  "rows": [
-   {
-    "k": "출자약정액",
-    "v": "167조5,000억원(전년 대비 9% 증가)",
-    "src": {
-     "label": "비즈워치 2026/6/17",
-     "url": "https://news.bizwatch.co.kr/article/market/2026/06/17/0036"
+ "leagues": [
+  {
+   "title": "VC 리그테이블(딜사이트)",
+   "type": "VC",
+   "rows": [
+    {
+     "k": "운용자산(2026년 상반기)",
+     "v": "1위 한국투자파트너스 3조8,921억원, 2위 KB인베스트먼트(1위와 약 1조3,000억원 차이)",
+     "src": {
+      "label": "딜사이트 7/14",
+      "url": "https://dealsite.co.kr/articles/164849"
+     }
+    },
+    {
+     "k": "투자(2026년 상반기)",
+     "v": "1위 미래에셋벤처투자 1,952억원, 2위 한국투자파트너스 1,920억원, 3위 인터베스트 1,898억원, 4위 IMM인베스트먼트 1,845억원, 5위 에이티넘인베스트먼트 1,832억원, 11위 IBK벤처투자 757억원",
+     "src": {
+      "label": "딜사이트",
+      "url": "https://dealsite.co.kr/articles/164854"
+     }
+    },
+    {
+     "k": "회수(2026년 상반기)",
+     "v": "1위 인터베스트 2,932억원, 2위 KB인베스트먼트 2,220억원, 3위 우리벤처파트너스 2,189억원, 4위 한국투자파트너스 2,141억원, 5위 스톤브릿지벤처스 1,863억원",
+     "src": {
+      "label": "딜사이트 7/15",
+      "url": "https://dealsite.co.kr/articles/164847"
+     }
+    },
+    {
+     "k": "펀드레이징(2026년 상반기)",
+     "v": "1위 KB인베스트먼트 2,171억원, 2위 코오롱인베스트먼트 2,030억원, 3위 미래에셋벤처투자 2,015억원, 4위 미시간벤처캐피탈 1,472억원, 5위 하나벤처스 1,000억원, 11위 원익투자파트너스 690억원",
+     "src": {
+      "label": "딜사이트",
+      "url": "https://dealsite.co.kr/articles/164841"
+     }
+    },
+    {
+     "k": "드라이파우더(2026년 상반기)",
+     "v": "1위 IMM인베스트먼트 4,000억원, 2위 신한벤처투자 3,975억원, 21위 아주IB투자 1,345억원",
+     "src": {
+      "label": "딜사이트",
+      "url": "https://dealsite.co.kr/articles/164857"
+     }
+    },
+    {
+     "k": "운용자산(2025년 말)",
+     "v": "1위 한국투자파트너스 3조8,017억원, 2위 KB인베스트먼트 2조5,124억원, 3위 SBVA 2조2,916억원",
+     "src": {
+      "label": "딜사이트 2/10",
+      "url": "https://dealsite.co.kr/articles/155635"
+     }
+    },
+    {
+     "k": "회수(2025년)",
+     "v": "1위 에이티넘인베스트먼트 3,113억원, 2위 한국투자파트너스 2,560억원, 3위 KB인베스트먼트",
+     "src": {
+      "label": "딜사이트 2/10",
+      "url": "https://dealsite.co.kr/articles/155452"
+     }
+    },
+    {
+     "k": "투자(2025년 상반기)",
+     "v": "1위 IMM인베스트먼트 1,359억원, 2위 한국투자파트너스 1,298억원, 3위 우리벤처파트너스 917억원, 4위 KB인베스트먼트 847억원, 5위 에이티넘인베스트먼트 712억원",
+     "src": {
+      "label": "IB토마토",
+      "url": "https://newstomato.com/ReadNews.aspx?no=1281240"
+     }
     }
-   },
-   {
-    "k": "미집행 약정액",
-    "v": "43조2,000억원(전년 대비 19.7% 증가)",
-    "src": {
-     "label": "IB토마토 2026/7/24",
-     "url": "https://newstomato.com/ReadNews.aspx?no=1307827"
+   ]
+  },
+  {
+   "title": "PE 시장 지표",
+   "type": "PE",
+   "rows": [
+    {
+     "k": "출자약정액(2025년 말)",
+     "v": "167조5,000억원(전년 대비 9% 증가), 운용사 455곳, 약정 1조원 이상 대형사 펀드 비중 68.7%",
+     "src": {
+      "label": "비즈워치 2026/6/17",
+      "url": "https://news.bizwatch.co.kr/article/market/2026/06/17/0036"
+     }
+    },
+    {
+     "k": "미집행 약정액, 신규 약정(2025년)",
+     "v": "미집행 43조2,000억원(19.7% 증가), 신규 27조8,000억원(역대 최대)",
+     "src": {
+      "label": "IB토마토 2026/7/24",
+      "url": "https://newstomato.com/ReadNews.aspx?no=1307827"
+     }
+    },
+    {
+     "k": "바이아웃 거래(2026년 상반기)",
+     "v": "157건, 26조4,348억원(발표 기준)",
+     "src": {
+      "label": "한국경제 2026/6/29",
+      "url": "https://www.hankyung.com/article/2026062947801"
+     }
+    },
+    {
+     "k": "5,000억원 이상 바이아웃 인수자(2026년 7월까지)",
+     "v": "해외 PEF 80.3%, 국내 PEF 19.7%(2025년 28.1%)",
+     "src": {
+      "label": "한국경제 2026/8/5",
+      "url": "https://www.hankyung.com/article/2026080570921"
+     }
     }
-   },
-   {
-    "k": "신규 출자약정액",
-    "v": "27조8,000억원(역대 최대)",
-    "src": {
-     "label": "IB토마토 2026/7/24",
-     "url": "https://newstomato.com/ReadNews.aspx?no=1307827"
+   ]
+  },
+  {
+   "title": "자산운용사 순위",
+   "type": "자산운용사",
+   "rows": [
+    {
+     "k": "운용자산(2026년 6월 말)",
+     "v": "1위 삼성자산운용 559조원, 2위 미래에셋자산운용 369조원, 3위 KB자산운용 221조원, 4위 신한자산운용 173조원, 5위 한국투자신탁운용 136조원",
+     "src": {
+      "label": "마이데일리 2026/8/25",
+      "url": "https://www.mydaily.co.kr/page/view/2026082516431508318"
+     }
+    },
+    {
+     "k": "순이익(2026년 상반기)",
+     "v": "KB자산운용 783억원, 신한자산운용 474억원, 한국투자신탁운용 437억원은 모두 10위 밖입니다. 중소형 사모운용사가 상위권을 차지했습니다.",
+     "src": {
+      "label": "마이데일리 2026/8/25",
+      "url": "https://www.mydaily.co.kr/page/view/2026082516431508318"
+     }
+    },
+    {
+     "k": "순이익(2026년 1분기)",
+     "v": "디에스자산운용 428억원, 라이프자산운용 382억원이 상위권, KB자산운용 337억원, 신한자산운용 189억원",
+     "src": {
+      "label": "더팩트",
+      "url": "https://news.tf.co.kr/read/economy/2327719.htm"
+     }
+    },
+    {
+     "k": "부동산 운용자산",
+     "v": "1위 이지스자산운용 73조원(10년 연속), 2위 코람코 54조원",
+     "src": {
+      "label": "IB토마토 2026/4/20",
+      "url": "https://www.newstomato.com/ReadNews.aspx?no=1298454"
+     }
+    },
+    {
+     "k": "부동산 운용자산 2위",
+     "v": "코람코자산운용 54조원, 자본금 약 1,400억원",
+     "src": {
+      "label": "데일리안",
+      "url": "https://www.dailian.co.kr/news/view/1617609/"
+     }
     }
-   }
-  ]
- }
+   ]
+  },
+  {
+   "title": "증권사 순위",
+   "type": "증권사",
+   "rows": [
+    {
+     "k": "순이익(2025년)",
+     "v": "1위 한국투자증권 2조135억원, 2위 미래에셋증권 1조5,936억원, 3위 키움증권 1조1,150억원, 4위 NH투자증권 1조315억원, 5위 삼성증권 1조84억원",
+     "src": {
+      "label": "비즈한국",
+      "url": "https://bizhankook.com/articles/31917.html"
+     }
+    },
+    {
+     "k": "IPO 공모총액(2026년)",
+     "v": "1위 NH투자증권 8건 6,794억원, 2위 삼성증권 3건 6,287억원, 3위 KB증권 6건 3,101억원, 4위 미래에셋증권 6건 2,058억원, 5위 한국투자증권 5건 1,436억원",
+     "src": {
+      "label": "뉴스토마토 2026/8/6",
+      "url": "https://newstomato.com/ReadNews.aspx?no=1309482"
+     }
+    },
+    {
+     "k": "인수금융 주선(2026년 상반기)",
+     "v": "1위 한국투자증권 1조6,350억원(11건), 은행권 1위 하나은행 약 1조원",
+     "src": {
+      "label": "딜사이트",
+      "url": "https://dealsite.co.kr/articles/164493"
+     }
+    },
+    {
+     "k": "DCM 주관(2025년)",
+     "v": "1위 KB증권 14조9,797억원, 2위 NH투자증권 12조8,077억원, 3위 한국투자증권 8조9,529억원, 4위 신한투자증권 8조6,644억원",
+     "src": {
+      "label": "IB토마토 2026/1/2",
+      "url": "https://newstomato.com/ReadNews.aspx?no=1286683"
+     }
+    },
+    {
+     "k": "IPO 주관(2025년)",
+     "v": "1위 KB증권 8,783억원(2년 연속)",
+     "src": {
+      "label": "IB토마토 2026/1/2",
+      "url": "https://newstomato.com/ReadNews.aspx?no=1286683"
+     }
+    }
+   ]
+  }
+ ]
 }
