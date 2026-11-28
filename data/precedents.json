@@ -342,6 +342,914 @@
      "url": "https://thetracker.co.kr/View.aspx?No=4292666"
     }
    ]
+  },
+  {
+   "date": "2021-06",
+   "target": "이베이코리아",
+   "sector": "이커머스",
+   "buyer": "이마트",
+   "seller": "이베이",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "3조4,400억원",
+   "metric": null,
+   "note": "2021년 국내 유통업계 최대 인수 거래입니다.",
+   "src": [
+    {
+     "label": "IB토마토 2021/12/27",
+     "url": "https://ibtomato.com/mobile/mExternalView.aspx?no=6116&type=1"
+    }
+   ]
+  },
+  {
+   "date": "2021-08",
+   "target": "스핀엑스(레오나르도인터랙티브)",
+   "sector": "게임",
+   "buyer": "넷마블",
+   "seller": "보도 미확인",
+   "type": "경영권 인수",
+   "stake": "100%",
+   "value": "2조6,000억원(21억9,000만달러)",
+   "metric": null,
+   "note": "국내 게임업계 사상 최대 인수 거래입니다.",
+   "src": [
+    {
+     "label": "IB토마토 2021/12/27",
+     "url": "https://ibtomato.com/mobile/mExternalView.aspx?no=6116&type=1"
+    }
+   ]
+  },
+  {
+   "date": "2021-09",
+   "target": "크레이튼",
+   "sector": "석유화학",
+   "buyer": "DL케미칼",
+   "seller": "크레이튼 주주(상장사)",
+   "type": "경영권 인수",
+   "stake": "100%",
+   "value": "1조9,000억원(16억달러)",
+   "metric": null,
+   "note": "DL케미칼은 피인수회사 자산을 담보로 한 차입매수(LBO) 방식을 국내 최초로 썼습니다.",
+   "src": [
+    {
+     "label": "IB토마토 2021/12/27",
+     "url": "https://ibtomato.com/mobile/mExternalView.aspx?no=6116&type=1"
+    }
+   ]
+  },
+  {
+   "date": "2021-10",
+   "target": "인텔 낸드사업부",
+   "sector": "반도체",
+   "buyer": "SK하이닉스",
+   "seller": "인텔",
+   "type": "사업부 인수",
+   "stake": "",
+   "value": "10조3,104억원",
+   "metric": null,
+   "note": "2021년 국내 기업의 최대 인수 거래입니다.",
+   "src": [
+    {
+     "label": "CEO스코어 2021/12/6",
+     "url": "https://www.ceoscoredaily.com/page/view/2021120616393691381"
+    }
+   ]
+  },
+  {
+   "date": "2021-11",
+   "target": "아시아나항공",
+   "sector": "항공",
+   "buyer": "대한항공",
+   "seller": "신주 발행",
+   "type": "유상증자(신주 인수)",
+   "stake": "",
+   "value": "1조8,000억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "CEO스코어 2021/12/6",
+     "url": "https://www.ceoscoredaily.com/page/view/2021120616393691381"
+    }
+   ]
+  },
+  {
+   "date": "2021-06",
+   "target": "보스턴다이내믹스",
+   "sector": "로봇",
+   "buyer": "현대자동차",
+   "seller": "소프트뱅크",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "1조1,360억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "CEO스코어 2021/12/6",
+     "url": "https://www.ceoscoredaily.com/page/view/2021120616393691381"
+    }
+   ]
+  },
+  {
+   "date": "2021-07",
+   "target": "테일러메이드",
+   "sector": "골프용품",
+   "buyer": "센트로이드PE",
+   "seller": "KPS캐피탈",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "1조9,000억원",
+   "metric": null,
+   "note": "국내 PEF가 해외 소비재 브랜드를 인수한 거래입니다.",
+   "src": [
+    {
+     "label": "시사저널e 2021/8/21",
+     "url": "https://www.sidae.com/article/2021082122088045783"
+    }
+   ]
+  },
+  {
+   "date": "2021-08",
+   "target": "휴젤",
+   "sector": "바이오(보툴리눔 톡신)",
+   "buyer": "GS 컨소시엄(CBC그룹, 무바달라, IMM인베스트먼트)",
+   "seller": "베인캐피탈",
+   "type": "경영권 인수",
+   "stake": "42.9%",
+   "value": "약 2조원(예상가)",
+   "metric": null,
+   "note": "2020년 매출 2,110억원, 영업이익 780억원을 기록한 회사입니다.",
+   "src": [
+    {
+     "label": "시사저널e 2021/8/21",
+     "url": "https://www.sidae.com/article/2021082122088045783"
+    },
+    {
+     "label": "딜사이트",
+     "url": "https://dealsite.co.kr/articles/92804"
+    }
+   ]
+  },
+  {
+   "date": "2022-06",
+   "target": "두산공작기계",
+   "sector": "기계",
+   "buyer": "디티알오토모티브 컨소시엄",
+   "seller": "MBK파트너스",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "약 2조원",
+   "metric": null,
+   "note": "금액은 인수자 측 자문 실적 기준입니다.",
+   "src": [
+    {
+     "label": "딜사이트 2023/1/2",
+     "url": "https://dealsite.co.kr/articles/96310"
+    }
+   ]
+  },
+  {
+   "date": "2022-09",
+   "target": "LS니꼬동제련 지분",
+   "sector": "비철금속",
+   "buyer": "LS",
+   "seller": "JKJS(일본 측 주주)",
+   "type": "지분 인수",
+   "stake": "",
+   "value": "9,331억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2023/1/2",
+     "url": "https://dealsite.co.kr/articles/96310"
+    }
+   ]
+  },
+  {
+   "date": "2022-12",
+   "target": "티맥스소프트",
+   "sector": "소프트웨어",
+   "buyer": "스카이레이크인베스트먼트",
+   "seller": "보도 미확인",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "5,600억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2023/1/2",
+     "url": "https://dealsite.co.kr/articles/96310"
+    }
+   ]
+  },
+  {
+   "date": "2022-12",
+   "target": "한국유리공업",
+   "sector": "유리",
+   "buyer": "LX인터내셔널",
+   "seller": "글랜우드PE",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "5,904억원",
+   "metric": {
+    "label": "매도자 회수 배수",
+    "value": "약 2배",
+    "basis": "보도"
+   },
+   "note": "글랜우드PE는 3년 만에 매각했고 블라인드펀드 IRR을 30%까지 끌어올렸습니다.",
+   "src": [
+    {
+     "label": "딜사이트 2023/1/3",
+     "url": "https://dealsite.co.kr/articles/96851"
+    }
+   ]
+  },
+  {
+   "date": "2023-03",
+   "target": "대우조선해양(한화오션)",
+   "sector": "조선",
+   "buyer": "한화그룹",
+   "seller": "신주 발행(최대주주 KDB산업은행)",
+   "type": "유상증자",
+   "stake": "",
+   "value": "2조원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2024/1/2",
+     "url": "https://dealsite.co.kr/articles/115353"
+    }
+   ]
+  },
+  {
+   "date": "2023-07",
+   "target": "SK쉴더스",
+   "sector": "보안",
+   "buyer": "EQT파트너스",
+   "seller": "SK스퀘어, 맥쿼리자산운용",
+   "type": "경영권 인수",
+   "stake": "SK스퀘어 63.1%, 맥쿼리 36.9% 중 일부",
+   "value": "2조158억원",
+   "metric": {
+    "label": "기업가치",
+    "value": "약 3조원",
+    "basis": "보도"
+   },
+   "note": "2023년 국내 최대 거래입니다.",
+   "src": [
+    {
+     "label": "딜사이트 2024/1/2",
+     "url": "https://dealsite.co.kr/articles/115608"
+    },
+    {
+     "label": "매일경제(베인) 2024/1/24",
+     "url": "https://www.bain.com/ko/about-bain/media-center/bain-in-the-news/korea/2024/24.0122.24-mbn-bain-pef-1"
+    },
+    {
+     "label": "딜사이트 2023/7/5",
+     "url": "https://dealsite.co.kr/articles/106319"
+    }
+   ]
+  },
+  {
+   "date": "2023-04",
+   "target": "오스템임플란트",
+   "sector": "치과기기",
+   "buyer": "MBK파트너스, UCK파트너스",
+   "seller": "최규옥 회장 등",
+   "type": "공개매수",
+   "stake": "",
+   "value": "2조5,000억원",
+   "metric": null,
+   "note": "2023년 국내 2위 규모 거래입니다.",
+   "src": [
+    {
+     "label": "매일경제(베인) 2024/1/24",
+     "url": "https://www.bain.com/ko/about-bain/media-center/bain-in-the-news/korea/2024/24.0122.24-mbn-bain-pef-1"
+    }
+   ]
+  },
+  {
+   "date": "2023-12",
+   "target": "일진머티리얼즈(롯데에너지머티리얼즈)",
+   "sector": "2차전지 소재",
+   "buyer": "롯데케미칼",
+   "seller": "허재명 대표 등",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "2조7,000억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2024/1/2",
+     "url": "https://dealsite.co.kr/articles/115608"
+    }
+   ]
+  },
+  {
+   "date": "2023-01",
+   "target": "메디트",
+   "sector": "3D 구강 스캐너",
+   "buyer": "MBK파트너스",
+   "seller": "유니슨캐피탈 등",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "2조4,000억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2024/1/2",
+     "url": "https://dealsite.co.kr/articles/115608"
+    },
+    {
+     "label": "딜사이트 2023/4/10",
+     "url": "https://dealsite.co.kr/articles/101802"
+    }
+   ]
+  },
+  {
+   "date": "2023-09",
+   "target": "에어퍼스트",
+   "sector": "산업용 가스",
+   "buyer": "블랙록",
+   "seller": "IMM PE",
+   "type": "소수 지분",
+   "stake": "30%",
+   "value": "1조1,000억원",
+   "metric": null,
+   "note": "IMM PE 로즈골드4호 펀드의 주요 회수 사례입니다.",
+   "src": [
+    {
+     "label": "매일경제(베인) 2024/1/24",
+     "url": "https://www.bain.com/ko/about-bain/media-center/bain-in-the-news/korea/2024/24.0122.24-mbn-bain-pef-1"
+    },
+    {
+     "label": "IB토마토",
+     "url": "https://newstomato.com/ReadNews.aspx?no=1291376"
+    }
+   ]
+  },
+  {
+   "date": "2023-08",
+   "target": "루트로닉",
+   "sector": "의료기기",
+   "buyer": "한앤컴퍼니",
+   "seller": "황해령 회장 등",
+   "type": "공개매수",
+   "stake": "",
+   "value": "1조원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "매일경제(베인) 2024/1/24",
+     "url": "https://www.bain.com/ko/about-bain/media-center/bain-in-the-news/korea/2024/24.0122.24-mbn-bain-pef-1"
+    }
+   ]
+  },
+  {
+   "date": "2023-01",
+   "target": "포쉬마크",
+   "sector": "이커머스(미국)",
+   "buyer": "네이버",
+   "seller": "포쉬마크 주주(상장사)",
+   "type": "경영권 인수",
+   "stake": "100%",
+   "value": "2조3,441억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2024/1/2",
+     "url": "https://dealsite.co.kr/articles/115353"
+    }
+   ]
+  },
+  {
+   "date": "2023-06",
+   "target": "대경오앤티",
+   "sector": "폐식용유 재생",
+   "buyer": "유진PE, KDB산업은행, SK트레이딩인터내셔널",
+   "seller": "스틱인베스트먼트(70%), 김창윤 전 대표(30%)",
+   "type": "경영권 인수",
+   "stake": "100%",
+   "value": "4,000억원",
+   "metric": {
+    "label": "매도자 MOIC",
+    "value": "3배 이상",
+    "basis": "보도"
+   },
+   "note": "스틱은 945억원에 인수해 6년 만에 매각했고 성장동력M&A 펀드 IRR은 22%입니다.",
+   "src": [
+    {
+     "label": "딜사이트",
+     "url": "https://dealsite.co.kr/articles/138651"
+    }
+   ]
+  },
+  {
+   "date": "2024-12",
+   "target": "에코비트",
+   "sector": "환경",
+   "buyer": "IMM PE, KKR",
+   "seller": "태영그룹(티와이홀딩스)",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "2조700억원",
+   "metric": null,
+   "note": "2024년 최대 거래입니다. 태영그룹은 워크아웃 여파로 매각했습니다.",
+   "src": [
+    {
+     "label": "딜사이트 2025/1/2",
+     "url": "https://dealsite.co.kr/articles/134133"
+    },
+    {
+     "label": "IB토마토 2024/12/24",
+     "url": "https://newstomato.com/ReadNews.aspx?no=1248789"
+    }
+   ]
+  },
+  {
+   "date": "2024-12",
+   "target": "한온시스템",
+   "sector": "자동차 공조",
+   "buyer": "한국타이어앤테크놀로지",
+   "seller": "한앤컴퍼니",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "1조8,277억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2025/1/2",
+     "url": "https://dealsite.co.kr/articles/134242"
+    }
+   ]
+  },
+  {
+   "date": "2024-08",
+   "target": "SK렌터카",
+   "sector": "렌터카",
+   "buyer": "어피니티에쿼티파트너스",
+   "seller": "SK네트웍스",
+   "type": "경영권 인수",
+   "stake": "100%",
+   "value": "8,200억원",
+   "metric": null,
+   "note": "어피니티는 롯데렌탈 인수도 추진해 볼트온 전략을 폈습니다.",
+   "src": [
+    {
+     "label": "딜사이트 2025/1/2",
+     "url": "https://dealsite.co.kr/articles/134133"
+    },
+    {
+     "label": "IB토마토 2024/12/24",
+     "url": "https://newstomato.com/ReadNews.aspx?no=1248789"
+    }
+   ]
+  },
+  {
+   "date": "2024-12",
+   "target": "SSG닷컴 지분",
+   "sector": "이커머스",
+   "buyer": "보도 미확인(신세계 측 지정 투자자)",
+   "seller": "어피니티에쿼티파트너스 등 FI",
+   "type": "FI 지분 매각",
+   "stake": "",
+   "value": "1조1,500억원",
+   "metric": null,
+   "note": "재무적투자자 회수 거래입니다.",
+   "src": [
+    {
+     "label": "딜사이트 2025/1/2",
+     "url": "https://dealsite.co.kr/articles/134242"
+    }
+   ]
+  },
+  {
+   "date": "2024-02",
+   "target": "SK피유코어(피유코어)",
+   "sector": "화학(폴리올)",
+   "buyer": "글랜우드PE",
+   "seller": "SKC",
+   "type": "카브아웃",
+   "stake": "",
+   "value": "4,103억원",
+   "metric": null,
+   "note": "인수 후 광학소재사업부를 에실로룩소티카에 약 200억원에 매각했습니다.",
+   "src": [
+    {
+     "label": "딜사이트 2025/1/2",
+     "url": "https://dealsite.co.kr/articles/134129"
+    },
+    {
+     "label": "더팩트 2025/11/17",
+     "url": "https://news.tf.co.kr/read/ogmeta/2262467.htm"
+    }
+   ]
+  },
+  {
+   "date": "2024-06",
+   "target": "SK플라즈마 지분",
+   "sector": "혈액제제",
+   "buyer": "한앤컴퍼니",
+   "seller": "신주 발행",
+   "type": "유상증자",
+   "stake": "",
+   "value": "1,500억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2025/1/2",
+     "url": "https://dealsite.co.kr/articles/134129"
+    }
+   ]
+  },
+  {
+   "date": "2024-02",
+   "target": "SK엔펄스 파인세라믹스 사업부",
+   "sector": "반도체 소재",
+   "buyer": "한앤컴퍼니",
+   "seller": "SK엔펄스",
+   "type": "카브아웃",
+   "stake": "",
+   "value": "3,303억원",
+   "metric": null,
+   "note": "SK그룹 리밸런싱 과정의 매각입니다.",
+   "src": [
+    {
+     "label": "딜사이트 2025/1/2",
+     "url": "https://dealsite.co.kr/articles/134129"
+    }
+   ]
+  },
+  {
+   "date": "2024-12",
+   "target": "KJ환경",
+   "sector": "환경",
+   "buyer": "EQT파트너스",
+   "seller": "보도 미확인",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "1조원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2025/1/2",
+     "url": "https://dealsite.co.kr/articles/134254"
+    }
+   ]
+  },
+  {
+   "date": "2024-10",
+   "target": "하나파워패키지",
+   "sector": "발전",
+   "buyer": "E1 컨소시엄",
+   "seller": "보도 미확인",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "4,200억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2025/1/2",
+     "url": "https://dealsite.co.kr/articles/134133"
+    }
+   ]
+  },
+  {
+   "date": "2025-03",
+   "target": "SK스페셜티",
+   "sector": "특수가스",
+   "buyer": "한앤컴퍼니",
+   "seller": "SK㈜",
+   "type": "경영권 인수",
+   "stake": "85%",
+   "value": "2조6,000억~2조7,000억원",
+   "metric": null,
+   "note": "2025년 PEF 바이아웃 최대 거래입니다. 당초 4조원으로 예상되던 기업가치보다 낮게 거래됐습니다.",
+   "src": [
+    {
+     "label": "IB토마토 2025/12/23",
+     "url": "https://newstomato.com/ReadNews.aspx?no=1285456"
+    },
+    {
+     "label": "딜사이트",
+     "url": "https://dealsite.co.kr/articles/134499"
+    }
+   ]
+  },
+  {
+   "date": "2025-06",
+   "target": "SK에어플러스 탄소사업, 가스설비",
+   "sector": "산업용 가스",
+   "buyer": "브룩필드자산운용",
+   "seller": "SK에어플러스",
+   "type": "자산 인수",
+   "stake": "",
+   "value": "1조3,000억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2026/1/2",
+     "url": "https://dealsite.co.kr/articles/154256"
+    }
+   ]
+  },
+  {
+   "date": "2025-11",
+   "target": "플랙트그룹",
+   "sector": "공조(데이터센터 냉각)",
+   "buyer": "삼성전자",
+   "seller": "트라이턴",
+   "type": "경영권 인수",
+   "stake": "100%",
+   "value": "2조3,732억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2026/1/2",
+     "url": "https://dealsite.co.kr/articles/154256"
+    }
+   ]
+  },
+  {
+   "date": "2025-10",
+   "target": "삼푸르나 아그로",
+   "sector": "팜 종자(인도네시아)",
+   "buyer": "포스코인터내셔널",
+   "seller": "보도 미확인",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "1조2,569억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2026/1/2",
+     "url": "https://dealsite.co.kr/articles/154256"
+    }
+   ]
+  },
+  {
+   "date": "2025-06",
+   "target": "SK엔펄스 CMP 패드 사업부",
+   "sector": "반도체 소재",
+   "buyer": "한앤컴퍼니",
+   "seller": "SK엔펄스",
+   "type": "카브아웃",
+   "stake": "",
+   "value": "3,361억~3,410억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2026/1/2",
+     "url": "https://dealsite.co.kr/articles/154682"
+    },
+    {
+     "label": "딜사이트",
+     "url": "https://dealsite.co.kr/articles/134499"
+    }
+   ]
+  },
+  {
+   "date": "2025-11",
+   "target": "솔믹스",
+   "sector": "반도체 부품",
+   "buyer": "TKG태광",
+   "seller": "한앤컴퍼니",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "5,400억원",
+   "metric": {
+    "label": "매도자 MOIC",
+    "value": "2.3배",
+    "basis": "보도"
+   },
+   "note": "한앤컴퍼니 4호 블라인드펀드의 첫 회수 사례입니다.",
+   "src": [
+    {
+     "label": "딜사이트 2025/11/12",
+     "url": "https://dealsite.co.kr/articles/151187"
+    }
+   ]
+  },
+  {
+   "date": "2025-02",
+   "target": "프리드라이프",
+   "sector": "상조",
+   "buyer": "웅진",
+   "seller": "VIG파트너스",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "8,800억원",
+   "metric": {
+    "label": "매도자 MOIC",
+    "value": "4배 이상",
+    "basis": "보도"
+   },
+   "note": "VIG는 2016년 좋은라이프 투자부터 4건의 M&A로 프리드라이프를 키웠습니다.",
+   "src": [
+    {
+     "label": "딜사이트 2025/5/6",
+     "url": "https://dealsite.co.kr/articles/140756/075023"
+    }
+   ]
+  },
+  {
+   "date": "2025-12",
+   "target": "더존비즈온",
+   "sector": "기업용 소프트웨어",
+   "buyer": "EQT파트너스",
+   "seller": "김용우 회장 등",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "약 9억3,000만달러",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "한경비즈니스(베인)",
+     "url": "https://v.daum.net/v/uZYIsDnQS7"
+    }
+   ]
+  },
+  {
+   "date": "2025-09",
+   "target": "준오헤어",
+   "sector": "미용",
+   "buyer": "블랙스톤",
+   "seller": "창업주 등",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "약 4억1,000만달러",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "한경비즈니스(베인)",
+     "url": "https://v.daum.net/v/uZYIsDnQS7"
+    }
+   ]
+  },
+  {
+   "date": "2025-12",
+   "target": "LG화학 워터솔루션(나노H2O)",
+   "sector": "수처리 필터",
+   "buyer": "글랜우드PE, 무바달라",
+   "seller": "LG화학",
+   "type": "카브아웃",
+   "stake": "",
+   "value": "1조4,000억원",
+   "metric": null,
+   "note": "글랜우드PE와 아부다비 국부펀드 무바달라가 공동 인수했습니다.",
+   "src": [
+    {
+     "label": "더팩트",
+     "url": "https://news.tf.co.kr/read/ogmeta/2269704.htm"
+    },
+    {
+     "label": "헤럴드경제 2025/12/5",
+     "url": "https://www.heraldk.com/article/2025120515000051772"
+    }
+   ]
+  },
+  {
+   "date": "2026-02",
+   "target": "크린토피아",
+   "sector": "세탁 프랜차이즈",
+   "buyer": "스틱인베스트먼트",
+   "seller": "JKL파트너스",
+   "type": "경영권 인수",
+   "stake": "100%",
+   "value": "약 6,300억원",
+   "metric": {
+    "label": "매도자 MOIC",
+    "value": "5.8배",
+    "basis": "보도(추정)"
+   },
+   "note": "JKL은 2021년 1,900억원에 인수했습니다. 2024년 매출 2,797억원, 영업이익 311억원입니다.",
+   "src": [
+    {
+     "label": "뉴스1",
+     "url": "https://www.news1.kr/industry/sb-founded/6098173"
+    },
+    {
+     "label": "딜사이트 2025/12/15",
+     "url": "https://dealsite.co.kr/articles/153192"
+    }
+   ]
+  },
+  {
+   "date": "2026-06",
+   "target": "울산GPS(SK엠유 포함)",
+   "sector": "발전",
+   "buyer": "스틱얼터너티브, 한국투자PE",
+   "seller": "SK이노베이션 E&S",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "1조2,242억원",
+   "metric": null,
+   "note": "2026년 상반기 국내 PEF가 참여한 조 단위 거래입니다.",
+   "src": [
+    {
+     "label": "서울경제 시그널 2026/7/3",
+     "url": "https://v.daum.net/v/20260703053219409"
+    }
+   ]
+  },
+  {
+   "date": "2026-06",
+   "target": "청호나이스",
+   "sector": "정수기 렌털",
+   "buyer": "칼라일그룹",
+   "seller": "정휘동 회장 유족",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "미공개",
+   "metric": null,
+   "note": "유족이 3,000억원대 상속세 마련을 위해 매각했습니다.",
+   "src": [
+    {
+     "label": "한국경제 2026/8/5",
+     "url": "https://www.hankyung.com/article/2026080570921"
+    }
+   ]
+  },
+  {
+   "date": "2026-03",
+   "target": "자주(JAJU) 사업부",
+   "sector": "생활용품",
+   "buyer": "신세계까사",
+   "seller": "신세계인터내셔날",
+   "type": "사업부 인수",
+   "stake": "",
+   "value": "940억원",
+   "metric": null,
+   "note": "",
+   "src": [
+    {
+     "label": "딜사이트 2026/3/31",
+     "url": "https://dealsite.co.kr/articles/159451"
+    }
+   ]
+  },
+  {
+   "date": "2026-07",
+   "target": "율곡",
+   "sector": "항공우주 부품",
+   "buyer": "VIG파트너스",
+   "seller": "JKL파트너스",
+   "type": "우선협상대상자 선정",
+   "stake": "",
+   "value": "4,000억원대(예상)",
+   "metric": null,
+   "note": "VIG는 5호 펀드 자금을 쓸 것으로 보도됐습니다.",
+   "src": [
+    {
+     "label": "아시아경제 2026/8/6",
+     "url": "https://view.asiae.co.kr/article/2026080616011456372"
+    },
+    {
+     "label": "헤럴드경제 2026/10/4",
+     "url": "https://www.heraldk.com/article/2026100400402476143"
+    }
+   ]
+  },
+  {
+   "date": "2026-06",
+   "target": "피앤씨랩스",
+   "sector": "화장품(마스크팩)",
+   "buyer": "보도 미확인",
+   "seller": "VIG파트너스",
+   "type": "경영권 매각",
+   "stake": "",
+   "value": "약 1,000억원",
+   "metric": {
+    "label": "매도자 회수 배수",
+    "value": "약 0.5배",
+    "basis": "계산(2,000억원 인수)"
+   },
+   "note": "VIG는 약 2,000억원에 인수해 약 1,000억원에 매각했습니다. 3호 펀드 청산을 위한 매각입니다.",
+   "src": [
+    {
+     "label": "딜사이트 2026/6/23",
+     "url": "https://dealsite.co.kr/articles/163896"
+    }
+   ]
   }
  ]
 }
