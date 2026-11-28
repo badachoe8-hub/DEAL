@@ -130,13 +130,13 @@ label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{
   <main class="main">
     <div class="head">
       <h1 id="hTitle">뉴스룸</h1>
-      <p id="hSub">국내 M&A 딜 뉴스</p>
+      <p id="hSub">국내 M&A 거래 뉴스</p>
       <div class="tabs" role="tablist" id="tabs"></div>
     </div>
     <div id="view"></div>
   </main>
 
-  <aside class="detail" id="detail" aria-label="딜 정보">
+  <aside class="detail" id="detail" aria-label="거래 정보">
     <div id="dBody" hidden></div>
   </aside>
 </div>
@@ -149,7 +149,7 @@ label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const okUrl=u=>/^https:\/\//.test(String(u||''));
-const CAT={deal:'딜 뉴스',pe:'PE 동향',succession:'승계',filing:'DART 공시'};
+const CAT={deal:'거래 뉴스',pe:'PE 동향',succession:'승계',filing:'DART 공시'};
 const SLOTS=[[6,50],[11,50],[17,50]];
 const ARROW='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
 let eds=[],items=[],companies=[],coSel='',canEdit=false;
@@ -188,7 +188,7 @@ function feedList(cats){const rows=filtered(cats);if(!rows.length)return '<div c
 /* 피드 화면 */
 function feedView(cats,title,sub){
  const base=items.filter(i=>!i.company&&(!cats||cats.includes(i.cat)));const cnt=k=>base.filter(i=>k==='all'||i.cat===k).length;
- const scopes=cats?[]:[['all','전체'],['deal','딜 뉴스'],['pe','PE 동향'],['succession','승계'],['filing','공시']];
+ const scopes=cats?[]:[['all','전체'],['deal','거래 뉴스'],['pe','PE 동향'],['succession','승계'],['filing','공시']];
  const outs=[...new Set(base.map(i=>i.outlet))].sort(),secs=[...new Set(base.map(i=>i.sector).filter(Boolean))].sort();
  $('view').innerHTML=`<div class="bar">${scopes.map(([k,v])=>`<button class="chip" data-scope="${k}" aria-pressed="${scope===k}">${v} <b>${cnt(k)}</b></button>`).join('')}
  <label class="sw"><input type="checkbox" id="unr" ${unreadOnly?'checked':''}>안 읽은 것만</label>
@@ -261,7 +261,7 @@ function openDetail(id){const i=items.find(x=>x._id===id);if(!i)return;sel=id;re
  const d=i.deal||{},row=(k,v)=>v?`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`:'';
  const links=[{label:`원문 보기 (${i.outlet})`,url:i.url},...(i.links||[])].filter(l=>okUrl(l.url));
  $('dBody').hidden=false;
- $('dBody').innerHTML=`<div class="dtop"><button class="back" id="back" aria-label="딜 정보 닫기">닫기 ✕</button></div>
+ $('dBody').innerHTML=`<div class="dtop"><button class="back" id="back" aria-label="거래 정보 닫기">닫기 ✕</button></div>
  <div class="meta"><span class="out">${esc(i.outlet)}</span><span class="tg">${esc(CAT[i.cat]||i.cat)}</span>${d.stage?`<span class="tg st">${esc(d.stage)}</span>`:''}<span>${esc(i.published)}</span></div>
  <h2>${esc(i.title)}</h2>
  ${(d.target||d.buyer)?`<dl class="deal">${row('대상',d.target)}${row('인수자',d.buyer)}${row('매도자',d.seller)}${row('금액',d.amount)}${row('단계',d.stage)}${row('섹터',i.sector)}</dl>`:''}
@@ -275,7 +275,7 @@ function openDetail(id){const i=items.find(x=>x._id===id);if(!i)return;sel=id;re
 function openDeal(target){const arts=items.filter(i=>i.deal?.target===target).sort((a,b)=>String(a.published).localeCompare(String(b.published)));if(!arts.length)return;
  selDeal=target;const last=arts[arts.length-1],d=last.deal,row=(k,v)=>v?`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`:'';
  $('dBody').hidden=false;
- $('dBody').innerHTML=`<div class="dtop"><button class="back" id="back" aria-label="딜 정보 닫기">닫기 ✕</button></div>
+ $('dBody').innerHTML=`<div class="dtop"><button class="back" id="back" aria-label="거래 정보 닫기">닫기 ✕</button></div>
  <div class="meta"><span class="tg">거래 추적</span>${d.stage?`<span class="tg st">${esc(d.stage)}</span>`:''}<span>관련 기사 ${arts.length}건</span></div>
  <h2>${esc(target)}</h2>
  <dl class="deal">${row('현재 단계',d.stage)}${row('인수자',d.buyer)}${row('매도자',d.seller)}${row('금액',d.amount)}${row('섹터',last.sector)}${row('최근 보도',last.published)}</dl>
@@ -286,7 +286,7 @@ function openDeal(target){const arts=items.filter(i=>i.deal?.target===target).so
 function closeDetail(){document.querySelector('.app').classList.remove('has-detail');$('dBody').innerHTML='';sel=null;document.querySelectorAll('.card[aria-current=true]').forEach(c=>c.setAttribute('aria-current','false'));document.querySelectorAll('tr.on').forEach(t=>t.classList.remove('on'));selDeal=null}
 
 /* 라우팅과 렌더 */
-const VIEWS={feed:['뉴스룸','국내 M&A 딜 뉴스',[['feed','뉴스피드'],['dart','DART 공시']]],dart:['뉴스룸','상장사 공시',[['feed','뉴스피드'],['dart','DART 공시']]],tracker:['트래커','대상 회사별 거래 현황',[]],brief:['브리핑','회차별 핵심 요약',[]],companies:['진행 기업','기업 뉴스와 산업 뉴스',[]]};
+const VIEWS={feed:['뉴스룸','국내 M&A 거래 뉴스',[['feed','뉴스피드'],['dart','DART 공시']]],dart:['뉴스룸','상장사 공시',[['feed','뉴스피드'],['dart','DART 공시']]],tracker:['트래커','대상 회사별 거래 현황',[]],brief:['브리핑','회차별 핵심 요약',[]],companies:['진행 기업','기업 뉴스와 산업 뉴스',[]]};
 function render(){const [t,s,tabs]=VIEWS[view]||VIEWS.feed;const k=kst();
  $('hTitle').textContent=t;$('hSub').textContent=`${s}  ${+k.date.slice(5,7)}월 ${+k.date.slice(8)}일`;
  $('tabs').innerHTML=tabs.map(([v,l])=>`<button class="tab" role="tab" data-v="${v}" aria-selected="${v===view}">${l}</button>`).join('');
