@@ -101,7 +101,7 @@ td.num{text-align:right;white-space:nowrap;font-weight:700;color:var(--acc)}
 label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{width:100%}
 .note{font-size:12px;color:var(--sub)}
 .mob{display:none}
-.chip.co{padding:0;gap:0}.chip.co button{border:0;background:none;color:inherit;min-height:36px;padding:0 12px;cursor:pointer;font-weight:700}.chip.co .x{padding:0 10px 0 0;opacity:.6}
+.chip.co{padding:0;gap:0}.chip.co button{border:0;background:none;color:inherit;min-height:36px;padding:0 12px;cursor:pointer;font-weight:700}.chip.co .x{padding:0 10px 0 0;opacity:.6;text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
 .addco input{flex:1 1 180px;font-size:14px}.addco .btn{min-height:36px;padding:0 16px}
 .cogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
 .cocol{display:grid;gap:10px}.cocol h3{margin:0;font-size:16px}.cocol>.note{margin:-6px 0 0}
@@ -152,7 +152,7 @@ const okUrl=u=>/^https:\/\//.test(String(u||''));
 const CAT={deal:'딜 뉴스',pe:'PE 동향',succession:'승계',filing:'DART 공시'};
 const SLOTS=[[6,50],[11,50],[17,50]];
 const ARROW='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
-const PRIVATE='https://claude.ai/artifact/8n7bS5cTg15P94sPmjC1Ma#companies';let eds=[],items=[],companies=[],coSel='',canEdit=false;
+let eds=[],items=[],companies=[],coSel='',canEdit=false;
 let view='feed',scope='all',unreadOnly=false,outlet='',sector='',q='',sel=null,selDeal=null;
 
 /* 로컬 저장(읽음, 소스 체크) */
@@ -217,18 +217,40 @@ function trackerView(){const rows=trackerRows().filter(r=>!q||Object.values(r).j
 /* 브리핑 */
 function briefView(){$('view').innerHTML=`<div class="scope" style="padding-top:12px">회차마다 핵심 3줄을 정리합니다.</div><div class="list">${eds.length?eds.map(e=>`<section class="box"><h3>${esc(e.date)} ${esc(e.slot)} 회차 <span class="note">기사 ${(e.items||[]).length}건</span></h3><ol>${(e.brief||[]).map(b=>{const t=typeof b==='string'?b:b.text,refs=(typeof b==='string'?[]:b.refs||[]).filter(r=>okUrl(r.url));return `<li>${esc(t)}${refs.length?`<span class="refs">${refs.map(r=>`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.label)} ↗</a>`).join('')}</span>`:''}</li>`}).join('')}</ol></section>`).join(''):'<div class="empty">아직 게시된 회차가 없습니다.</div>'}</div>`}
 
-/* 진행 기업 */
-function coList(name,scope){return items.filter(i=>i.company===name&&i.scope===scope)}
+/* 진행 기업: 공개 화면에는 별칭과 산업만 표시, 실제 기업명은 공개키로 암호화해 저장 */
+const REPO='badachoe8-hub/DEAL';
+const PUBKEY='MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtzh99gRvYT6W1clpTjX7UrZ1OZCb4zVmSi1xwBG8z781KnQxg/RYW/svFU9Hj7F5Gtg19aEtOb15/MOmErK3/fjXdjcSSnnMhXtqAFp2X1YjZEHO/Z3+PTWDy1c3SSUalAWLjGR2nYvLmLzZlfC2M6oRSiCHpNWz5GvOglr0NBuTN3U5qdOHje6PKRYx3FbVVYbCfzR6nZTr22bJJ6RfGEgm/044+5jY/ciNLHaGSUYrIht11D4QIZN/zZ+s0BjjDFlMl+ZoBOHnzOZb9p3QnhRjO0a+Z00rg1cbI6mlMuP4K3LIPXChY5T3nAwDkAEJK66vTvhw4lKRvAUjDm9DwwIDAQAB';
+function coList(a,scope){return items.filter(i=>i.company===a&&i.scope===scope)}
 function coSection(title,sub,rows){return `<section class="cocol"><h3>${title} <span class="note">${rows.length}건</span></h3><p class="note">${sub}</p>${rows.length?rows.map(card).join(''):'<div class="empty">아직 수집된 기사가 없습니다. 다음 스캔부터 수집합니다.</div>'}</section>`}
-function companiesView(){if(!companies.some(c=>c.name===coSel))coSel=companies[0]?.name||'';const c=companies.find(x=>x.name===coSel);
- $('view').innerHTML=`<div class="bar">${companies.map(x=>`<span class="chip co" aria-pressed="${x.name===coSel}"><button data-co="${esc(x.name)}">${esc(x.name)}</button>${canEdit?`<button class="x" data-del="${esc(x.name)}" aria-label="${esc(x.name)} 삭제">×</button>`:''}</span>`).join('')}</div>
- ${PRIVATE?`<div class="list"><section class="box"><h3>진행 기업 입력</h3><p class="note">진행 기업 목록과 기업별 뉴스는 외부에 공개되지 않도록 비공개 페이지에서만 입력하고 확인합니다. 아래 버튼을 누르면 비공개 페이지의 진행 기업 화면이 열립니다. Claude 로그인이 필요합니다.</p><a class="btn pri" style="margin-top:10px" href="${PRIVATE}" target="_blank" rel="noopener">비공개 페이지에서 진행 기업 입력하기 ↗</a></section></div>`:''}${canEdit?`<form class="bar addco" id="addco"><input id="coName" placeholder="기업명 (예: 에이테스)" aria-label="기업명" required><input id="coInd" placeholder="산업 (예: 항공엔진 정밀가공 부품)" aria-label="산업" required><button class="btn pri" type="submit">기업 추가</button></form>`:''}
- <div class="list">${c?`<p class="scope" style="padding:0">기업 뉴스는 ${esc(c.name)}을(를) 직접 다룬 기사입니다. 산업 뉴스는 ${esc(c.name)}을(를) 언급하지 않은 ${esc(c.industry)} 산업 기사입니다.</p>
- <div class="cogrid">${coSection('기업 뉴스',esc(c.name),coList(c.name,'company'))}${coSection('산업 뉴스',esc(c.industry),coList(c.name,'industry'))}</div>`:''}</div>`;
+async function encName(name){const der=Uint8Array.from(atob(PUBKEY),c=>c.charCodeAt(0));
+ const key=await crypto.subtle.importKey('spki',der,{name:'RSA-OAEP',hash:'SHA-256'},false,['encrypt']);
+ const ct=new Uint8Array(await crypto.subtle.encrypt({name:'RSA-OAEP'},key,new TextEncoder().encode(name)));let b='';ct.forEach(x=>b+=String.fromCharCode(x));return btoa(b)}
+function companiesView(){if(!companies.some(c=>c.alias===coSel))coSel=companies[0]?.alias||'';const c=companies.find(x=>x.alias===coSel);
+ $('view').innerHTML=`<div class="bar">${companies.map(x=>`<span class="chip co" aria-pressed="${x.alias===coSel}"><button data-co="${esc(x.alias)}">${esc(x.alias)}</button>${x.file?`<a class="x" href="https://github.com/${REPO}/delete/main/data/companies/${encodeURIComponent(x.file)}" target="_blank" rel="noopener" aria-label="${esc(x.alias)} 삭제" title="GitHub에서 삭제">×</a>`:''}</span>`).join('')}
+ <button class="chip" id="addOpen" aria-expanded="false">+ 진행 기업 추가</button></div>
+ <form class="list" id="addco" hidden><section class="box"><h3>진행 기업 추가</h3>
+ <p class="note">공개 사이트에는 별칭과 산업만 표시됩니다. 실제 기업명은 이 브라우저에서 암호화한 뒤 저장되며, 자동 수집만 해독해 검색에 사용합니다.</p>
+ <label class="f" for="coAlias">별칭 (공개)</label><input id="coAlias" required maxlength="20" placeholder="예: A사" style="width:100%">
+ <label class="f" for="coInd">산업 (공개)</label><input id="coInd" required maxlength="40" placeholder="예: 항공엔진 정밀가공 부품" style="width:100%">
+ <label class="f" for="coName">실제 기업명 (비공개, 암호화)</label><input id="coName" required maxlength="40" placeholder="예: 에이테스" autocomplete="off" style="width:100%">
+ <button class="btn pri" type="submit" style="margin-top:14px;width:100%">GitHub에 저장하기</button>
+ <p class="note" id="coNote">저장 버튼을 누르면 GitHub 새 파일 화면이 열립니다. 내용은 미리 채워져 있으니 초록색 "Commit changes"만 누르면 됩니다. 1~2분 뒤 이 화면에 반영됩니다.</p></section></form>
+ <div class="list">${c?`<p class="scope" style="padding:0">기업 뉴스는 ${esc(c.alias)}를 직접 다룬 기사입니다. 산업 뉴스는 ${esc(c.alias)}를 언급하지 않은 ${esc(c.industry)} 산업 기사입니다. 공개 화면의 요약에서는 실제 기업명을 별칭으로 바꿔 표기합니다.</p>
+ <div class="cogrid">${coSection('기업 뉴스',esc(c.alias),coList(c.alias,'company'))}${coSection('산업 뉴스',esc(c.industry),coList(c.alias,'industry'))}</div>`:'<div class="empty">등록된 진행 기업이 없습니다. "+ 진행 기업 추가"를 눌러 입력해 주십시오.</div>'}</div>`;
  $('view').querySelectorAll('[data-co]').forEach(b=>b.onclick=()=>{coSel=b.dataset.co;companiesView()});
- $('view').querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>saveCo(companies.filter(x=>x.name!==b.dataset.del)));
- if(canEdit)$('addco').onsubmit=e=>{e.preventDefault();const n=$('coName').value.trim(),ind=$('coInd').value.trim();if(!n||!ind)return;coSel=n;saveCo([...companies.filter(x=>x.name!==n),{name:n,industry:ind}])};}
-function saveCo(){}
+ $('addOpen').onclick=()=>{const f=$('addco');f.hidden=!f.hidden;$('addOpen').setAttribute('aria-expanded',String(!f.hidden));if(!f.hidden)$('coAlias').focus()};
+ $('addco').onsubmit=async e=>{e.preventDefault();const alias=$('coAlias').value.trim(),industry=$('coInd').value.trim(),name=$('coName').value.trim();if(!alias||!industry||!name)return;
+  if(companies.some(x=>x.alias===alias)){$('coNote').textContent='같은 별칭이 이미 있습니다. 다른 별칭을 입력해 주십시오.';return}
+  try{const enc=await encName(name);const file='c-'+Date.now()+'.json';const body=JSON.stringify({alias,industry,enc,addedAt:new Date().toISOString()},null,1);
+   window.open(`https://github.com/${REPO}/new/main?filename=${encodeURIComponent('data/companies/'+file)}&value=${encodeURIComponent(body)}`,'_blank','noopener');
+   $('coName').value='';$('coNote').textContent='GitHub 화면에서 "Commit changes"를 누르면 저장이 끝납니다. 새 창이 열리지 않았다면 팝업 차단을 해제해 주십시오.';}
+  catch(err){$('coNote').textContent='암호화에 실패했습니다. 최신 브라우저에서 다시 시도해 주십시오.'}};}
+async function loadCompanies(){try{const r=await fetch(`https://api.github.com/repos/${REPO}/contents/data/companies?ref=main`,{cache:'no-store'});if(!r.ok)throw 0;
+  const files=(await r.json()).filter(f=>/\.json$/.test(f.name));
+  const list=await Promise.all(files.map(f=>fetch(f.download_url,{cache:'no-store'}).then(x=>x.json()).then(d=>({alias:d.alias,industry:d.industry,file:f.name})).catch(()=>null)));
+  companies=list.filter(x=>x&&x.alias)}
+ catch(e){try{const d=await fetch('data/companies.json',{cache:'no-store'}).then(r=>r.json());companies=d.list||[]}catch(_){companies=[]}}
+ if(view==='companies')render();else status()}
 
 /* 상세 패널 */
 function openDetail(id){const i=items.find(x=>x._id===id);if(!i)return;sel=id;read.add(id);store('dm-read',[...read].slice(-2000));
@@ -278,8 +300,8 @@ addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v&&v!==view
 view=VIEWS[location.hash.slice(1)]?location.hash.slice(1):'feed';render();setInterval(status,60e3);
 
 (async()=>{
- try{const [e,c]=await Promise.all([fetch('data/editions.json',{cache:'no-store'}).then(r=>r.json()),fetch('data/companies.json',{cache:'no-store'}).then(r=>r.ok?r.json():{list:[]}).catch(()=>({list:[]}))]);
-  eds=(e.editions||[]).sort((a,b)=>String(b.createdAt).localeCompare(String(a.createdAt)));companies=c.list||[];build();render();}
+ try{const [e,c]=await Promise.all([fetch('data/editions.json',{cache:'no-store'}).then(r=>r.json()),Promise.resolve({})]);
+  eds=(e.editions||[]).sort((a,b)=>String(b.createdAt).localeCompare(String(a.createdAt)));build();render();loadCompanies();}
  catch(err){$('view').innerHTML='<div class="list"><div class="empty">데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주십시오.</div></div>'}
 })();
 }
