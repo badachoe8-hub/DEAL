@@ -226,7 +226,7 @@ async function encName(name){const der=Uint8Array.from(atob(PUBKEY),c=>c.charCod
  const key=await crypto.subtle.importKey('spki',der,{name:'RSA-OAEP',hash:'SHA-256'},false,['encrypt']);
  const ct=new Uint8Array(await crypto.subtle.encrypt({name:'RSA-OAEP'},key,new TextEncoder().encode(name)));let b='';ct.forEach(x=>b+=String.fromCharCode(x));return btoa(b)}
 function companiesView(){if(!companies.some(c=>c.alias===coSel))coSel=companies[0]?.alias||'';const c=companies.find(x=>x.alias===coSel);
- $('view').innerHTML=`<div class="bar">${companies.map(x=>`<span class="chip co" aria-pressed="${x.alias===coSel}"><button data-co="${esc(x.alias)}">${esc(x.alias)}</button>${x.file?`<a class="x" href="https://github.com/${REPO}/delete/main/data/companies/${encodeURIComponent(x.file)}" target="_blank" rel="noopener" aria-label="${esc(x.alias)} 삭제" title="GitHub에서 삭제">×</a>`:''}</span>`).join('')}
+ $('view').innerHTML=`<div class="bar">${companies.map(x=>`<span class="chip co" aria-pressed="${x.alias===coSel}"><button data-co="${esc(x.alias)}">${esc(x.alias)}${x.pending?' <span class="note">(반영 중)</span>':''}</button>${x.file?`<a class="x" href="https://github.com/${REPO}/delete/main/data/companies/${encodeURIComponent(x.file)}" target="_blank" rel="noopener" aria-label="${esc(x.alias)} 삭제" title="GitHub에서 삭제">×</a>`:''}</span>`).join('')}
  <button class="chip" id="addOpen" aria-expanded="false">+ 진행 기업 추가</button></div>
  <form class="list" id="addco" hidden><section class="box"><h3>진행 기업 추가</h3>
  <p class="note">공개 사이트에는 별칭과 산업만 표시됩니다. 실제 기업명은 이 브라우저에서 암호화한 뒤 저장되며, 자동 수집만 해독해 검색에 사용합니다.</p>
@@ -242,13 +242,17 @@ function companiesView(){if(!companies.some(c=>c.alias===coSel))coSel=companies[
  $('addco').onsubmit=async e=>{e.preventDefault();const alias=$('coAlias').value.trim(),industry=$('coInd').value.trim(),name=$('coName').value.trim();if(!alias||!industry||!name)return;
   if(companies.some(x=>x.alias===alias)){$('coNote').textContent='같은 별칭이 이미 있습니다. 다른 별칭을 입력해 주십시오.';return}
   try{const enc=await encName(name);const file='c-'+Date.now()+'.json';const body=JSON.stringify({alias,industry,enc,addedAt:new Date().toISOString()},null,1);
+   const pend=store('dm-pending')||[];pend.push({alias,industry,file,ts:Date.now()});store('dm-pending',pend);
    window.open(`https://github.com/${REPO}/new/main?filename=${encodeURIComponent('data/companies/'+file)}&value=${encodeURIComponent(body)}`,'_blank','noopener');
-   $('coName').value='';$('coNote').textContent='GitHub 화면에서 "Commit changes"를 누르면 저장이 끝납니다. 새 창이 열리지 않았다면 팝업 차단을 해제해 주십시오.';}
+   $('coName').value='';$('coAlias').value='';$('coInd').value='';loadCompanies();$('coNote').textContent='GitHub 화면에서 "Commit changes"를 누르면 저장이 끝납니다. 새 창이 열리지 않았다면 팝업 차단을 해제해 주십시오.';}
   catch(err){$('coNote').textContent='암호화에 실패했습니다. 최신 브라우저에서 다시 시도해 주십시오.'}};}
+addEventListener('focus',()=>{if(view==='companies')loadCompanies()});
 async function loadCompanies(){try{const r=await fetch(`https://api.github.com/repos/${REPO}/contents/data/companies?ref=main`,{cache:'no-store'});if(!r.ok)throw 0;
   const files=(await r.json()).filter(f=>/\.json$/.test(f.name));
   const list=await Promise.all(files.map(f=>fetch(f.download_url,{cache:'no-store'}).then(x=>x.json()).then(d=>({alias:d.alias,industry:d.industry,file:f.name})).catch(()=>null)));
-  companies=list.filter(x=>x&&x.alias)}
+  companies=list.filter(x=>x&&x.alias);
+  const have=new Set(companies.map(c=>c.file)),pend=(store('dm-pending')||[]).filter(p=>!have.has(p.file)&&Date.now()-p.ts<15*60e3);store('dm-pending',pend);
+  companies=companies.concat(pend.map(p=>({alias:p.alias,industry:p.industry,pending:true})))}
  catch(e){try{const d=await fetch('data/companies.json',{cache:'no-store'}).then(r=>r.json());companies=d.list||[]}catch(_){companies=[]}}
  if(view==='companies')render();else status()}
 
