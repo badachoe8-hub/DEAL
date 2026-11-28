@@ -18,7 +18,12 @@
      "url": "https://www.fnnews.com/news/202611251648002248"
     }
    ],
-   "industry": "에너지, 환경, 인프라"
+   "industry": "에너지, 환경, 인프라",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-12",
@@ -41,7 +46,12 @@
      "url": "https://www.edaily.co.kr/News/Read?newsId=02774886645645392"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-10-30",
@@ -64,7 +74,12 @@
      "url": "https://biz.heraldcorp.com/article/10923099"
     }
    ],
-   "industry": "모빌리티, 운송"
+   "industry": "모빌리티, 운송",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-28",
@@ -87,7 +102,12 @@
      "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=200621"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-27",
@@ -110,7 +130,12 @@
      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644138"
     }
    ],
-   "industry": "모빌리티, 운송"
+   "industry": "모빌리티, 운송",
+   "advisor": {
+    "name": "씨티",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-27",
@@ -129,7 +154,12 @@
      "url": "https://www.sedaily.com/article/20119901"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-28",
@@ -152,7 +182,12 @@
      "url": "https://news.tf.co.kr/read/economy/2394453.htm"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-27",
@@ -175,7 +210,12 @@
      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001869"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-27",
@@ -194,7 +234,12 @@
      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901075"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-26",
@@ -213,7 +258,12 @@
      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000734"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-26",
@@ -232,7 +282,12 @@
      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000961"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-27",
@@ -255,7 +310,12 @@
      "url": "https://www.g-enews.com/article/Industry/2026/11/202611271527504145112616b072_1"
     }
    ],
-   "industry": "방산, 조선, 기계"
+   "industry": "방산, 조선, 기계",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-26",
@@ -278,7 +338,12 @@
      "url": "https://www.sedaily.com/article/20119337"
     }
    ],
-   "industry": "에너지, 환경, 인프라"
+   "industry": "에너지, 환경, 인프라",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-27",
@@ -297,7 +362,12 @@
      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491134"
     }
    ],
-   "industry": "헬스케어, 바이오"
+   "industry": "헬스케어, 바이오",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-20",
@@ -316,7 +386,12 @@
      "url": "https://www.chickstockfi.com/disclosures/20261126900725"
     }
    ],
-   "industry": "기타"
+   "industry": "기타",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-27",
@@ -339,7 +414,12 @@
      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491096"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-11-02",
@@ -358,7 +438,12 @@
      "url": "https://thetracker.co.kr/View.aspx?No=4292666"
     }
    ],
-   "industry": "방산, 조선, 기계"
+   "industry": "방산, 조선, 기계",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2021-06",
@@ -377,7 +462,12 @@
      "url": "https://ibtomato.com/mobile/mExternalView.aspx?no=6116&type=1"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2021-08",
@@ -396,7 +486,12 @@
      "url": "https://ibtomato.com/mobile/mExternalView.aspx?no=6116&type=1"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2021-09",
@@ -415,7 +510,12 @@
      "url": "https://ibtomato.com/mobile/mExternalView.aspx?no=6116&type=1"
     }
    ],
-   "industry": "화학, 소재"
+   "industry": "화학, 소재",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2021-10",
@@ -434,7 +534,12 @@
      "url": "https://www.ceoscoredaily.com/page/view/2021120616393691381"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2021-11",
@@ -453,7 +558,12 @@
      "url": "https://www.ceoscoredaily.com/page/view/2021120616393691381"
     }
    ],
-   "industry": "모빌리티, 운송"
+   "industry": "모빌리티, 운송",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2021-06",
@@ -472,7 +582,12 @@
      "url": "https://www.ceoscoredaily.com/page/view/2021120616393691381"
     }
    ],
-   "industry": "방산, 조선, 기계"
+   "industry": "방산, 조선, 기계",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2021-07",
@@ -491,7 +606,12 @@
      "url": "https://www.sidae.com/article/2021082122088045783"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2021-08",
@@ -514,7 +634,12 @@
      "url": "https://dealsite.co.kr/articles/92804"
     }
    ],
-   "industry": "헬스케어, 바이오"
+   "industry": "헬스케어, 바이오",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2022-06",
@@ -533,7 +658,12 @@
      "url": "https://dealsite.co.kr/articles/96310"
     }
    ],
-   "industry": "방산, 조선, 기계"
+   "industry": "방산, 조선, 기계",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "삼정KPMG는 인수 측 자문사로 보도됐습니다.",
+    "src": []
+   }
   },
   {
    "date": "2022-09",
@@ -552,7 +682,12 @@
      "url": "https://dealsite.co.kr/articles/96310"
     }
    ],
-   "industry": "화학, 소재"
+   "industry": "화학, 소재",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2022-12",
@@ -571,7 +706,12 @@
      "url": "https://dealsite.co.kr/articles/96310"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2022-12",
@@ -594,7 +734,12 @@
      "url": "https://dealsite.co.kr/articles/96851"
     }
    ],
-   "industry": "화학, 소재"
+   "industry": "화학, 소재",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2023-03",
@@ -613,7 +758,12 @@
      "url": "https://dealsite.co.kr/articles/115353"
     }
    ],
-   "industry": "방산, 조선, 기계"
+   "industry": "방산, 조선, 기계",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2023-07",
@@ -644,7 +794,12 @@
      "url": "https://dealsite.co.kr/articles/106319"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2023-04",
@@ -663,7 +818,12 @@
      "url": "https://www.bain.com/ko/about-bain/media-center/bain-in-the-news/korea/2024/24.0122.24-mbn-bain-pef-1"
     }
    ],
-   "industry": "헬스케어, 바이오"
+   "industry": "헬스케어, 바이오",
+   "advisor": {
+    "name": "해당 없음",
+    "note": "공개매수로 지분을 취득한 거래입니다.",
+    "src": []
+   }
   },
   {
    "date": "2023-12",
@@ -682,7 +842,17 @@
      "url": "https://dealsite.co.kr/articles/115608"
     }
    ],
-   "industry": "화학, 소재"
+   "industry": "화학, 소재",
+   "advisor": {
+    "name": "씨티",
+    "note": "",
+    "src": [
+     {
+      "label": "IB토마토 2022.6",
+      "url": "https://ibtomato.com/Mobile/mView.aspx?no=7270&type=1"
+     }
+    ]
+   }
   },
   {
    "date": "2023-01",
@@ -705,7 +875,17 @@
      "url": "https://dealsite.co.kr/articles/101802"
     }
    ],
-   "industry": "헬스케어, 바이오"
+   "industry": "헬스케어, 바이오",
+   "advisor": {
+    "name": "씨티",
+    "note": "",
+    "src": [
+     {
+      "label": "코리아타임스 2022.11",
+      "url": "https://www.koreatimes.co.kr/amp/business/banking-finance/20221130/mbk-partners-tapped-as-preferred-bidder-to-acquire-medit"
+     }
+    ]
+   }
   },
   {
    "date": "2023-09",
@@ -728,7 +908,12 @@
      "url": "https://newstomato.com/ReadNews.aspx?no=1291376"
     }
    ],
-   "industry": "화학, 소재"
+   "industry": "화학, 소재",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2023-08",
@@ -747,7 +932,12 @@
      "url": "https://www.bain.com/ko/about-bain/media-center/bain-in-the-news/korea/2024/24.0122.24-mbn-bain-pef-1"
     }
    ],
-   "industry": "헬스케어, 바이오"
+   "industry": "헬스케어, 바이오",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2023-01",
@@ -766,7 +956,12 @@
      "url": "https://dealsite.co.kr/articles/115353"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2023-06",
@@ -789,7 +984,12 @@
      "url": "https://dealsite.co.kr/articles/138651"
     }
    ],
-   "industry": "에너지, 환경, 인프라"
+   "industry": "에너지, 환경, 인프라",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2024-12",
@@ -812,7 +1012,12 @@
      "url": "https://newstomato.com/ReadNews.aspx?no=1248789"
     }
    ],
-   "industry": "에너지, 환경, 인프라"
+   "industry": "에너지, 환경, 인프라",
+   "advisor": {
+    "name": "UBS",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2024-12",
@@ -831,7 +1036,12 @@
      "url": "https://dealsite.co.kr/articles/134242"
     }
    ],
-   "industry": "모빌리티, 운송"
+   "industry": "모빌리티, 운송",
+   "advisor": {
+    "name": "JP모건",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2024-08",
@@ -854,7 +1064,12 @@
      "url": "https://newstomato.com/ReadNews.aspx?no=1248789"
     }
    ],
-   "industry": "모빌리티, 운송"
+   "industry": "모빌리티, 운송",
+   "advisor": {
+    "name": "UBS",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2024-12",
@@ -873,7 +1088,12 @@
      "url": "https://dealsite.co.kr/articles/134242"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2024-02",
@@ -896,7 +1116,12 @@
      "url": "https://news.tf.co.kr/read/ogmeta/2262467.htm"
     }
    ],
-   "industry": "화학, 소재"
+   "industry": "화학, 소재",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2024-06",
@@ -915,7 +1140,12 @@
      "url": "https://dealsite.co.kr/articles/134129"
     }
    ],
-   "industry": "헬스케어, 바이오"
+   "industry": "헬스케어, 바이오",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2024-02",
@@ -934,7 +1164,12 @@
      "url": "https://dealsite.co.kr/articles/134129"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2024-12",
@@ -953,7 +1188,12 @@
      "url": "https://dealsite.co.kr/articles/134254"
     }
    ],
-   "industry": "에너지, 환경, 인프라"
+   "industry": "에너지, 환경, 인프라",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2024-10",
@@ -972,7 +1212,12 @@
      "url": "https://dealsite.co.kr/articles/134133"
     }
    ],
-   "industry": "에너지, 환경, 인프라"
+   "industry": "에너지, 환경, 인프라",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2025-03",
@@ -995,7 +1240,12 @@
      "url": "https://dealsite.co.kr/articles/134499"
     }
    ],
-   "industry": "화학, 소재"
+   "industry": "화학, 소재",
+   "advisor": {
+    "name": "삼일PwC",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2025-06",
@@ -1014,7 +1264,12 @@
      "url": "https://dealsite.co.kr/articles/154256"
     }
    ],
-   "industry": "화학, 소재"
+   "industry": "화학, 소재",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2025-11",
@@ -1033,7 +1288,12 @@
      "url": "https://dealsite.co.kr/articles/154256"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2025-10",
@@ -1052,7 +1312,12 @@
      "url": "https://dealsite.co.kr/articles/154256"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2025-06",
@@ -1075,7 +1340,12 @@
      "url": "https://dealsite.co.kr/articles/134499"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2025-11",
@@ -1098,7 +1368,12 @@
      "url": "https://dealsite.co.kr/articles/151187"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2025-02",
@@ -1121,7 +1396,12 @@
      "url": "https://dealsite.co.kr/articles/140756/075023"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2025-12",
@@ -1140,7 +1420,12 @@
      "url": "https://v.daum.net/v/uZYIsDnQS7"
     }
    ],
-   "industry": "반도체, IT"
+   "industry": "반도체, IT",
+   "advisor": {
+    "name": "씨티, 모건스탠리",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2025-09",
@@ -1159,7 +1444,12 @@
      "url": "https://v.daum.net/v/uZYIsDnQS7"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2025-12",
@@ -1182,7 +1472,12 @@
      "url": "https://www.heraldk.com/article/2025120515000051772"
     }
    ],
-   "industry": "화학, 소재"
+   "industry": "화학, 소재",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-02",
@@ -1209,7 +1504,12 @@
      "url": "https://dealsite.co.kr/articles/153192"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "UBS, 삼일PwC",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-06",
@@ -1228,7 +1528,12 @@
      "url": "https://v.daum.net/v/20260703053219409"
     }
    ],
-   "industry": "에너지, 환경, 인프라"
+   "industry": "에너지, 환경, 인프라",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-06",
@@ -1247,7 +1552,12 @@
      "url": "https://www.hankyung.com/article/2026080570921"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "모건스탠리",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-03",
@@ -1266,7 +1576,12 @@
      "url": "https://dealsite.co.kr/articles/159451"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-07",
@@ -1289,7 +1604,12 @@
      "url": "https://www.heraldk.com/article/2026100400402476143"
     }
    ],
-   "industry": "방산, 조선, 기계"
+   "industry": "방산, 조선, 기계",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   },
   {
    "date": "2026-06",
@@ -1316,7 +1636,12 @@
      "url": "https://thevc.kr/pnclabs"
     }
    ],
-   "industry": "소비재, 유통"
+   "industry": "소비재, 유통",
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
+   }
   }
  ]
 }

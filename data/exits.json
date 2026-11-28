@@ -52,6 +52,16 @@
       "url": "https://www.heraldk.com/article/2026031517193833407"
      }
     ]
+   },
+   "advisor": {
+    "name": "UBS",
+    "note": "",
+    "src": [
+     {
+      "label": "헤럴드경제 3/15",
+      "url": "https://www.heraldk.com/article/2026031517193833407"
+     }
+    ]
    }
   },
   {
@@ -82,6 +92,16 @@
     "src": [
      {
       "label": "딜사이트 11/27",
+      "url": "https://dealsite.co.kr/articles/173521"
+     }
+    ]
+   },
+   "advisor": {
+    "name": "삼일PwC",
+    "note": "",
+    "src": [
+     {
+      "label": "딜사이트",
       "url": "https://dealsite.co.kr/articles/173521"
      }
     ]
@@ -120,6 +140,16 @@
       "url": "https://www.etoday.co.kr/news/view/2653997"
      }
     ]
+   },
+   "advisor": {
+    "name": "삼일PwC",
+    "note": "삼일회계법인이 인가 전 M&A 신청서를 작성했습니다.",
+    "src": [
+     {
+      "label": "국민일보 2025.6.16",
+      "url": "https://www.kukinews.com/article/view/kuk202506160171"
+     }
+    ]
    }
   },
   {
@@ -147,6 +177,16 @@
     "names": [],
     "note": "매각 절차가 시작되지 않아 거론되는 인수 후보가 없습니다.",
     "src": []
+   },
+   "advisor": {
+    "name": "UBS",
+    "note": "2025년 경영권 매각 추진 당시 주관사입니다.",
+    "src": [
+     {
+      "label": "더팩트 2024",
+      "url": "https://news.tf.co.kr/read/ogmeta/2149683.htm"
+     }
+    ]
    }
   },
   {
@@ -182,6 +222,11 @@
       "url": "https://www.thelec.kr/news/articleView.html?idxno=66015"
      }
     ]
+   },
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
    }
   },
   {
@@ -216,6 +261,11 @@
       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491096"
      }
     ]
+   },
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
    }
   },
   {
@@ -252,6 +302,11 @@
       "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=200494"
      }
     ]
+   },
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
    }
   },
   {
@@ -288,6 +343,11 @@
       "url": "https://www.hankyung.com/article/2026112585416"
      }
     ]
+   },
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
    }
   },
   {
@@ -314,6 +374,16 @@
     "status": "미공개",
     "names": [],
     "note": "매각 주관사 삼정KPMG가 원매자를 찾고 있으며 후보 이름은 공개되지 않았습니다.",
+    "src": [
+     {
+      "label": "딜사이트",
+      "url": "https://dealsite.co.kr/articles/173622"
+     }
+    ]
+   },
+   "advisor": {
+    "name": "삼정KPMG",
+    "note": "",
     "src": [
      {
       "label": "딜사이트",
@@ -356,6 +426,11 @@
       "url": "https://www.bloter.net/news/articleView.html?idxno=679857"
      }
     ]
+   },
+   "advisor": {
+    "name": "보도 미확인",
+    "note": "",
+    "src": []
    }
   }
  ]
