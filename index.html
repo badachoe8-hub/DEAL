@@ -110,6 +110,8 @@ th{white-space:nowrap}
 .firm{background:var(--panel);border:1px solid var(--line);border-radius:14px}
 .firm>summary{list-style:none;display:grid;grid-template-columns:36px minmax(0,1fr) auto 72px;gap:12px;align-items:center;padding:14px 16px;cursor:pointer}
 .firm>summary::-webkit-details-marker{display:none}
+.tog{display:inline-block;font-size:12px;font-weight:700;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:3px 10px}.tog::after{content:' ▾'}.firm[open] .tog::after{content:' ▴'}.firm[open] .tog{background:var(--accbg)}
+.firm>summary:hover{background:var(--accbg)}
 .rk{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accbg);color:var(--acc);font-weight:800}
 .fn{display:flex;flex-direction:column}.fv{font-weight:800;color:var(--acc);white-space:nowrap}.ft{text-align:center;font-size:12px;font-weight:700}
 .up{color:#1f9d55}.down{color:var(--warn)}
@@ -313,6 +315,7 @@ function openDeal(target){const arts=items.filter(i=>i.deal?.target===target).so
 function closeDetail(){document.querySelector('.app').classList.remove('has-detail');$('dBody').innerHTML='';sel=null;document.querySelectorAll('.card[aria-current=true]').forEach(c=>c.setAttribute('aria-current','false'));document.querySelectorAll('tr.on').forEach(t=>t.classList.remove('on'));selDeal=null}
 
 /* 분석: 회수 매물, 선례 거래, 기관 포트폴리오, 기업 재무 해석 */
+let firmOpen=false;
 let AN={exits:[],prec:[],pf:{firms:[]},fin:{companies:{}}},anF='all',anQ='',firmType='전체';
 const ANTABS=[['exits','회수 매물'],['precedents','선례 거래'],['firms','기관 포트폴리오']],ANV=['exits','precedents','firms'];
 const srcLinks=s=>(s||[]).filter(x=>okUrl(x.url)).map(x=>`<a class="lnk" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>`).join(' ');
@@ -342,12 +345,12 @@ function firmsView(){const fs=AN.pf.firms||[],lg=AN.pf.league;
  const list=fs.filter(f=>(firmType==='전체'||f.type===firmType)&&anMatch(f)).sort((a,b)=>best(b)-best(a));
  const lgBox=g=>`<details class="box lg"${firmType!=='전체'?' open':''}><summary><b>${esc(g.title)}</b> <span class="note">항목 ${g.rows.length}개</span></summary><dl class="deal">${g.rows.map(r=>`<div><dt>${esc(r.k)}</dt><dd>${esc(r.v)} <a class="lnk" href="${esc(r.src.url)}" target="_blank" rel="noopener">${esc(r.src.label)} ↗</a></dd></div>`).join('')}</dl>${g.type==='VC'?'<p class="note">벤처투자종합포털은 운용 규모 구간 검색만 제공하고 순위는 제공하지 않습니다. <a class="lnk" href="https://www.vcs.go.kr/web/portal/investor/list" target="_blank" rel="noopener">투자자 검색 ↗</a> <a class="lnk" href="https://thevc.kr/investor-leaderboard" target="_blank" rel="noopener">THE VC 리더보드 ↗</a></p>':''}</details>`;
  const leagues=(AN.pf.leagues||[]).filter(g=>firmType==='전체'||firmType.startsWith(g.type)).map(lgBox).join('');
- $('view').innerHTML=anBar('기관명, 자산명',chips)+`<div class="scope">기관 ${list.length}곳을 최고 배수 순으로 보여줍니다. 기관을 누르면 투자 자산이 펼쳐지고, 자산 행을 누르면 소싱 배경과 관련 기사가 열립니다. ${esc(AN.pf.basis||'')}</div>
+ $('view').innerHTML=anBar('기관명, 자산명',chips+`<button class="chip" id="togAll" aria-pressed="${firmOpen}">${firmOpen?'모두 접기':'모두 펼치기'}</button>`)+`<div class="scope">기관 ${list.length}곳을 최고 배수 순으로 보여줍니다. 기관을 누르면 투자 자산이 펼쳐지고, 자산 행을 누르면 소싱 배경과 관련 기사가 열립니다. ${esc(AN.pf.basis||'')}</div>
  <div class="list">${leagues}${list.map((f,fx)=>{const fi=fs.indexOf(f),as=[...f.assets].sort((a,b)=>mx(b)-mx(a));
- return `<details class="firm"${fx<3||anQ?' open':''}><summary><span class="rk">${esc(f.type)}</span><span class="fn"><b>${esc(f.name)}</b><span class="note">${esc(f.memo||'')}</span></span><span class="fv">자산 ${f.assets.length}건${best(f)>0?`<br><span class="note">최고 ${best(f).toFixed(1)}배</span>`:''}</span></summary>
+ return `<details class="firm"${anQ||firmOpen?' open':''}><summary><span class="rk">${esc(f.type)}</span><span class="fn"><b>${esc(f.name)}</b><span class="note">${esc(f.memo||'')}</span></span><span class="fv"><span class="tog">자산 ${f.assets.length}건 보기</span>${best(f)>0?`<br><span class="note">최고 ${best(f).toFixed(1)}배</span>`:''}</span></summary>
  <div class="fb"><div class="tscroll"><table class="stack"><thead><tr><th class="c">순위</th><th>투자 자산</th><th class="c">투자 연도</th><th>투자 부서/펀드</th><th class="c">회수 여부</th><th>배수</th><th>가장 긍정적 실적</th><th>미팅 질문</th></tr></thead><tbody>
  ${as.map((a,n)=>`<tr data-pfa="${fi}:${f.assets.indexOf(a)}" tabindex="0"><td data-l="순위" class="c"><b>${n+1}</b></td><td data-l="자산" class="w"><b>${coLink(a.name)}</b><br><span class="note">${esc(a.sector)}</span></td><td data-l="투자 연도" class="c">${esc(a.year||'미확인')}</td><td data-l="부서/펀드" class="w">${esc(a.unit)}${a.unitBasis==='추정'?' <span class="tg">추정</span>':''}</td><td data-l="회수 여부" class="c"><span class="tg st">${esc(a.status)}</span></td><td data-l="배수" class="n">${a.multiple==null?'<span class="note">미공개</span>':`<b class="amt">${a.multiple.toFixed(1)}배</b><br><span class="note">${esc(a.multBasis)}</span>`}</td><td data-l="긍정적 실적" class="w">${esc(a.best)}</td><td data-l="미팅 질문" class="w q">${esc(a.question)}</td></tr>`).join('')}</tbody></table></div></div></details>`}).join('')||'<div class="empty">조건에 맞는 기관이 없습니다.</div>'}</div>`;
- anBind(firmsView);$('view').querySelectorAll('[data-ft]').forEach(b=>b.onclick=()=>{firmType=b.dataset.ft;firmsView()});}
+ anBind(firmsView);$('view').querySelectorAll('[data-ft]').forEach(b=>b.onclick=()=>{firmType=b.dataset.ft;firmsView()});const t=$('togAll');if(t)t.onclick=()=>{firmOpen=!firmOpen;firmsView()};}
 function openPfa(k){const [i,j]=k.split(':').map(Number),f=AN.pf.firms[i],a=f.assets[j];
  anPanel(a.name,`<span class="tg">기관 포트폴리오</span><span class="tg st">${esc(a.status)}</span>`,dr('기관',f.name)+dr('투자 연도',a.year)+dr('투자 부서/펀드',a.unit+(a.unitBasis==='추정'?' (추정)':''))+dr('투자 금액',a.invest)+dr('배수',a.multiple==null?'':a.multiple.toFixed(1)+'배 ('+a.multBasis+')')+dr('업종',a.sector),
  `<dl class="qa"><dt>최근 실적</dt><dd>${esc(a.perf)}</dd><dt>가장 긍정적 실적</dt><dd>${esc(a.best)}</dd><dt>소싱 배경</dt><dd>${esc(a.sourcing)}</dd></dl><p class="pt"><b>미팅 질문</b>${esc(a.question)}</p>`,a.src,a.name)}
