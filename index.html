@@ -93,7 +93,25 @@ tbody tr.on{background:var(--accbg)}tbody tr.on td:first-child{box-shadow:inset 
 .tl li{position:relative;padding:0 0 14px 4px;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
 .tl li::before{content:"";position:absolute;left:-21px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--panel);border:2px solid var(--acc)}
 .tlb{flex-basis:100%;border:0;background:none;padding:0;text-align:left;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}.tlb:hover{color:var(--acc);text-decoration:underline}
-td.num{text-align:right;white-space:nowrap;font-weight:700;color:var(--acc)}
+td.num{text-align:left;white-space:nowrap;font-weight:700;color:var(--acc)}
+.tscroll{overflow-x:auto;border-radius:14px}
+table{table-layout:auto}
+th.c,td.c{text-align:center;white-space:nowrap}
+td.n{text-align:left;white-space:nowrap}
+td.w{min-width:150px;max-width:320px;word-break:keep-all;line-height:1.45}
+th{white-space:nowrap}
+.grp{font-size:11px;font-weight:700;color:var(--sub);padding:14px 12px 4px;letter-spacing:.02em}
+.colink{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:3px;text-align:left}
+.colink:hover{color:var(--acc)}
+.firm{background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.firm>summary{list-style:none;display:grid;grid-template-columns:36px minmax(0,1fr) auto 72px;gap:12px;align-items:center;padding:14px 16px;cursor:pointer}
+.firm>summary::-webkit-details-marker{display:none}
+.rk{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accbg);color:var(--acc);font-weight:800}
+.fn{display:flex;flex-direction:column}.fv{font-weight:800;color:var(--acc);white-space:nowrap}.ft{text-align:center;font-size:12px;font-weight:700}
+.up{color:#1f9d55}.down{color:var(--warn)}
+.fb{padding:0 16px 16px;border-top:1px solid var(--line)}.why{margin:12px 0}.why b{display:block;font-size:12px;color:var(--acc)}
+table.fin th{text-align:left;font-size:13px}table.fin td{font-size:13px}
+.h3{font-size:14px;margin:16px 0 6px}.ai{margin:0;padding-left:18px;font-size:14px}.ai li{margin:4px 0}
 .box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
 .box h3{margin:0 0 8px;font-size:15px}.box ol{margin:0;padding-left:20px}.box li{margin:6px 0;font-size:14px}
 .src{list-style:none;margin:0;padding:0}.src li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
@@ -112,9 +130,9 @@ label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{
 @media(max-width:1100px){.app,.app.has-detail{grid-template-columns:200px minmax(0,1fr)}.detail{position:fixed;inset:0 0 0 auto;width:min(460px,100%);z-index:5;box-shadow:-12px 0 32px rgba(0,0,0,.18)}}
 @media(max-width:760px){.app,.app.has-detail{grid-template-columns:minmax(0,1fr);height:auto;min-height:100vh}.rail{display:none}.main{overflow:visible;padding-bottom:72px}
 .head,.bar,.scope,.list{padding-left:16px;padding-right:16px}.detail{width:100%}
-.mob{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;left:0;right:0;z-index:4;background:var(--panel);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.mob{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;bottom:0;left:0;right:0;z-index:4;background:var(--panel);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
 .mob button{border:0;background:none;min-height:56px;font-size:12px;font-weight:700;color:var(--sub);cursor:pointer}.mob button[aria-current=page]{color:var(--acc)}
-.stack thead{display:none}.stack tr{display:grid;padding:8px 0}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-6.5em;color:var(--sub);font-size:12px}.stack td:empty{display:none}}
+.stack thead{display:none}.stack tr{display:grid;padding:8px 0}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-6.5em;color:var(--sub);font-size:12px}.stack td:empty{display:none}.stack td.w,.stack td.c,.stack td.n{min-width:0;max-width:none;white-space:normal;text-align:start}.firm>summary{grid-template-columns:32px minmax(0,1fr) auto}.ft{display:none}}
 </style>
 </head>
 <body>
@@ -125,6 +143,11 @@ label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{
     <button class="nav" data-v="companies">진행 기업 <b id="nCo"></b></button>
     <button class="nav" data-v="tracker">트래커 <b id="nTrack"></b></button>
     <button class="nav" data-v="brief">브리핑 <b id="nBrief"></b></button>
+    <div class="grp">분석</div>
+    <button class="nav" data-v="exits">회수 매물</button>
+    <button class="nav" data-v="precedents">선례 거래</button>
+    <button class="nav" data-v="firms">기관 순위</button>
+    <button class="nav" data-v="returns">회수 수익률</button>
     <div class="status"><span class="live">자동 수집 중</span><span id="stLast">마지막 업데이트 --:--</span><span id="stNext">다음 스캔 --</span><span id="stCnt">0건 추적 중</span></div>
   </nav>
 
@@ -142,7 +165,7 @@ label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{
   </aside>
 </div>
 <nav class="mob" aria-label="하단 메뉴">
-  <button data-v="feed">뉴스룸</button><button data-v="companies">진행 기업</button><button data-v="tracker">트래커</button><button data-v="brief">브리핑</button>
+  <button data-v="feed">뉴스룸</button><button data-v="companies">진행 기업</button><button data-v="tracker">트래커</button><button data-v="exits">분석</button><button data-v="brief">브리핑</button>
 </nav>
 
 <script>
@@ -210,8 +233,8 @@ function trackerRows(){const m=new Map();for(const i of items){const d=i.deal;if
 function trackerView(){const rows=trackerRows().filter(r=>!q||Object.values(r).join(' ').toLowerCase().includes(q));
  $('view').innerHTML=`<div class="bar"><input type="search" id="qq" placeholder="대상 회사, 인수자 검색" value="${esc(q)}" aria-label="검색"></div>
  <div class="scope">대상 회사 기준으로 묶은 거래 ${rows.length}건입니다. 행을 누르면 해당 거래의 진행 이력이 열립니다.</div>
- <div class="list">${rows.length?`<table class="stack"><thead><tr><th>대상</th><th>단계</th><th>인수자</th><th>매도자</th><th>금액</th><th>최근 보도</th></tr></thead><tbody>
- ${rows.map(r=>`<tr data-deal="${esc(r.target)}" tabindex="0" class="${r.target===selDeal?'on':''}"><td data-l="대상"><b>${esc(r.target)}</b>${r.sector?`<br><span class="note">${esc(r.sector)}</span>`:''}</td><td data-l="단계"><span class="tg st">${esc(r.stage||'')}</span></td><td data-l="인수자">${esc(r.buyer||'')}</td><td data-l="매도자">${esc(r.seller||'')}</td><td data-l="금액" class="num">${esc(r.amount||'')}</td><td data-l="최근 보도">${esc(String(r.last).slice(5).replace('-','/'))}${r.n>1?` <span class="note">기사 ${r.n}건</span>`:''}</td></tr>`).join('')}</tbody></table>`:'<div class="empty">추적 중인 거래가 없습니다.</div>'}</div>`;
+ <div class="list">${rows.length?`<div class="tscroll"><table class="stack"><thead><tr><th>대상</th><th class="c">단계</th><th>인수자</th><th>매도자</th><th>금액</th><th class="c">최근 보도</th></tr></thead><tbody>
+ ${rows.map(r=>`<tr data-deal="${esc(r.target)}" tabindex="0" class="${r.target===selDeal?'on':''}"><td data-l="대상" class="w"><b>${coLink(r.target)}</b>${r.sector?`<br><span class="note">${esc(r.sector)}</span>`:''}</td><td data-l="단계" class="c"><span class="tg st">${esc(r.stage||'')}</span></td><td data-l="인수자" class="w">${coLink(r.buyer||'')}</td><td data-l="매도자" class="w">${coLink(r.seller||'')}</td><td data-l="금액" class="num">${esc(r.amount||'')}</td><td data-l="최근 보도" class="c">${esc(String(r.last).slice(5).replace('-','/'))}${r.n>1?` <span class="note">기사 ${r.n}건</span>`:''}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">추적 중인 거래가 없습니다.</div>'}</div>`;
  $('qq').oninput=e=>{q=e.target.value.trim().toLowerCase();trackerView();$('qq').focus();$('qq').setSelectionRange(99,99)};
  const on=$('view').querySelector('tr.on');if(on)on.scrollIntoView({block:'center'});}
 
@@ -259,7 +282,7 @@ async function loadCompanies(){try{const r=await fetch(`https://api.github.com/r
 
 /* 상세 패널 */
 function openDetail(id){const i=items.find(x=>x._id===id);if(!i)return;sel=id;read.add(id);store('dm-read',[...read].slice(-2000));
- const d=i.deal||{},row=(k,v)=>v?`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`:'';
+ const d=i.deal||{},row=(k,v)=>v?`<div><dt>${k}</dt><dd>${['대상','인수자','매도자'].includes(k)?coLink(v):esc(v)}</dd></div>`:'';
  const links=[{label:`원문 보기 (${i.outlet})`,url:i.url},...(i.links||[])].filter(l=>okUrl(l.url));
  $('dBody').hidden=false;
  $('dBody').innerHTML=`<div class="dtop"><button class="back" id="back" aria-label="거래 정보 닫기">닫기 ✕</button></div>
@@ -286,15 +309,81 @@ function openDeal(target){const arts=items.filter(i=>i.deal?.target===target).so
  document.querySelectorAll('tr[data-deal]').forEach(t=>t.classList.toggle('on',t.dataset.deal===target));}
 function closeDetail(){document.querySelector('.app').classList.remove('has-detail');$('dBody').innerHTML='';sel=null;document.querySelectorAll('.card[aria-current=true]').forEach(c=>c.setAttribute('aria-current','false'));document.querySelectorAll('tr.on').forEach(t=>t.classList.remove('on'));selDeal=null}
 
+/* 분석: 회수 매물, 선례 거래, 기관 순위, 회수 수익률, 기업 재무 해석 */
+let AN={exits:[],prec:[],returns:[],firms:{groups:[]},fin:{companies:{}}},anF='all',anQ='',firmType='증권사';
+const ANTABS=[['exits','회수 매물'],['precedents','선례 거래'],['firms','기관 순위'],['returns','회수 수익률']];
+const srcLinks=s=>(s||[]).filter(x=>okUrl(x.url)).map(x=>`<a class="lnk" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>`).join(' ');
+const finKey=n=>{n=String(n||'');const c=AN.fin.companies||{};if(c[n])return n;return Object.keys(c).find(k=>n.includes(k))||''};
+const coLink=n=>{const k=finKey(n);return k?`<button class="colink" data-fin="${esc(k)}" title="재무 해석 보기">${esc(n)}</button>`:esc(n)};
+const anMatch=o=>!anQ||JSON.stringify(o).toLowerCase().includes(anQ);
+function anBar(ph,chips){return `<div class="bar">${chips||''}<input type="search" id="anq" placeholder="${ph}" value="${esc(anQ)}" aria-label="검색"></div>`}
+function anBind(fn){const x=$('anq');if(x)x.oninput=e=>{anQ=e.target.value.trim().toLowerCase();fn();const y=$('anq');y.focus();y.setSelectionRange(99,99)};
+ $('view').querySelectorAll('[data-anf]').forEach(b=>b.onclick=()=>{anF=b.dataset.anf;fn()});}
+function exitsView(){const base=AN.exits,cnt=t=>base.filter(x=>t==='all'||x.holderType===t).length;
+ const rows=base.filter(x=>(anF==='all'||x.holderType===anF)&&anMatch(x));
+ const chips=[['all','전체'],['PE/FI','PE/FI 보유'],['대기업/오너','대기업/오너']].map(([k,v])=>`<button class="chip" data-anf="${k}" aria-pressed="${anF===k}">${v} <b>${cnt(k)}</b></button>`).join('');
+ $('view').innerHTML=anBar('자산명, 보유자, 업종',chips)+`<div class="scope">DART 공시와 뉴스에서 매각 신호가 확인된 자산입니다. 행을 누르면 매각 배경이 열립니다.</div>
+ <div class="list"><div class="tscroll"><table class="stack"><thead><tr><th>자산</th><th class="c">업종</th><th>보유자(부서/펀드)</th><th class="c">단계</th><th class="c">매각 신호</th><th class="c">지분</th><th>인수 금액</th></tr></thead><tbody>
+ ${rows.map((x,n)=>`<tr data-exit="${base.indexOf(x)}" tabindex="0"><td data-l="자산" class="w"><b>${coLink(x.asset)}</b></td><td data-l="업종" class="c">${esc(x.sector||'')}</td><td data-l="보유자" class="w">${esc(x.holder)}${x.unit?`<br><span class="note">${esc(x.unit)}</span>`:''}</td><td data-l="단계" class="c"><span class="tg st">${esc(x.stage)}</span></td><td data-l="매각 신호" class="c">${(x.signals||[]).map(s=>`<span class="tg">${esc(s)}</span>`).join(' ')}</td><td data-l="지분" class="c">${esc(x.stake||'')}</td><td data-l="인수 금액" class="n">${esc(x.entry||'')}</td></tr>`).join('')||'<tr><td colspan="7" class="c">조건에 맞는 자산이 없습니다.</td></tr>'}</tbody></table></div></div>`;anBind(exitsView)}
+function precedentsView(){const base=AN.prec,secs=[...new Set(base.map(p=>p.sector).filter(Boolean))];
+ const rows=base.filter(p=>(anF==='all'||p.sector===anF)&&anMatch(p)).sort((a,b)=>b.date.localeCompare(a.date));
+ const chips=[['all','전체'],...secs.map(s=>[s,s])].map(([k,v])=>`<button class="chip" data-anf="${esc(k)}" aria-pressed="${anF===k}">${esc(v)}</button>`).join('');
+ $('view').innerHTML=anBar('대상, 인수자, 매도자',chips)+`<div class="scope">거래 금액과 기업가치 지표입니다. "계산"은 보도 수치로 단순 계산한 값이고, "보도"는 기사나 공시에 나온 값입니다.</div>
+ <div class="list"><div class="tscroll"><table class="stack"><thead><tr><th class="c">일자</th><th>대상</th><th class="c">업종</th><th>인수자</th><th>매도자</th><th class="c">유형</th><th class="c">지분</th><th>거래 금액</th><th>기업가치 지표</th><th class="c">근거</th></tr></thead><tbody>
+ ${rows.map(p=>`<tr data-prec="${base.indexOf(p)}" tabindex="0"><td data-l="일자" class="c">${esc(p.date.slice(5).replace('-','/'))}</td><td data-l="대상" class="w"><b>${coLink(p.target)}</b></td><td data-l="업종" class="c">${esc(p.sector||'')}</td><td data-l="인수자" class="w">${coLink(p.buyer)}</td><td data-l="매도자" class="w">${coLink(p.seller)}</td><td data-l="유형" class="c">${esc(p.type)}</td><td data-l="지분" class="c">${esc(p.stake||'')}</td><td data-l="거래 금액" class="n">${esc(p.value)}</td><td data-l="지표" class="n">${p.metric?`${esc(p.metric.label)} <b>${esc(p.metric.value)}</b>`:''}</td><td data-l="근거" class="c">${p.metric?`<span class="tg ${p.metric.basis.startsWith('계산')?'':'st'}">${esc(p.metric.basis)}</span>`:''}</td></tr>`).join('')||'<tr><td colspan="10" class="c">조건에 맞는 거래가 없습니다.</td></tr>'}</tbody></table></div></div>`;anBind(precedentsView)}
+function firmsView(){const gs=AN.firms.groups||[];const g=gs.find(x=>x.type===firmType)||gs[0];if(!g){$('view').innerHTML='<div class="list"><div class="empty">데이터를 불러오는 중입니다.</div></div>';return}
+ const chips=gs.map(x=>`<button class="chip" data-ft="${esc(x.type)}" aria-pressed="${x.type===g.type}">${esc(x.type)} <b>${x.firms.length}</b></button>`).join('');
+ const arrow=t=>t==='up'?'<span class="up">▲ 증가</span>':t==='down'?'<span class="down">▼ 감소</span>':'<span class="note">유지</span>';
+ $('view').innerHTML=`<div class="bar">${chips}</div><div class="scope">${esc(g.metric?g.metric+' 순위입니다. ':'')}${esc(AN.firms.basis&&g.type==='증권사'?AN.firms.basis+'.':'')} 기관을 누르면 투자 자산과 담당 부서가 열립니다.</div>
+ <div class="list">${g.note?`<p class="box note">${esc(g.note)} ${srcLinks(g.noteSrc)}</p>`:''}
+ ${g.firms.map((f,n)=>`<details class="firm"><summary><span class="rk">${n+1}</span><span class="fn"><b>${esc(f.name)}</b><span class="note">${esc(f.sub||'')}</span></span><span class="fv">${esc(f.value)}</span><span class="ft">${arrow(f.trend)}</span></summary>
+  <div class="fb"><p class="why"><b>실적 변동 이유</b>${esc(f.why)}</p>
+  ${f.assets&&f.assets.length?`<div class="tscroll"><table><thead><tr><th>투자 자산</th><th class="c">투자 부서/펀드</th><th>자산 설명</th><th>성과</th><th>성과 이유</th></tr></thead><tbody>${f.assets.map(a=>`<tr><td class="w"><b>${coLink(a.name)}</b></td><td class="c">${esc(a.unit)}</td><td class="w">${esc(a.desc)}</td><td class="n">${esc(a.perf)}</td><td class="w">${esc(a.why||'')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="note">보도와 공시에서 확인된 개별 투자 자산이 아직 없습니다.</p>'}
+  <p class="note" style="margin-top:8px">출처: ${srcLinks(f.src)}</p></div></details>`).join('')||'<div class="empty">아직 수집된 기관이 없습니다.</div>'}</div>`;
+ $('view').querySelectorAll('[data-ft]').forEach(b=>b.onclick=()=>{firmType=b.dataset.ft;firmsView()});}
+function returnsView(){const rows=[...AN.returns].sort((a,b)=>b.multiple-a.multiple);
+ $('view').innerHTML=`<div class="scope" style="padding-top:12px">보도와 공시 수치로 계산한 투자 배수(회수 금액÷투자 금액) 순위입니다. 미실현과 거론 가격이 포함된 값은 근거 칸에 표시합니다.</div>
+ <div class="list"><div class="tscroll"><table class="stack"><thead><tr><th class="c">순위</th><th>운용사</th><th>자산</th><th class="c">부서/펀드</th><th>배수</th><th class="c">근거</th><th class="c">상태</th></tr></thead><tbody>
+ ${rows.map((r,n)=>`<tr data-ret="${AN.returns.indexOf(r)}" tabindex="0"><td data-l="순위" class="c"><b>${n+1}</b></td><td data-l="운용사" class="w"><b>${esc(r.holder)}</b></td><td data-l="자산" class="w">${coLink(r.asset)}</td><td data-l="부서/펀드" class="c">${esc(r.unit||'')}</td><td data-l="배수" class="n"><b class="amt">${r.multiple.toFixed(2)}배</b></td><td data-l="근거" class="c"><span class="tg">${esc(r.basis)}</span></td><td data-l="상태" class="c"><span class="tg st">${esc(r.status)}</span></td></tr>`).join('')}</tbody></table></div></div>`}
+function anPanel(title,meta,rows,extra,src,fin){$('dBody').hidden=false;
+ $('dBody').innerHTML=`<div class="dtop"><button class="back" id="back" aria-label="닫기">닫기 ✕</button></div><div class="meta">${meta}</div><h2>${esc(title)}</h2>
+ ${rows?`<dl class="deal">${rows}</dl>`:''}${extra||''}${fin&&finKey(fin)?`<div class="btns"><button class="btn" data-fin="${esc(finKey(fin))}">기업 재무 해석 보기</button></div>`:''}<p class="note" style="margin-top:12px">출처: ${srcLinks(src)}</p>`;
+ document.querySelector('.app').classList.add('has-detail');$('detail').scrollTop=0;$('back').onclick=closeDetail}
+const dr=(k,v)=>v?`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`:'';
+function openExit(i){const x=AN.exits[i];anPanel(x.asset,`<span class="tg">회수 매물</span><span class="tg st">${esc(x.stage)}</span>`,dr('보유자',x.holder)+dr('부서/펀드',x.unit)+dr('지분',x.stake)+dr('인수 금액',x.entry)+dr('업종',x.sector),
+ `<p class="lead">${esc(x.summary)}</p><p class="pt"><b>매각 배경</b>${esc(x.why)}</p>`,x.src,x.asset)}
+function openPrec(i){const p=AN.prec[i];anPanel(p.target,`<span class="tg">선례 거래</span><span>${esc(p.date)}</span>`,dr('인수자',p.buyer)+dr('매도자',p.seller)+dr('유형',p.type)+dr('지분',p.stake)+dr('거래 금액',p.value)+(p.metric?dr(p.metric.label,p.metric.value+' ('+p.metric.basis+')'):''),
+ p.note?`<p class="lead">${esc(p.note)}</p>`:'',p.src,p.target)}
+function openRet(i){const r=AN.returns[i];anPanel(r.asset,`<span class="tg">회수 수익률</span><span class="tg st">${esc(r.status)}</span>`,dr('운용사',r.holder)+dr('부서/펀드',r.unit)+dr('배수',r.multiple.toFixed(2)+'배 ('+r.basis+')'),
+ `<dl class="qa"><dt>계산 방법</dt><dd>${esc(r.how)}</dd><dt>성과 이유</dt><dd>${esc(r.why)}</dd></dl>`,r.src,r.asset)}
+function won(v){if(v===null||v===undefined||v==='')return '';const a=Math.abs(v);let s;if(a>=10000&&a%1000===0)s=(a/10000).toFixed(1)+'조원';else s=a.toLocaleString('ko-KR',{maximumFractionDigits:1})+'억원';return (v<0?'-':'')+s}
+function openFin(k){const c=AN.fin.companies[k];if(!c)return;const y=c.years||[];
+ const row=(l,f)=>`<tr><th>${l}</th>${y.map(r=>`<td class="n">${f(r)}</td>`).join('')}</tr>`;
+ const ai=c.ai||{},li=a=>(a||[]).map(t=>`<li>${esc(t)}</li>`).join('');
+ anPanel(c.name,`<span class="tg">기업 재무 해석</span><span>${esc(c.market||'')} 상장</span><span>${esc(c.fs||'')} 기준</span>`,'',
+ `<div class="tscroll"><table class="fin"><thead><tr><th></th>${y.map(r=>`<th class="c">${r.y}</th>`).join('')}</tr></thead><tbody>
+ ${row('매출',r=>won(r.rev))}${row('영업이익',r=>won(r.op))}${row('순이익',r=>won(r.ni))}${row('영업이익률',r=>esc(r.opm))}${row('ROE',r=>esc(r.roe))}${row('부채비율',r=>esc(r.debt))}${row('잉여현금흐름',r=>won(r.fcf))}</tbody></table></div>
+ <h3 class="h3">AI 재무 해석</h3><ul class="ai">${li(ai.summary)}</ul>
+ <h3 class="h3">강점</h3><ul class="ai">${li(ai.points)}</ul><h3 class="h3">점검할 위험</h3><ul class="ai">${li(ai.risks)}</ul>
+ <h3 class="h3">미팅 때 물어볼 질문</h3><ul class="ai">${li(ai.questions)}</ul>
+ <p class="note">해석은 DART 공시 수치를 바탕으로 Claude가 작성했습니다. ${esc(AN.fin.basis||'')}</p>`,[{label:'DART 사업보고서',url:c.dart}])}
+async function loadAnalysis(){const j=f=>fetch('data/'+f+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+ const [x,p,r,f,fi]=await Promise.all([j('exits'),j('precedents'),j('returns'),j('firms'),j('financials')]);
+ AN={exits:x?.items||[],prec:p?.items||[],returns:r?.items||[],firms:f||{groups:[]},fin:fi||{companies:{}}};
+ if(['exits','precedents','firms','returns'].includes(view))render();else if(sel)openDetail(sel)}
+document.addEventListener('click',e=>{const f=e.target.closest('[data-fin]');if(f){e.stopPropagation();e.preventDefault();openFin(f.dataset.fin);return}
+ const t=e.target.closest('[data-exit],[data-prec],[data-ret]');if(!t||e.target.closest('a'))return;
+ if(t.dataset.exit)openExit(+t.dataset.exit);else if(t.dataset.prec)openPrec(+t.dataset.prec);else openRet(+t.dataset.ret)},true);
+
 /* 라우팅과 렌더 */
-const VIEWS={feed:['뉴스룸','국내 M&A 거래 뉴스',[['feed','뉴스피드'],['dart','DART 공시']]],dart:['뉴스룸','상장사 공시',[['feed','뉴스피드'],['dart','DART 공시']]],tracker:['트래커','대상 회사별 거래 현황',[]],brief:['브리핑','회차별 핵심 요약',[]],companies:['진행 기업','기업 뉴스와 산업 뉴스',[]]};
+const VIEWS={feed:['뉴스룸','국내 M&A 거래 뉴스',[['feed','뉴스피드'],['dart','DART 공시']]],dart:['뉴스룸','상장사 공시',[['feed','뉴스피드'],['dart','DART 공시']]],tracker:['트래커','대상 회사별 거래 현황',[]],brief:['브리핑','회차별 핵심 요약',[]],companies:['진행 기업','기업 뉴스와 산업 뉴스',[]],exits:['회수 매물','매각 신호가 있는 자산',ANTABS],precedents:['선례 거래','거래 금액과 기업가치 지표',ANTABS],firms:['기관 순위','실적과 투자 자산',ANTABS],returns:['회수 수익률','투자 배수 순위표',ANTABS]};
 function render(){const [t,s,tabs]=VIEWS[view]||VIEWS.feed;const k=kst();
  $('hTitle').textContent=t;$('hSub').textContent=`${s}  ${+k.date.slice(5,7)}월 ${+k.date.slice(8)}일`;
  $('tabs').innerHTML=tabs.map(([v,l])=>`<button class="tab" role="tab" data-v="${v}" aria-selected="${v===view}">${l}</button>`).join('');
- const nv=view==='dart'?'feed':view;document.querySelectorAll('.nav,.mob button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===nv?'page':'false'));
- if(view==='feed')feedView(null);else if(view==='dart')feedView(['filing']);else if(view==='tracker')trackerView();else if(view==='brief')briefView();else companiesView();
+ const nv=view==='dart'?'feed':view;if(['exits','precedents','firms','returns'].includes(view))document.querySelectorAll('.mob button').forEach(b=>b.setAttribute('aria-current',b.dataset.v==='exits'?'page':'false'));document.querySelectorAll('.nav,.mob button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===nv?'page':'false'));
+ if(view==='feed')feedView(null);else if(view==='dart')feedView(['filing']);else if(view==='tracker')trackerView();else if(view==='brief')briefView();else if(view==='exits')exitsView();else if(view==='precedents')precedentsView();else if(view==='firms')firmsView();else if(view==='returns')returnsView();else companiesView();
  status();}
-function go(v){view=VIEWS[v]?v:'feed';if(location.hash!=='#'+view)history.replaceState(null,'','#'+view);if(view!=='feed')scope='all';render();$('view').scrollIntoView?.({block:'start'})}
+function go(v){if(view!==v){anF='all';anQ=''}view=VIEWS[v]?v:'feed';if(location.hash!=='#'+view)history.replaceState(null,'','#'+view);if(view!=='feed')scope='all';render();$('view').scrollIntoView?.({block:'start'})}
 document.addEventListener('click',e=>{const nav=e.target.closest('.nav,.mob button,.tab');if(nav){go(nav.dataset.v);return}
  const tr=e.target.closest('[data-track]');if(tr){e.preventDefault();q='';selDeal=tr.dataset.track;go('tracker');openDeal(selDeal);return}
  const op=e.target.closest('[data-open]');if(op){openDetail(op.dataset.open);return}
@@ -306,7 +395,7 @@ view=VIEWS[location.hash.slice(1)]?location.hash.slice(1):'feed';render();setInt
 
 (async()=>{
  try{const [e,c]=await Promise.all([fetch('data/editions.json',{cache:'no-store'}).then(r=>r.json()),Promise.resolve({})]);
-  eds=(e.editions||[]).sort((a,b)=>String(b.createdAt).localeCompare(String(a.createdAt)));build();render();loadCompanies();}
+  eds=(e.editions||[]).sort((a,b)=>String(b.createdAt).localeCompare(String(a.createdAt)));build();render();loadCompanies();loadAnalysis();}
  catch(err){$('view').innerHTML='<div class="list"><div class="empty">데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주십시오.</div></div>'}
 })();
 }

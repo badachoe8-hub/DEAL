@@ -1,0 +1,347 @@
+{
+ "updatedAt": "2026-11-28T23:00:00+09:00",
+ "items": [
+  {
+   "date": "2026-11-25",
+   "target": "한국펀드파트너스",
+   "sector": "금융/인프라",
+   "buyer": "프리미어파트너스",
+   "seller": "PTA에쿼티파트너스",
+   "type": "경영권 인수",
+   "stake": "100%",
+   "value": "6,800억원대",
+   "metric": null,
+   "note": "매도자가 약 20%를 재투자합니다.",
+   "src": [
+    {
+     "label": "파이낸셜뉴스 11/25",
+     "url": "https://www.fnnews.com/news/202611251648002248"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "target": "넥스플렉스",
+   "sector": "IT/전자소재",
+   "buyer": "부산에쿼티파트너스 컨소시엄",
+   "seller": "MBK파트너스",
+   "type": "경영권 인수",
+   "stake": "100%",
+   "value": "약 9,000억원",
+   "metric": {
+    "label": "지분가치/영업이익",
+    "value": "12.0배",
+    "basis": "계산"
+   },
+   "note": "2025년 영업이익 750억원 기준입니다. MBK파트너스가 17%를 재투자합니다.",
+   "src": [
+    {
+     "label": "이데일리 11/13",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02774886645645392"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "target": "롯데렌탈",
+   "sector": "모빌리티/렌탈",
+   "buyer": "TPG",
+   "seller": "호텔롯데, 부산롯데호텔",
+   "type": "경영권 인수",
+   "stake": "61.17%",
+   "value": "약 1조3,105억원",
+   "metric": {
+    "label": "PER",
+    "value": "16.8배",
+    "basis": "계산"
+   },
+   "note": "100% 환산 지분가치 약 2조1,424억원, 2025년 순이익 1,276억원 기준입니다.",
+   "src": [
+    {
+     "label": "헤럴드경제 11/02",
+     "url": "https://biz.heraldcorp.com/article/10923099"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "target": "에프지코리아",
+   "sector": "소비재/외식",
+   "buyer": "H&Q에쿼티파트너스",
+   "seller": "한화갤러리아",
+   "type": "경영권 인수(우선협상)",
+   "stake": "",
+   "value": "600억~700억원대(초기 거론)",
+   "metric": {
+    "label": "EV/EBITDA",
+    "value": "7배",
+    "basis": "보도"
+   },
+   "note": "기존 배수 7배를 2025년 EBITDA 63억원에 적용하면 440억원대입니다.",
+   "src": [
+    {
+     "label": "알파경제 11/28",
+     "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=200621"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "target": "현대LNG해운",
+   "sector": "해운",
+   "buyer": "프런티어그룹",
+   "seller": "IMM PE, IMM인베스트먼트",
+   "type": "경영권 인수",
+   "stake": "100%",
+   "value": "약 4,000억원",
+   "metric": {
+    "label": "기업가치",
+    "value": "3조8,000억원",
+    "basis": "보도"
+   },
+   "note": "순부채 3조4,000억원을 포함한 기업가치입니다.",
+   "src": [
+    {
+     "label": "서울파이낸스 11/27",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=644138"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "target": "화성코스메틱, 나우코스",
+   "sector": "소비재/화장품",
+   "buyer": "맥쿼리자산운용",
+   "seller": "어펄마캐피탈",
+   "type": "경영권 인수",
+   "stake": "100%",
+   "value": "3,000억원 안팎(시장 추산)",
+   "metric": null,
+   "note": "두 회사의 2026년 합계 매출은 2,500억원 이상으로 전망됩니다.",
+   "src": [
+    {
+     "label": "서울경제 11/27",
+     "url": "https://www.sedaily.com/article/20119901"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "target": "와콤",
+   "sector": "IT 하드웨어",
+   "buyer": "MBK파트너스",
+   "seller": "상장 주주(공개매수)",
+   "type": "상장폐지(MBO)",
+   "stake": "전량",
+   "value": "약 1,366억엔",
+   "metric": {
+    "label": "공개매수 할증률",
+    "value": "54.9%",
+    "basis": "보도"
+   },
+   "note": "직전 종가 665엔 대비 주당 1,030엔입니다.",
+   "src": [
+    {
+     "label": "더팩트 11/28",
+     "url": "https://news.tf.co.kr/read/economy/2394453.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "target": "에스텍",
+   "sector": "IT 하드웨어",
+   "buyer": "에프에프이케이(포스터전기)",
+   "seller": "상장 주주(공개매수)",
+   "type": "상장폐지",
+   "stake": "27.67%",
+   "value": "약 725억원",
+   "metric": {
+    "label": "공개매수 할증률",
+    "value": "57.4%",
+    "basis": "보도"
+   },
+   "note": "주당 2만4,000원입니다.",
+   "src": [
+    {
+     "label": "DART 전자공시 11/27",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001869"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "target": "미투온",
+   "sector": "게임",
+   "buyer": "카카오게임즈",
+   "seller": "손창욱 씨 외 8인",
+   "type": "경영권 인수(구주+신주)",
+   "stake": "39.56%",
+   "value": "약 980억원",
+   "metric": null,
+   "note": "구주는 주당 1만원에 인수했습니다.",
+   "src": [
+    {
+     "label": "DART 전자공시 11/27",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901075"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "target": "브랜드501",
+   "sector": "소비재/화장품",
+   "buyer": "에이피알",
+   "seller": "유경화 씨 외 5인",
+   "type": "경영권 인수(구주+신주)",
+   "stake": "87.30%",
+   "value": "약 3,900억원",
+   "metric": null,
+   "note": "구주 3,200억원과 신주 700억원의 합계입니다.",
+   "src": [
+    {
+     "label": "DART 전자공시 11/26",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000734"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "target": "골프존카운티",
+   "sector": "레저/골프장",
+   "buyer": "토스카나팜",
+   "seller": "한국골프인프라투자 등",
+   "type": "경영권 인수",
+   "stake": "",
+   "value": "8,500억원(매매대금 총액)",
+   "metric": null,
+   "note": "공동매도요구권 행사로 소수주주 지분도 함께 매각됩니다.",
+   "src": [
+    {
+     "label": "DART 전자공시 11/26",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000961"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "target": "현대위아 특수사업부문",
+   "sector": "방산/항공우주",
+   "buyer": "현대로템",
+   "seller": "현대위아",
+   "type": "영업양수도",
+   "stake": "",
+   "value": "3,583억8,600만원",
+   "metric": {
+    "label": "영업가치",
+    "value": "4,800억원",
+    "basis": "보도"
+   },
+   "note": "임대 대상 토지와 건물 1,170억원 등을 제외한 금액입니다.",
+   "src": [
+    {
+     "label": "글로벌이코노믹 11/27",
+     "url": "https://www.g-enews.com/article/Industry/2026/11/202611271527504145112616b072_1"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "target": "로즈데일빌딩",
+   "sector": "부동산",
+   "buyer": "스틱얼터너티브자산운용",
+   "seller": "",
+   "type": "자산 인수",
+   "stake": "",
+   "value": "2,700억원",
+   "metric": {
+    "label": "3.3㎡당 가격",
+    "value": "약 1,600만원",
+    "basis": "보도"
+   },
+   "note": "",
+   "src": [
+    {
+     "label": "서울경제 11/26",
+     "url": "https://www.sedaily.com/article/20119337"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "target": "블루엠텍",
+   "sector": "바이오/헬스케어",
+   "buyer": "케이디비아이헬스케어밸류업",
+   "seller": "연제량 씨 외 3인",
+   "type": "경영권 인수",
+   "stake": "21.37%",
+   "value": "약 230억원",
+   "metric": null,
+   "note": "산은인베스트먼트 펀드가 전환사채 360억원도 인수했습니다.",
+   "src": [
+    {
+     "label": "스페셜타임스 11/27",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491134"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "target": "드림인사이트",
+   "sector": "",
+   "buyer": "케이바이오테크1호 신기술사업투자조합 등",
+   "seller": "김기철 씨 외 3인",
+   "type": "경영권 인수",
+   "stake": "23.18%",
+   "value": "180억원",
+   "metric": null,
+   "note": "신기술사업투자조합이 인수 주체입니다.",
+   "src": [
+    {
+     "label": "치킨스탁(DART 요약) 11/26",
+     "url": "https://www.chickstockfi.com/disclosures/20261126900725"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "target": "케이쓰리아이",
+   "sector": "",
+   "buyer": "제이스커머스 외 1인",
+   "seller": "최대주주 측",
+   "type": "경영권 인수(해제)",
+   "stake": "38.96%",
+   "value": "210억원",
+   "metric": {
+    "label": "주당 가격",
+    "value": "7,200원",
+    "basis": "보도"
+   },
+   "note": "양수인의 계약금 미지급으로 해제됐습니다.",
+   "src": [
+    {
+     "label": "스페셜타임스 11/27",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491096"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "target": "필리조선소 지분 60%",
+   "sector": "조선/해양",
+   "buyer": "한화디펜스USA 쉽빌딩",
+   "seller": "HS USA 홀딩스(한화시스템)",
+   "type": "그룹 내부 거래",
+   "stake": "60%",
+   "value": "약 3,251억원",
+   "metric": null,
+   "note": "한화시스템 투입액 1,805억원의 약 1.8배입니다.",
+   "src": [
+    {
+     "label": "더트래커 11/02",
+     "url": "https://thetracker.co.kr/View.aspx?No=4292666"
+    }
+   ]
+  }
+ ]
+}
