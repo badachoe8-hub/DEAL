@@ -231,8 +231,8 @@ function companiesView(){if(!companies.some(c=>c.alias===coSel))coSel=companies[
  <form class="list" id="addco" hidden><section class="box"><h3>진행 기업 추가</h3>
  <p class="note">공개 사이트에는 별칭과 산업만 표시됩니다. 실제 기업명은 이 브라우저에서 암호화한 뒤 저장되며, 자동 수집만 해독해 검색에 사용합니다.</p>
  <label class="f" for="coAlias">별칭 (공개)</label><input id="coAlias" required maxlength="20" placeholder="예: A사" style="width:100%">
- <label class="f" for="coInd">산업 (공개)</label><input id="coInd" required maxlength="40" placeholder="예: 항공엔진 정밀가공 부품" style="width:100%">
- <label class="f" for="coName">실제 기업명 (비공개, 암호화)</label><input id="coName" required maxlength="40" placeholder="예: 에이테스" autocomplete="off" style="width:100%">
+ <label class="f" for="coInd">산업 (공개)</label><input id="coInd" required maxlength="40" placeholder="예: 2차전지 소재" style="width:100%">
+ <label class="f" for="coName">실제 기업명 (비공개, 암호화)</label><input id="coName" required maxlength="40" placeholder="예: 주식회사 OOO" autocomplete="off" style="width:100%">
  <button class="btn pri" type="submit" style="margin-top:14px;width:100%">GitHub에 저장하기</button>
  <p class="note" id="coNote">저장 버튼을 누르면 GitHub 새 파일 화면이 열립니다. 내용은 미리 채워져 있으니 초록색 "Commit changes"만 누르면 됩니다. 1~2분 뒤 이 화면에 반영됩니다.</p></section></form>
  <div class="list">${c?`<p class="scope" style="padding:0">기업 뉴스는 ${esc(c.alias)}를 직접 다룬 기사입니다. 산업 뉴스는 ${esc(c.alias)}를 언급하지 않은 ${esc(c.industry)} 산업 기사입니다. 공개 화면의 요약에서는 실제 기업명을 별칭으로 바꿔 표기합니다.</p>
