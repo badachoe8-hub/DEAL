@@ -2017,6 +2017,341 @@
      ]
     }
    ]
+  },
+  {
+   "name": "이지스자산운용",
+   "type": "자산운용사",
+   "memo": "부동산 운용자산 73조원으로 10년 연속 업계 1위입니다. 2026년 7월 힐하우스와의 회사 매각 협상이 가격 차이로 무산됐습니다.",
+   "assets": [
+    {
+     "name": "팩토리얼 성수",
+     "sector": "오피스(개발)",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "회수 완료",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "토지 매입 후 개발(2024년 2월 준공)",
+     "perf": "2025년 12월 교보AIM자산운용에 2,548억원에 매각했습니다.",
+     "best": "3.3㎡당 약 4,000만원으로 성수동 오피스 거래 최고가입니다.",
+     "sourcing": "땅을 사서 직접 개발했고 준공 전 임차율 100%를 채웠습니다. 저층부에 올리브영N 성수가 입점했습니다.",
+     "question": "준공 전 100% 임차를 확보한 임차인 유치 방식은 무엇이었나요?",
+     "src": [
+      {
+       "label": "비즈워치 2026/1/14",
+       "url": "https://news.bizwatch.co.kr/article/real_estate/2026/01/14/0037"
+      }
+     ]
+    },
+    {
+     "name": "태평로빌딩",
+     "sector": "오피스",
+     "unit": "이지스밸류플러스리츠(이지스97호펀드)",
+     "unitBasis": "보도",
+     "status": "매각 추진",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "2,300억원(2017년 최초 매입)",
+     "perf": "2026년 하반기 매각 완료를 목표로 합니다. 차입금 만기는 2027년 1월 14일입니다.",
+     "best": "삼성생명, CJ대한통운, 중국공상은행 등 우량 임차인을 확보했습니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "차입금 만기 전 매각과 리파이낸싱 중 어느 쪽이 리츠 주주에게 유리하다고 보시나요?",
+     "src": [
+      {
+       "label": "딜사이트 2026/6/16",
+       "url": "https://dealsite.co.kr/articles/163564"
+      }
+     ]
+    },
+    {
+     "name": "센터필드(역삼)",
+     "sector": "오피스",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "매각 갈등",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "매각을 두고 국민연금과 갈등이 생겼고 국민연금이 위탁운용사 교체에 나섰습니다.",
+     "best": "해당 없음",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "출자자와 매각 시점이 엇갈릴 때 의사결정 원칙은 무엇인가요?",
+     "src": [
+      {
+       "label": "딜사이트 2026/1/22",
+       "url": "https://dealsite.co.kr/articles/155398"
+      },
+      {
+       "label": "인사이트",
+       "url": "https://www.insight.co.kr/news/539530"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "KB자산운용",
+   "type": "자산운용사",
+   "memo": "한국 IB대상 베스트 대체투자 하우스입니다. 2025년 순이익은 1,150억원으로 74% 늘었습니다.",
+   "assets": [
+    {
+     "name": "시그니처타워",
+     "sector": "오피스",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "보유",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "약 1조원",
+     "perf": "대형 오피스를 인수했습니다.",
+     "best": "베스트 대체투자 하우스 선정 근거가 된 거래입니다.",
+     "sourcing": "은행, 증권, 리츠 등 계열사와 협업해 자금 구조를 짜는 방식입니다.",
+     "question": "1조원 규모 오피스 인수에서 계열사 자금은 어떤 비율로 들어갔나요?",
+     "src": [
+      {
+       "label": "한국경제 2026/2/9",
+       "url": "https://www.hankyung.com/article/202602092731r"
+      }
+     ]
+    },
+    {
+     "name": "KB 국민성장인프라펀드",
+     "sector": "인프라",
+     "unit": "대체투자(AI본부 SOC투자운용팀)",
+     "unitBasis": "추정",
+     "status": "운용 중",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "투자 약정 1조10억원",
+     "perf": "2026년 2월 국내 최초 영구폐쇄형 사모 인프라펀드로 출시했습니다.",
+     "best": "해당 없음",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "영구폐쇄형 구조에서 출자자 유동성은 어떻게 보장하시나요?",
+     "src": [
+      {
+       "label": "KB자산운용 대체투자 연혁",
+       "url": "https://kbam.co.kr/about/alternative"
+      }
+     ]
+    },
+    {
+     "name": "부동산, 인프라 펀드 편입 자산",
+     "sector": "부동산, 인프라",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "일부 회수",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "편입 자산을 적기에 매각해 수익성을 높였습니다.",
+     "best": "2025년 역대 최대 실적을 냈습니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "금리 변동기에 편입 자산 매각 시점을 고른 기준은 무엇이었나요?",
+     "src": [
+      {
+       "label": "데일리안",
+       "url": "https://m.dailian.co.kr/news/view/1609176"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "파인밸류자산운용",
+   "type": "자산운용사",
+   "memo": "운용자산은 약 3,830억원(2025년 7월 말)입니다. 2021년부터 신기술조합 10곳에 860억원을 투자했습니다.",
+   "assets": [
+    {
+     "name": "파인밸류 프리IPO플러스 펀드",
+     "sector": "프리IPO",
+     "unit": "파인밸류 프리IPO플러스(2016년 설정, 개방형)",
+     "unitBasis": "보도",
+     "status": "운용 중",
+     "multiple": 3.65,
+     "multBasis": "보도(누적 수익률 365%)",
+     "invest": "",
+     "perf": "비상장 자산을 매년 수익 실현해 분배합니다.",
+     "best": "설정 이후 누적 수익률 약 365%, 매년 30% 이상입니다.",
+     "sourcing": "IPO 수요예측 자문으로 쌓은 상장 전후 밸류에이션 역량을 프리IPO에 썼습니다.",
+     "question": "개방형 펀드에서 비상장 자산 가치를 어떻게 평가해 분배하시나요?",
+     "src": [
+      {
+       "label": "딜사이트 2025/8/22",
+       "url": "https://dealsite.co.kr/articles/146724"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "타임폴리오자산운용",
+   "type": "자산운용사",
+   "memo": "대체투자본부는 2019년부터 누적 671건, 2조1,500억원 이상을 투자했습니다.",
+   "assets": [
+    {
+     "name": "대체투자본부 블라인드, 프로젝트 펀드",
+     "sector": "프리IPO, 상장 후 투자",
+     "unit": "대체투자본부(2015년 설립)",
+     "unitBasis": "보도",
+     "status": "운용 중",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "누적 2조1,500억원",
+     "perf": "과거 설정한 블라인드 및 프로젝트 펀드 성과가 안정적으로 나타나고 있습니다.",
+     "best": "대체투자 운용자산이 늘고 있습니다.",
+     "sourcing": "네트워크 기반 딜 소싱과 IPO 이후 엑시트 경험이 강점입니다.",
+     "question": "멀티전략 펀드와 대체투자 펀드 사이의 딜 배분 원칙은 무엇인가요?",
+     "src": [
+      {
+       "label": "딜사이트",
+       "url": "https://dealsite.co.kr/articles/147341"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "디에스자산운용",
+   "type": "자산운용사",
+   "memo": "18년간 프리IPO부터 상장주식까지 투자해 왔고 2026년 ETF 시장에 진출했습니다.",
+   "assets": [
+    {
+     "name": "에임드바이오",
+     "sector": "바이오(ADC)",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "보유(상장)",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "2025년 pre-IPO 511억원 라운드를 기존 주요 투자자로서 함께 주도했습니다.",
+     "best": "에임드바이오 주가는 공모가 대비 5배 수준입니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "같은 종목에 투자한 VC와 회수 시점이 겹칠 때 매도 전략은 어떻게 다르게 가져가시나요?",
+     "src": [
+      {
+       "label": "바이오스펙테이터",
+       "url": "https://www.biospectator.com/news/view/25278"
+      },
+      {
+       "label": "딜사이트",
+       "url": "https://dealsite.co.kr/articles/165131"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "안다H자산운용",
+   "type": "자산운용사",
+   "memo": "",
+   "assets": [
+    {
+     "name": "대한조선",
+     "sector": "조선",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "원금 회수(리캡)",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "보유 지분을 담보로 리캡 대출을 일으켜 원금 770억원을 먼저 회수했습니다. 근질권 기한은 2027년 10월로 연장됐습니다.",
+     "best": "일반사모펀드 리캡의 첫 사례입니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "지분을 남기고 원금을 먼저 돌려준 리캡 구조에서 주가 급락 위험은 어떻게 관리하시나요?",
+     "src": [
+      {
+       "label": "IB토마토 2026/7/31",
+       "url": "https://newstomato.com/ReadNews.aspx?no=1308543"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "브레인자산운용",
+   "type": "자산운용사",
+   "memo": "메자닌 투자에 강점이 있고 과학기술인공제회 프리IPO 위탁운용사로 선정됐습니다.",
+   "assets": [
+    {
+     "name": "국민성장펀드 자펀드(미래에셋벤처투자 공동운용)",
+     "sector": "프리IPO, 상장사 메자닌",
+     "unit": "상장사 신주와 메자닌 담당",
+     "unitBasis": "보도",
+     "status": "운용 중",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "3,000억원",
+     "perf": "2026년 11월 초 첫 투자에 나섰습니다.",
+     "best": "해당 없음",
+     "sourcing": "미래에셋벤처투자가 비상장 딜을 발굴하고 브레인자산운용이 코스닥 상장사 신주와 메자닌을 맡는 구조입니다.",
+     "question": "VC와 공동운용할 때 상장 전후 투자 결정은 누가 최종 승인하나요?",
+     "src": [
+      {
+       "label": "딜사이트 2026/9/14",
+       "url": "https://dealsite.co.kr/articles/168722"
+      },
+      {
+       "label": "딜사이트 2026/10/20",
+       "url": "https://dealsite.co.kr/articles/170920"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "H&Q코리아",
+   "type": "PE",
+   "memo": "",
+   "assets": [
+    {
+     "name": "현대엘리베이터 지분",
+     "sector": "승강기",
+     "unit": "보도 미확인",
+     "unitBasis": "",
+     "status": "회수 완료",
+     "multiple": null,
+     "multBasis": "",
+     "invest": "",
+     "perf": "현정은 회장의 백기사로 투자한 자금을 전량 회수했습니다.",
+     "best": "해당 없음",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "우호 지분 투자에서 회수 조건은 어떻게 설계하셨나요?",
+     "src": [
+      {
+       "label": "더팩트 2026/6/6",
+       "url": "https://news.tf.co.kr/read/ogmeta/2329923.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "메인스트리트인베스트먼트",
+   "type": "PE",
+   "memo": "",
+   "assets": [
+    {
+     "name": "부산디지털자산거래소",
+     "sector": "디지털자산",
+     "unit": "첫 펀드",
+     "unitBasis": "보도",
+     "status": "회수 완료",
+     "multiple": 2.6,
+     "multBasis": "보도(펀드 멀티플)",
+     "invest": "",
+     "perf": "회사를 키워 포커스에이아이에 매각했습니다.",
+     "best": "첫 펀드 IRR 70%, 멀티플 2.6배입니다.",
+     "sourcing": "보도에서 소싱 경위가 확인되지 않습니다.",
+     "question": "신생 운용사가 첫 펀드에서 규제 산업 자산을 고른 이유는 무엇인가요?",
+     "src": [
+      {
+       "label": "딜사이트 2026/3/20",
+       "url": "https://dealsite.co.kr/articles/158673"
+      }
+     ]
+    }
+   ]
   }
  ],
  "pe": {
