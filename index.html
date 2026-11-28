@@ -20,7 +20,7 @@
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}button{font:inherit;color:inherit}
-.app{display:grid;grid-template-columns:220px minmax(0,1fr) 400px;height:100vh}
+.app{display:grid;grid-template-columns:220px minmax(0,1fr);height:100vh}.app.has-detail{grid-template-columns:220px minmax(0,1fr) 420px}
 /* 왼쪽 메뉴 */
 .rail{border-right:1px solid var(--line);padding:18px 12px;display:flex;flex-direction:column;gap:4px;background:var(--panel)}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;padding:4px 10px 18px}
@@ -67,10 +67,9 @@ select{font-size:13px}input[type=search]{flex:1 1 200px;max-width:320px;font-siz
 .badge{border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-weight:600}
 .empty{padding:40px 20px;text-align:center;color:var(--sub);border:1px dashed var(--line);border-radius:14px}
 /* 오른쪽 상세 */
-.detail{border-left:1px solid var(--line);background:var(--panel);overflow-y:auto;padding:22px}
-.ph{height:100%;display:grid;place-items:center;text-align:center;color:var(--sub);font-size:14px}
-.ph svg{width:44px;height:44px;margin:0 auto 10px;display:block;opacity:.5}
-.back{display:none;border:0;background:none;color:var(--acc);font-weight:700;min-height:44px;padding:0;cursor:pointer}
+.detail{display:none;border-left:1px solid var(--line);background:var(--panel);overflow-y:auto;padding:16px 22px 22px}.app.has-detail .detail{display:block}
+.dtop{position:sticky;top:-16px;z-index:1;display:flex;justify-content:flex-end;background:var(--panel);margin:-16px -22px 8px;padding:8px 12px;border-bottom:1px solid var(--line)}
+.back{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font-weight:700;font-size:13px;min-height:36px;padding:0 12px;cursor:pointer}.back:hover{border-color:var(--ink)}
 .detail h2{font-size:19px;line-height:1.4;margin:8px 0 14px;font-weight:800}
 .deal{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:16px}
 .deal div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;padding:9px 12px;font-size:14px;border-top:1px solid var(--line)}
@@ -109,13 +108,12 @@ label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{
 .refs{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.refs a{font-size:12px;font-weight:700;color:var(--acc);text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:1px 8px}.refs a:hover{border-color:var(--acc)}
 @media(max-width:1300px){.cogrid{grid-template-columns:minmax(0,1fr)}}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-@media(max-width:1100px){.app{grid-template-columns:200px minmax(0,1fr)}.detail{position:fixed;inset:0 0 0 auto;width:min(440px,100%);z-index:5;box-shadow:-12px 0 32px rgba(0,0,0,.12);transform:translateX(100%);transition:transform .25s}.detail.open{transform:none}.back{display:inline-flex}}
-@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr);height:auto;min-height:100vh}.rail{display:none}.main{overflow:visible;padding-bottom:72px}
+@media(max-width:1100px){.app,.app.has-detail{grid-template-columns:200px minmax(0,1fr)}.detail{position:fixed;inset:0 0 0 auto;width:min(460px,100%);z-index:5;box-shadow:-12px 0 32px rgba(0,0,0,.18)}}
+@media(max-width:760px){.app,.app.has-detail{grid-template-columns:minmax(0,1fr);height:auto;min-height:100vh}.rail{display:none}.main{overflow:visible;padding-bottom:72px}
 .head,.bar,.scope,.list{padding-left:16px;padding-right:16px}.detail{width:100%}
 .mob{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;left:0;right:0;z-index:4;background:var(--panel);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
 .mob button{border:0;background:none;min-height:56px;font-size:12px;font-weight:700;color:var(--sub);cursor:pointer}.mob button[aria-current=page]{color:var(--acc)}
 .stack thead{display:none}.stack tr{display:grid;padding:8px 0}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-6.5em;color:var(--sub);font-size:12px}.stack td:empty{display:none}}
-@media(prefers-reduced-motion:reduce){.detail{transition:none}}
 </style>
 </head>
 <body>
@@ -139,7 +137,6 @@ label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{
   </main>
 
   <aside class="detail" id="detail" aria-label="딜 정보">
-    <div class="ph" id="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>기사를 선택하면 딜 정보를 보여 드립니다.</div></div>
     <div id="dBody" hidden></div>
   </aside>
 </div>
@@ -155,7 +152,7 @@ const okUrl=u=>/^https:\/\//.test(String(u||''));
 const CAT={deal:'딜 뉴스',pe:'PE 동향',succession:'승계',filing:'DART 공시'};
 const SLOTS=[[6,50],[11,50],[17,50]];
 const ARROW='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
-let eds=[],items=[],companies=[],coSel='',canEdit=false;
+const PRIVATE='https://claude.ai/artifact/8n7bS5cTg15P94sPmjC1Ma#companies';let eds=[],items=[],companies=[],coSel='',canEdit=false;
 let view='feed',scope='all',unreadOnly=false,outlet='',sector='',q='',sel=null,selDeal=null;
 
 /* 로컬 저장(읽음, 소스 체크) */
@@ -225,9 +222,9 @@ function coList(name,scope){return items.filter(i=>i.company===name&&i.scope===s
 function coSection(title,sub,rows){return `<section class="cocol"><h3>${title} <span class="note">${rows.length}건</span></h3><p class="note">${sub}</p>${rows.length?rows.map(card).join(''):'<div class="empty">아직 수집된 기사가 없습니다. 다음 스캔부터 수집합니다.</div>'}</section>`}
 function companiesView(){if(!companies.some(c=>c.name===coSel))coSel=companies[0]?.name||'';const c=companies.find(x=>x.name===coSel);
  $('view').innerHTML=`<div class="bar">${companies.map(x=>`<span class="chip co" aria-pressed="${x.name===coSel}"><button data-co="${esc(x.name)}">${esc(x.name)}</button>${canEdit?`<button class="x" data-del="${esc(x.name)}" aria-label="${esc(x.name)} 삭제">×</button>`:''}</span>`).join('')}</div>
- ${canEdit?`<form class="bar addco" id="addco"><input id="coName" placeholder="기업명 (예: 에이테스)" aria-label="기업명" required><input id="coInd" placeholder="산업 (예: 항공엔진 정밀가공 부품)" aria-label="산업" required><button class="btn pri" type="submit">기업 추가</button></form>`:''}
+ ${PRIVATE?`<div class="list"><section class="box"><h3>진행 기업 입력</h3><p class="note">진행 기업 목록과 기업별 뉴스는 외부에 공개되지 않도록 비공개 페이지에서만 입력하고 확인합니다. 아래 버튼을 누르면 비공개 페이지의 진행 기업 화면이 열립니다. Claude 로그인이 필요합니다.</p><a class="btn pri" style="margin-top:10px" href="${PRIVATE}" target="_blank" rel="noopener">비공개 페이지에서 진행 기업 입력하기 ↗</a></section></div>`:''}${canEdit?`<form class="bar addco" id="addco"><input id="coName" placeholder="기업명 (예: 에이테스)" aria-label="기업명" required><input id="coInd" placeholder="산업 (예: 항공엔진 정밀가공 부품)" aria-label="산업" required><button class="btn pri" type="submit">기업 추가</button></form>`:''}
  <div class="list">${c?`<p class="scope" style="padding:0">기업 뉴스는 ${esc(c.name)}을(를) 직접 다룬 기사입니다. 산업 뉴스는 ${esc(c.name)}을(를) 언급하지 않은 ${esc(c.industry)} 산업 기사입니다.</p>
- <div class="cogrid">${coSection('기업 뉴스',esc(c.name),coList(c.name,'company'))}${coSection('산업 뉴스',esc(c.industry),coList(c.name,'industry'))}</div>`:'<div class="empty">등록된 진행 기업이 없습니다.</div>'}</div>`;
+ <div class="cogrid">${coSection('기업 뉴스',esc(c.name),coList(c.name,'company'))}${coSection('산업 뉴스',esc(c.industry),coList(c.name,'industry'))}</div>`:''}</div>`;
  $('view').querySelectorAll('[data-co]').forEach(b=>b.onclick=()=>{coSel=b.dataset.co;companiesView()});
  $('view').querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>saveCo(companies.filter(x=>x.name!==b.dataset.del)));
  if(canEdit)$('addco').onsubmit=e=>{e.preventDefault();const n=$('coName').value.trim(),ind=$('coInd').value.trim();if(!n||!ind)return;coSel=n;saveCo([...companies.filter(x=>x.name!==n),{name:n,industry:ind}])};}
@@ -237,8 +234,8 @@ function saveCo(){}
 function openDetail(id){const i=items.find(x=>x._id===id);if(!i)return;sel=id;read.add(id);store('dm-read',[...read].slice(-2000));
  const d=i.deal||{},row=(k,v)=>v?`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`:'';
  const links=[{label:`원문 보기 (${i.outlet})`,url:i.url},...(i.links||[])].filter(l=>okUrl(l.url));
- $('ph').hidden=true;$('dBody').hidden=false;
- $('dBody').innerHTML=`<button class="back" id="back">← 목록으로</button>
+ $('dBody').hidden=false;
+ $('dBody').innerHTML=`<div class="dtop"><button class="back" id="back" aria-label="딜 정보 닫기">닫기 ✕</button></div>
  <div class="meta"><span class="out">${esc(i.outlet)}</span><span class="tg">${esc(CAT[i.cat]||i.cat)}</span>${d.stage?`<span class="tg st">${esc(d.stage)}</span>`:''}<span>${esc(i.published)}</span></div>
  <h2>${esc(i.title)}</h2>
  ${(d.target||d.buyer)?`<dl class="deal">${row('대상',d.target)}${row('인수자',d.buyer)}${row('매도자',d.seller)}${row('금액',d.amount)}${row('단계',d.stage)}${row('섹터',i.sector)}</dl>`:''}
@@ -247,20 +244,20 @@ function openDetail(id){const i=items.find(x=>x._id===id);if(!i)return;sel=id;re
  ${i.point?`<p class="pt"><b>소싱 시사점</b>${esc(i.point)}</p>`:''}
  ${i.headline?`<p class="orig">원문 제목: ${esc(i.headline)}</p>`:''}
  <div class="btns">${d.target?`<button class="btn" data-track="${esc(d.target)}">이 거래의 진행 이력 보기</button>`:''}${links.map((l,n)=>`<a class="btn ${n?'':'pri'}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('')}</div>`;
- $('detail').classList.add('open');$('detail').scrollTop=0;$('back').onclick=closeDetail;
+ document.querySelector('.app').classList.add('has-detail');$('detail').scrollTop=0;$('back').onclick=closeDetail;
  document.querySelectorAll('[data-id]').forEach(c=>{if(c.classList.contains('card')){c.setAttribute('aria-current',c.dataset.id===id);if(c.dataset.id===id){c.classList.remove('unread');c.classList.add('read')}}});}
 function openDeal(target){const arts=items.filter(i=>i.deal?.target===target).sort((a,b)=>String(a.published).localeCompare(String(b.published)));if(!arts.length)return;
  selDeal=target;const last=arts[arts.length-1],d=last.deal,row=(k,v)=>v?`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`:'';
- $('ph').hidden=true;$('dBody').hidden=false;
- $('dBody').innerHTML=`<button class="back" id="back">← 목록으로</button>
+ $('dBody').hidden=false;
+ $('dBody').innerHTML=`<div class="dtop"><button class="back" id="back" aria-label="딜 정보 닫기">닫기 ✕</button></div>
  <div class="meta"><span class="tg">거래 추적</span>${d.stage?`<span class="tg st">${esc(d.stage)}</span>`:''}<span>관련 기사 ${arts.length}건</span></div>
  <h2>${esc(target)}</h2>
  <dl class="deal">${row('현재 단계',d.stage)}${row('인수자',d.buyer)}${row('매도자',d.seller)}${row('금액',d.amount)}${row('섹터',last.sector)}${row('최근 보도',last.published)}</dl>
  <h3 style="font-size:14px;margin:0 0 8px">진행 이력</h3>
  <ol class="tl">${arts.map(a=>`<li><span class="note">${esc(String(a.published).replace(/-/g,'.'))}</span> ${a.deal?.stage?`<span class="tg st">${esc(a.deal.stage)}</span>`:''}<button class="tlb" data-open="${esc(a._id)}">${esc(a.title)}</button><span class="note">${esc(a.outlet)}</span>${okUrl(a.url)?` <a class="lnk" href="${esc(a.url)}" target="_blank" rel="noopener">원문 ↗</a>`:''}</li>`).join('')}</ol>`;
- $('detail').classList.add('open');$('detail').scrollTop=0;$('back').onclick=closeDetail;
+ document.querySelector('.app').classList.add('has-detail');$('detail').scrollTop=0;$('back').onclick=closeDetail;
  document.querySelectorAll('tr[data-deal]').forEach(t=>t.classList.toggle('on',t.dataset.deal===target));}
-function closeDetail(){$('detail').classList.remove('open')}
+function closeDetail(){document.querySelector('.app').classList.remove('has-detail');$('dBody').innerHTML='';sel=null;document.querySelectorAll('.card[aria-current=true]').forEach(c=>c.setAttribute('aria-current','false'));document.querySelectorAll('tr.on').forEach(t=>t.classList.remove('on'));selDeal=null}
 
 /* 라우팅과 렌더 */
 const VIEWS={feed:['뉴스룸','국내 M&A 딜 뉴스',[['feed','뉴스피드'],['dart','DART 공시']]],dart:['뉴스룸','상장사 공시',[['feed','뉴스피드'],['dart','DART 공시']]],tracker:['트래커','대상 회사별 거래 현황',[]],brief:['브리핑','회차별 핵심 요약',[]],companies:['진행 기업','기업 뉴스와 산업 뉴스',[]]};
