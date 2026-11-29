@@ -178,7 +178,7 @@ label.f{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}textarea{
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const okUrl=u=>/^https:\/\//.test(String(u||''));
-const CAT={deal:'거래 뉴스',pe:'PE 동향',succession:'승계',filing:'DART 공시'};
+const CAT={deal:'거래 뉴스',pe:'PE 동향',succession:'승계',filing:'DART 공시',policy:'정책 및 제도',legal:'소송 및 분쟁'};
 const SLOTS=[[6,50],[11,50],[17,50]];
 const ARROW='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
 let eds=[],items=[],companies=[],coSel='',canEdit=false;
@@ -217,7 +217,7 @@ function feedList(cats){const rows=filtered(cats);if(!rows.length)return '<div c
 /* 피드 화면 */
 function feedView(cats,title,sub){
  const base=items.filter(i=>!i.company&&(!cats||cats.includes(i.cat)));const cnt=k=>base.filter(i=>k==='all'||i.cat===k).length;
- const scopes=cats?[]:[['all','전체'],['deal','거래 뉴스'],['pe','PE 동향'],['succession','승계'],['filing','공시']];
+ const scopes=cats?[]:[['all','전체'],['deal','거래 뉴스'],['pe','PE 동향'],['succession','승계'],['filing','공시'],['policy','정책 및 제도'],['legal','소송 및 분쟁']];
  const outs=[...new Set(base.map(i=>i.outlet))].sort(),secs=[...new Set(base.map(i=>i.sector).filter(Boolean))].sort();
  $('view').innerHTML=`<div class="bar">${scopes.map(([k,v])=>`<button class="chip" data-scope="${k}" aria-pressed="${scope===k}">${v} <b>${cnt(k)}</b></button>`).join('')}
  <label class="sw"><input type="checkbox" id="unr" ${unreadOnly?'checked':''}>안 읽은 것만</label>
@@ -388,12 +388,12 @@ document.addEventListener('click',e=>{const f=e.target.closest('[data-fin]');if(
  if(t.dataset.exit)openExit(+t.dataset.exit);else if(t.dataset.prec)openPrec(+t.dataset.prec);else openPfa(t.dataset.pfa)},true);
 
 /* 라우팅과 렌더 */
-const VIEWS={feed:['시장 동향','국내 M&A 거래 뉴스',[['feed','언론 보도'],['dart','상장사 공시']]],dart:['시장 동향','DART 상장사 공시',[['feed','언론 보도'],['dart','상장사 공시']]],tracker:['거래 진행 현황','대상 회사별 거래 단계',[]],brief:['핵심 요약','회차별 시장 요약',[]],companies:['진행 기업 동향','기업 뉴스와 산업 뉴스',[]],exits:['매각 후보 자산','매각 신호가 있는 자산',ANTABS],precedents:['유사 거래 가치평가','거래 금액과 기업가치 지표',ANTABS],firms:['운용사별 투자 현황','운용사별 투자 자산과 미팅 질문',ANTABS]};
+const VIEWS={feed:['시장 동향','국내 M&A 거래 뉴스',[['feed','언론 보도'],['dart','상장사 공시'],['policy','정책 및 제도'],['legal','소송 및 분쟁']]],dart:['시장 동향','DART 상장사 공시',[['feed','언론 보도'],['dart','상장사 공시'],['policy','정책 및 제도'],['legal','소송 및 분쟁']]],policy:['시장 동향','PE, M&A, VC 관련 법령과 정책 개정',[['feed','언론 보도'],['dart','상장사 공시'],['policy','정책 및 제도'],['legal','소송 및 분쟁']]],legal:['시장 동향','거래와 경영권 관련 소송 및 분쟁',[['feed','언론 보도'],['dart','상장사 공시'],['policy','정책 및 제도'],['legal','소송 및 분쟁']]],tracker:['거래 진행 현황','대상 회사별 거래 단계',[]],brief:['핵심 요약','회차별 시장 요약',[]],companies:['진행 기업 동향','기업 뉴스와 산업 뉴스',[]],exits:['매각 후보 자산','매각 신호가 있는 자산',ANTABS],precedents:['유사 거래 가치평가','거래 금액과 기업가치 지표',ANTABS],firms:['운용사별 투자 현황','운용사별 투자 자산과 미팅 질문',ANTABS]};
 function render(){const [t,s,tabs]=VIEWS[view]||VIEWS.feed;const k=kst();
  $('hTitle').textContent=t;$('hSub').textContent=`${s}  ${+k.date.slice(5,7)}월 ${+k.date.slice(8)}일`;
  $('tabs').classList.toggle('mobonly',ANV.includes(view));$('tabs').innerHTML=tabs.map(([v,l])=>`<button class="tab" role="tab" data-v="${v}" aria-selected="${v===view}">${l}</button>`).join('');
- const nv=view==='dart'?'feed':view;if(ANV.includes(view))document.querySelectorAll('.mob button').forEach(b=>b.setAttribute('aria-current',b.dataset.v==='exits'?'page':'false'));document.querySelectorAll('.nav,.mob button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===nv?'page':'false'));
- if(view==='feed')feedView(null);else if(view==='dart')feedView(['filing']);else if(view==='tracker')trackerView();else if(view==='brief')briefView();else if(view==='exits')exitsView();else if(view==='precedents')precedentsView();else if(view==='firms')firmsView();else companiesView();
+ const nv=['dart','policy','legal'].includes(view)?'feed':view;if(ANV.includes(view))document.querySelectorAll('.mob button').forEach(b=>b.setAttribute('aria-current',b.dataset.v==='exits'?'page':'false'));document.querySelectorAll('.nav,.mob button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===nv?'page':'false'));
+ if(view==='feed')feedView(null);else if(view==='dart')feedView(['filing']);else if(view==='policy')feedView(['policy']);else if(view==='legal')feedView(['legal']);else if(view==='tracker')trackerView();else if(view==='brief')briefView();else if(view==='exits')exitsView();else if(view==='precedents')precedentsView();else if(view==='firms')firmsView();else companiesView();
  status();}
 function go(v){if(view!==v){anF='all';anQ=''}view=VIEWS[v]?v:'feed';if(location.hash!=='#'+view)history.replaceState(null,'','#'+view);if(view!=='feed')scope='all';render();$('view').scrollIntoView?.({block:'start'})}
 document.addEventListener('click',e=>{const nav=e.target.closest('.nav,.mob button,.tab');if(nav){go(nav.dataset.v);return}
